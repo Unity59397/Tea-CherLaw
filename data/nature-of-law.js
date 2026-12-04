@@ -1,0 +1,148 @@
+/* Nature of Law (Paper 3 and Paper 4): The Rule of Law, Law & Morality, Law & Justice, Law & Society.
+   One object per case, ordered by sub-topic. Format and writing rules: SCHEMA.md. */
+window.TC_CASES = window.TC_CASES || [];
+window.TC_CASES.push(
+  {
+    id: "entick-v-carrington-1765", name: "Entick v Carrington", cite: "(1765) 19 St Tr 1029", year: 1765, court: "Hist",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: true,
+    tags: ["Rule of law", "Trespass", "Executive power", "Police"],
+    gist: "Government messengers break into a writer's house and seize his papers under a warrant issued by a Secretary of State, without any statute allowing it.",
+    principle: "The state and its officials can act only if the law allows them, and a government official has no power unless it can be found in statute or common law.",
+    facts: "John Entick, a writer who criticised the government, had his home entered by the King's messengers, led by Nathan Carrington. They broke open locks and took away his papers for several hours, acting under a warrant from the Secretary of State.",
+    held: "Lord Camden CJ held that the search was a trespass and was unlawful. The Secretary of State had no legal power to issue a general warrant, and a government cannot justify an act by saying it was done for state necessity. If it was law, it would be found in the books.",
+    significance: "A foundation of the rule of law and the limits of executive power. It is used to show that those in power must act according to the law.",
+    links: []
+  },
+  {
+    id: "liversidge-v-anderson-1941", name: "Liversidge v Anderson", cite: "[1942] AC 206", year: 1941, court: "HL",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: true,
+    tags: ["Wartime powers", "Dissent", "Judicial deference"],
+    gist: "A man is detained without trial during the Second World War because the Home Secretary believes he has hostile associations, and he challenges the detention in court.",
+    principle: "Where a statute lets a minister act on his own belief, the courts will not look behind that belief to test whether there were reasonable grounds for it.",
+    facts: "Regulation 18B of the Defence (General) Regulations 1939 allowed the Home Secretary to detain a person where he had reasonable cause to believe that the person was of hostile origin or associations. Liversidge was detained under it and claimed that the Home Secretary had no reasonable cause for his belief.",
+    held: "By a majority, the House of Lords held that the Home Secretary's belief was a matter for him, so the courts could not inquire into whether there were reasonable grounds for it. Lord Atkin dissented. He argued that reasonable cause is an objective test which the courts must be able to review, and that the regulation should be read in favour of liberty.",
+    significance: "Often cited as a warning against judicial deference in wartime and as a key illustration of the rule of law through Lord Atkin's dissent. The majority's deferential approach was heavily criticised and has been largely abandoned in later cases such as Ridge v Baldwin (1964) and Anisminic v Foreign Compensation Commission (1969).",
+    links: ["anisminic-v-foreign-compensation-commission-1969", "entick-v-carrington-1765"]
+  },
+  {
+    id: "anisminic-v-foreign-compensation-commission-1969", name: "Anisminic v Foreign Compensation Commission", cite: "[1969] 2 AC 147", year: 1969, court: "HL",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: true,
+    tags: ["Ouster clause", "Judicial review", "Error of law"],
+    gist: "A company is refused compensation after a commission misreads the rules, and a law says the commission's decisions cannot be questioned in any court.",
+    principle: "A clause saying a decision cannot be questioned in court does not protect a decision that is a nullity, such as one reached after an error of law going to jurisdiction.",
+    facts: "Anisminic, a British company, had lost property in Egypt and applied to the Foreign Compensation Commission for compensation. The Commission rejected the claim after reading the relevant rules in a way the courts later held to be wrong. A statute said that the Commission's determinations could not be questioned in any court.",
+    held: "The House of Lords held that the Commission had made an error of law which went to its jurisdiction, so its determination was a nullity. The ouster clause did not protect a nullity, so the courts could review the Commission's decision.",
+    significance: "Key authority on judicial review and ouster clauses, and an example of the courts limiting Parliament's attempts to exclude review, which raises the tension between parliamentary sovereignty and the rule of law. The reasoning on jurisdictional and non-jurisdictional errors has been narrowed in later cases, including Page v Hull University Court (1993).",
+    links: ["liversidge-v-anderson-1941", "entick-v-carrington-1765"]
+  },
+  {
+    id: "council-of-civil-service-unions-v-minister-for-the-civil-service-1984", name: "Council of Civil Service Unions v Minister for the Civil Service", cite: "[1985] AC 374", year: 1984, court: "HL",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: true,
+    tags: ["Prerogative power", "National security", "Judicial review", "GCHQ"],
+    gist: "Staff at a government listening centre are banned from union membership by an instruction issued without consultation, and the unions challenge the decision in court.",
+    principle: "Prerogative powers are subject to judicial review, but the government may refuse prior consultation where national security is genuinely at stake.",
+    facts: "In 1984 the government, using a prerogative power, changed the terms of employment of staff at GCHQ so that they could no longer be members of trade unions. The change was made without prior consultation. The civil service unions applied for judicial review, arguing that the staff should have been consulted first.",
+    held: "The House of Lords held that the decision was reviewable even though it was made under the prerogative. The government had shown that national security was at stake, however, and the Lords accepted that prior consultation could be withheld for that reason. The unions' claim failed on procedural fairness. Lord Diplock set out the grounds of review as illegality, irrationality and procedural impropriety.",
+    significance: "Confirms that prerogative powers can be reviewed, and sets out the three grounds of judicial review that students should know. It also shows the courts giving the government wide latitude where national security is raised. It is useful in essays on the rule of law and the limits of executive power.",
+    links: ["liversidge-v-anderson-1941", "associated-provincial-picture-houses-ltd-v-wednesbury-corporation-1947"]
+  },
+  {
+    id: "m-v-home-office-1993", name: "M v Home Office", cite: "[1994] 1 AC 377", year: 1993, court: "HL",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: true,
+    tags: ["Rule of law", "Contempt of court", "Executive power", "Public authority"],
+    gist: "A man seeking asylum is deported in breach of a judge's order, and the Home Secretary is accused of being in contempt of court.",
+    principle: "The courts can grant injunctions against ministers, and a minister can be found in contempt of court in his official capacity, since no one is above the law.",
+    facts: "M, a teacher from Zaire, claimed asylum in the UK. The judge asked for an undertaking that he would not be removed, but he was put on a plane. The judge ordered his return. The Home Secretary, Kenneth Baker, said that the courts had no power to make orders against ministers.",
+    held: "The House of Lords held that the Home Secretary was in contempt of court in his official capacity. The courts have the power to enforce the law against ministers and the Crown, otherwise the rule of law would be weakened.",
+    significance: "A key case on the rule of law and the limits of executive power. It follows Entick v Carrington.",
+    links: ["entick-v-carrington-1765"]
+  },
+  {
+    id: "shaw-v-dpp-1961", name: "Shaw v DPP", cite: "[1962] AC 220", year: 1961, court: "HL",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: true,
+    tags: ["Public morals", "Hart-Devlin debate", "Dissent"],
+    gist: "A man publishes a directory of prostitutes with their contact details and is convicted of conspiring to corrupt public morals, an offence that no Act had created.",
+    principle: "The courts have a residual power to protect the moral fabric of society by punishing conduct that is corrupting public morals, even where Parliament has not made it an offence.",
+    facts: "Shaw published the Ladies' Directory, which gave details of prostitutes and the services they offered. He was convicted of living on the earnings of prostitution, publishing an obscene article, and conspiracy to corrupt public morals.",
+    held: "The House of Lords upheld the conviction for conspiracy to corrupt public morals. Viscount Simonds said that the courts are the custodians of public morals and have a residual power to create new offences. Lord Reid dissented.",
+    significance: "A key case in the Hart-Devlin debate on whether the law should enforce morality. Lord Devlin supported this approach and H L A Hart criticised it.",
+    links: ["r-v-brown-1993"]
+  },
+  {
+    id: "dudgeon-v-united-kingdom-1981", name: "Dudgeon v United Kingdom", cite: "", year: 1981, court: "ECtHR",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: true,
+    tags: ["Homosexuality", "Article 8", "Northern Ireland", "Morality"],
+    gist: "A gay man in Northern Ireland complains that the criminal law makes consensual sexual activity between men a crime, and takes his case to Strasbourg.",
+    principle: "Criminal laws that punish consensual adult sexual conduct in private interfere with the right to respect for private life under Article 8, and must be necessary in a democratic society.",
+    facts: "Jeffrey Dudgeon lived in Northern Ireland, where consensual homosexual acts between men were criminal offences. He had not been prosecuted, but he said the laws affected his private life and that he lived in fear of prosecution. He complained to the European Commission of Human Rights, and the case went to the European Court of Human Rights.",
+    held: "The Court held, by a majority, that the criminal laws breached Article 8. Protecting morals was a legitimate aim, but the blanket ban was not necessary in a democratic society. The Court found the interference disproportionate, so the UK had violated Mr Dudgeon's right to respect for his private life.",
+    significance: "Shows the European Court rejecting a purely moral justification for criminal law, which is central to the Hart-Devlin debate. It contrasts with the English courts' approach in Shaw v DPP (1961) and Knuller (1972). The UK later reformed the law in Northern Ireland.",
+    links: ["shaw-v-dpp-1961", "knuller-publishing-printing-and-promotions-ltd-v-dpp-1972", "r-v-brown-1993"]
+  },
+  {
+    id: "knuller-publishing-printing-and-promotions-ltd-v-dpp-1972", name: "Knuller (Publishing, Printing and Promotions) Ltd v DPP", cite: "[1973] AC 435", year: 1972, court: "HL",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: false,
+    tags: ["Public morals", "Public decency", "Hart-Devlin debate"],
+    gist: "A magazine publishes adverts by men looking for same-sex partners, and the publishers are charged with corrupting public morals.",
+    principle: "Conspiracy to corrupt public morals and to outrage public decency are offences at common law, but the courts should be cautious about creating new offences.",
+    facts: "The International Times published contact ads from homosexual men looking for partners. This was after the 1967 Act had decriminalised some private homosexual acts. The publishers were convicted of conspiracy to corrupt public morals and of conspiracy to outrage public decency.",
+    held: "The House of Lords upheld the convictions, and treated Shaw v DPP as binding, although some judges doubted it. They said that the courts should not extend the offences beyond what had been decided, and that new crimes were for Parliament.",
+    significance: "Shows the debate over whether the law should enforce morality, following Shaw. It also confirmed that outraging public decency is a common law offence.",
+    links: ["shaw-v-dpp-1961", "r-v-brown-1993"]
+  },
+  {
+    id: "gillick-v-west-norfolk-and-wisbech-aha-1985", name: "Gillick v West Norfolk and Wisbech AHA", cite: "[1986] AC 112", year: 1985, court: "HL",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-autonomy", key: true,
+    tags: ["Children", "Consent", "Gillick competence", "Parental rights"],
+    gist: "A mother objects to health guidance that lets doctors give contraceptive advice to girls under 16 without their parents knowing or agreeing.",
+    principle: "A child under 16 can consent to medical treatment, including contraceptive advice, if she has sufficient understanding and intelligence to fully understand what is proposed.",
+    facts: "Health authorities followed government guidance that allowed doctors to give contraceptive advice and treatment to girls under 16 without parental consent in some cases. Mrs Gillick, the mother of daughters under 16, asked the court to declare that the guidance was unlawful.",
+    held: "The Court of Appeal ruled in her favour, but the House of Lords, by a majority, held that doctors could give contraceptive advice and treatment to a child under 16 without parental consent, provided the child had sufficient understanding and the doctor acted in her best interests. Parental rights decline as the child gains maturity.",
+    significance: "The source of the Gillick competence test, which is still applied to children's consent to medical treatment. It is used in essays on autonomy against protection, and on the moral and legal limits of parental authority. It is a case about medical treatment and does not give an age of consent for other purposes.",
+    links: ["r-v-brown-1993", "airedale-nhs-trust-v-bland-1993"]
+  },
+  {
+    id: "airedale-nhs-trust-v-bland-1993", name: "Airedale NHS Trust v Bland", cite: "[1993] AC 789", year: 1993, court: "HL",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-life-death", key: true,
+    tags: ["Medical", "Sanctity of life", "Best interests", "Policy"],
+    gist: "A young man in a persistent vegetative state after a stadium disaster has no hope of recovery, and his doctors want to stop feeding him.",
+    principle: "It is lawful to withdraw life-sustaining treatment from a patient in a persistent vegetative state if continuing is not in the patient's best interests, as it is an omission and not an act.",
+    facts: "Tony Bland was crushed in the Hillsborough disaster and was in a persistent vegetative state for over three years. He was kept alive by artificial feeding. His doctors and family wanted to stop, and the hospital applied for a declaration that this would be lawful.",
+    held: "The House of Lords granted the declaration. Stopping artificial feeding was an omission and not a positive act, and doctors were not obliged to continue treatment that did not benefit him. The sanctity of life is not absolute. Several judges said that Parliament should look at the issue.",
+    significance: "A leading case on the legal and ethical boundaries of life and death, where law and morality interact. It also draws a sharp line between acts and omissions.",
+    links: ["r-pretty-v-dpp-2001"]
+  },
+  {
+    id: "r-pretty-v-dpp-2001", name: "R (Pretty) v DPP", cite: "[2001] UKHL 61", year: 2001, court: "HL",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-life-death", key: true,
+    tags: ["Assisted suicide", "Article 2", "Medical", "Policy"],
+    gist: "A woman with motor neurone disease who wants her husband to help her to die asks for a promise that he will not be prosecuted.",
+    principle: "There is no right to die under Article 2, and the ban on assisting suicide in the Suicide Act 1961 does not breach Article 8.",
+    facts: "Diane Pretty had motor neurone disease and was close to death. She wanted to die with her husband's help, but this would be assisted suicide, an offence under s2 Suicide Act 1961. She asked the DPP to promise that he would not prosecute, and the DPP refused.",
+    held: "The House of Lords held that the DPP could not give such an undertaking. Article 2 protects the right to life and does not include a right to die. Article 8 was not breached, or if it was, the interference was justified to protect vulnerable people.",
+    significance: "A leading case on the criminal law of assisted dying. The European Court of Human Rights agreed in Pretty v UK (2002). It led to the later case of Purdy and the DPP policy.",
+    links: ["airedale-nhs-trust-v-bland-1993"]
+  },
+  {
+    id: "r-purdy-v-dpp-2009", name: "R (Purdy) v DPP", cite: "[2009] UKHL 45", year: 2009, court: "HL",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-life-death", key: true,
+    tags: ["Assisted suicide", "Article 8", "Medical", "Policy"],
+    gist: "A woman with multiple sclerosis wants her husband to be able to take her abroad to die, and asks the DPP to say when he would be prosecuted.",
+    principle: "Article 8 requires the law on prosecuting assisted suicide to be clear and accessible, so the DPP had to publish the factors that would decide whether to prosecute.",
+    facts: "Debbie Purdy had multiple sclerosis and wanted to travel to Switzerland for an assisted death when her life became unbearable. She was afraid that her husband would be prosecuted for helping her. She asked the DPP to say how he would decide whether to prosecute.",
+    held: "The House of Lords held that the DPP's policy was not clear enough to satisfy Article 8, which required the law to be foreseeable. The DPP was ordered to publish a policy setting out the facts and factors he would take into account.",
+    significance: "Led to the DPP's published policy on assisted suicide in 2010. The House of Lords did not change the law, which stayed in the hands of Parliament.",
+    links: ["r-pretty-v-dpp-2001", "airedale-nhs-trust-v-bland-1993"]
+  },
+  {
+    id: "r-nicklinson-v-ministry-of-justice-2014", name: "R (Nicklinson) v Ministry of Justice", cite: "[2014] UKSC 38", year: 2014, court: "UKSC",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-life-death", key: true,
+    tags: ["Assisted dying", "Separation of powers", "Medical", "Policy"],
+    gist: "A man with locked-in syndrome wants a doctor to be able to end his life without being prosecuted for murder, and asks the court to change the law.",
+    principle: "The courts should be reluctant to declare the ban on assisted suicide incompatible with Article 8, because it is a moral question that Parliament is best placed to decide.",
+    facts: "Tony Nicklinson was paralysed after a stroke and could not end his own life. He asked the court to declare that a doctor could lawfully help him, or that the law on murder and assisted suicide was incompatible with Article 8. After he died, his wife continued the case. Others with similar claims joined.",
+    held: "By a majority the Supreme Court refused to make a declaration of incompatibility, as Parliament was considering the issue and it was a matter for it. Some judges said that the court might do so in the future if Parliament did not act.",
+    significance: "A leading case on the respective roles of the courts and Parliament in controversial moral questions. It followed Pretty and Purdy.",
+    links: ["r-purdy-v-dpp-2009", "r-pretty-v-dpp-2001"]
+  }
+);
