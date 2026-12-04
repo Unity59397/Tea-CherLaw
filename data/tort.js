@@ -69,6 +69,17 @@ window.TC_CASES.push(
     links: ["stovin-v-wise-1996"]
   },
   {
+    id: "smith-v-littlewoods-organisation-ltd-1987", name: "Smith v Littlewoods Organisation Ltd", cite: "[1987] AC 241", year: 1987, court: "HL",
+    area: "tort", topic: "to-negligence", sub: "ng-public", key: false,
+    tags: ["Omissions", "Third party", "Fire"],
+    gist: "Vandals break into an empty cinema and start a fire, which spreads to and damages neighbouring buildings.",
+    principle: "There is generally no duty to prevent a third party from harming others, unless there is a special relationship, a known danger, or the defendant created the risk.",
+    facts: "Littlewoods bought an old cinema to demolish it and left it empty. Without Littlewoods knowing, children and vandals got in and lit fires. One fire spread and damaged the claimants' neighbouring property.",
+    held: "The House of Lords held Littlewoods not liable. It did not know about the earlier break-ins or fires, and it was not reasonably foreseeable that vandals would start a fire that would spread.",
+    significance: "Lord Goff's speech sets out the limited situations in which a person can be liable for harm done by third parties. It was relied on in Michael v Chief Constable of South Wales.",
+    links: ["home-office-v-dorset-yacht-co-ltd-1970", "michael-v-chief-constable-of-south-wales-police-2015"]
+  },
+  {
     id: "stovin-v-wise-1996", name: "Stovin v Wise", cite: "[1996] AC 923", year: 1996, court: "HL",
     area: "tort", topic: "to-negligence", sub: "ng-public", key: false,
     tags: ["Public authority", "Omissions", "Dissent", "Motoring"],
@@ -146,6 +157,17 @@ window.TC_CASES.push(
     links: ["bolam-v-friern-hospital-management-committee-1957"]
   },
   {
+    id: "montgomery-v-lanarkshire-health-board-2015", name: "Montgomery v Lanarkshire Health Board", cite: "[2015] UKSC 11", year: 2015, court: "UKSC",
+    area: "tort", topic: "to-negligence", sub: "ng-breach", key: true,
+    tags: ["Medical", "Informed consent", "Patient autonomy"],
+    gist: "A diabetic mother is not told about a known risk of a difficult birth for large babies, and her son is born with severe disabilities.",
+    principle: "A doctor must take reasonable care to tell a patient about any material risks of a treatment and of reasonable alternatives. What is material is judged from the patient's point of view, not by medical opinion alone.",
+    facts: "Mrs Montgomery was diabetic and small, so her baby was likely to be large. Her obstetrician did not tell her about the risk of shoulder dystocia in a vaginal birth, or offer a caesarean, because she thought Mrs Montgomery would then choose a caesarean. Her son was starved of oxygen during the birth and was left disabled.",
+    held: "The Supreme Court held that the doctor was in breach of duty. On advice about risks, the Bolam test no longer applies. A risk is material if a reasonable person in the patient's position would think it significant, or the doctor knows this patient would.",
+    significance: "Replaced Bolam for the duty to warn of risks, reflecting patient autonomy. Bolam, as qualified by Bolitho, still applies to diagnosis and treatment.",
+    links: ["bolam-v-friern-hospital-management-committee-1957", "bolitho-v-city-and-hackney-health-authority-1997"]
+  },
+  {
     id: "paris-v-stepney-borough-council-1951", name: "Paris v Stepney Borough Council", cite: "[1951] AC 367", year: 1951, court: "HL",
     area: "tort", topic: "to-negligence", sub: "ng-breach", key: false,
     tags: ["Employment", "Severity of harm", "Vulnerable claimant"],
@@ -188,6 +210,39 @@ window.TC_CASES.push(
     held: "The Court of Appeal held that the fire authority was not liable. The need to save a life justified taking a risk that would not be acceptable for an ordinary commercial purpose.",
     significance: "A classic example of the utility of the defendant's conduct as a factor in breach of duty.",
     links: ["latimer-v-aec-ltd-1953"]
+  },
+  {
+    id: "wells-v-cooper-1958", name: "Wells v Cooper", cite: "[1958] 2 QB 265", year: 1958, court: "CA",
+    area: "tort", topic: "to-negligence", sub: "ng-breach", key: false,
+    tags: ["Standard of care", "Amateur", "DIY"],
+    gist: "A homeowner fits a new door handle himself, and it comes away in a visitor's hand so that he falls down the steps.",
+    principle: "A person doing a task that an ordinary householder would do himself is judged by the standard of a reasonably competent amateur, not a professional.",
+    facts: "Mr Cooper, a competent amateur carpenter, fitted a new handle to his back door using short screws. Mr Wells, a fisherman delivering fish, pulled on the handle in a strong wind. It came off and he fell backwards and was injured.",
+    held: "The Court of Appeal held that Cooper was not negligent. Fixing a door handle was the sort of job a householder would normally do, and he had done it as well as a reasonably competent amateur would.",
+    significance: "Shows the standard of care for amateurs. Compare Nettleship v Weston, where a learner driver gets no allowance for inexperience.",
+    links: ["nettleship-v-weston-1971"]
+  },
+  {
+    id: "haley-v-london-electricity-board-1964", name: "Haley v London Electricity Board", cite: "[1965] AC 778", year: 1964, court: "HL",
+    area: "tort", topic: "to-negligence", sub: "ng-breach", key: false,
+    tags: ["Vulnerable claimant", "Foreseeability", "Disability"],
+    gist: "A blind man walking to work trips over a hammer left to mark a hole in the pavement, falls and becomes deaf.",
+    principle: "The standard of care must take account of the people who are likely to be affected, including those with disabilities, if it is foreseeable that they will be there.",
+    facts: "Workmen dug a trench in a London pavement and protected it only by leaning a long-handled hammer across one end. This was enough to warn a sighted person. Mr Haley, who was blind, did not detect it with his stick, tripped and fell, and was left almost completely deaf.",
+    held: "The House of Lords held the Board liable. It was foreseeable that blind people would walk along a city pavement, and the precautions had to be adequate for them as well.",
+    significance: "Shows that the reasonable person must think about vulnerable people who are likely to be affected. Compare Paris v Stepney BC on known vulnerability.",
+    links: ["paris-v-stepney-borough-council-1951"]
+  },
+  {
+    id: "condon-v-basi-1985", name: "Condon v Basi", cite: "[1985] 1 WLR 866", year: 1985, court: "CA",
+    area: "tort", topic: "to-negligence", sub: "ng-breach", key: false,
+    tags: ["Sport", "Standard of care"],
+    gist: "In a local amateur football match, a player makes a late, reckless sliding tackle and breaks an opponent's leg.",
+    principle: "Players in a sport owe each other a duty of care, judged by what is reasonable in the circumstances of the game.",
+    facts: "During a Sunday league football match, Basi made a sliding tackle on Condon after Condon had played the ball. The tackle was late and made in a reckless way, and it broke Condon's leg. The referee sent Basi off.",
+    held: "The Court of Appeal held Basi liable in negligence. The standard is that of a reasonable player in the circumstances, and a reckless, dangerous foul fell well below it.",
+    significance: "Shows that consent to the ordinary risks of a sport does not cover dangerous play. Useful alongside Bolton v Stone on sport and negligence.",
+    links: ["bolton-v-stone-1951"]
   },
   {
     id: "mullin-v-richards-1998", name: "Mullin v Richards", cite: "[1998] 1 WLR 1304", year: 1998, court: "CA",
@@ -267,6 +322,17 @@ window.TC_CASES.push(
     links: ["mcghee-v-national-coal-board-1972"]
   },
   {
+    id: "chester-v-afshar-2004", name: "Chester v Afshar", cite: "[2004] UKHL 41", year: 2004, court: "HL",
+    area: "tort", topic: "to-negligence", sub: "ng-factual", key: false,
+    tags: ["Medical", "Informed consent", "Causation"],
+    gist: "A surgeon fails to warn a patient of a small risk of paralysis. She would still have had the operation, but on another day.",
+    principle: "Where a doctor fails to warn of a risk and the risk happens, causation may be satisfied on policy grounds even if the patient would have had the operation at some later time.",
+    facts: "Miss Chester had back surgery. The surgeon did not warn her of a 1 to 2 per cent risk of nerve damage. The operation was carried out without negligence, but the risk materialised and she was partly paralysed. She said that if warned she would have taken advice and had the operation later.",
+    held: "By 3 to 2, the House of Lords held the surgeon liable. Strict but-for causation was not met, but justice required a remedy because the duty to warn protects the patient's right to choose.",
+    significance: "A policy-based exception to the ordinary rules of causation. Often criticised, and often linked to Montgomery on informed consent.",
+    links: ["montgomery-v-lanarkshire-health-board-2015", "barnett-v-chelsea-and-kensington-hospital-management-committee-1968"]
+  },
+  {
     id: "mckew-v-holland-and-hannen-and-cubitts-scotland-ltd-1969", name: "McKew v Holland and Hannen and Cubitts (Scotland) Ltd", cite: "[1969] 3 All ER 1621", year: 1969, court: "HL",
     area: "tort", topic: "to-negligence", sub: "ng-novus", key: true,
     tags: ["Novus actus interveniens", "Claimant's own act", "Employment"],
@@ -333,6 +399,28 @@ window.TC_CASES.push(
     links: ["hughes-v-lord-advocate-1963"]
   },
   {
+    id: "doughty-v-turner-manufacturing-co-ltd-1963", name: "Doughty v Turner Manufacturing Co Ltd", cite: "[1964] 1 QB 518", year: 1963, court: "CA",
+    area: "tort", topic: "to-negligence", sub: "ng-remoteness", key: false,
+    tags: ["Type of harm", "Foreseeability", "Employment"],
+    gist: "An asbestos lid is knocked into a vat of molten liquid, and moments later an unforeseeable chemical reaction makes the liquid erupt and burn a worker.",
+    principle: "A defendant is not liable where the harm came about in a way that was a different kind from the foreseeable risk.",
+    facts: "A worker accidentally knocked an asbestos cement lid into a vat of very hot molten liquid. There was no splash. A minute or two later the lid reacted chemically with the liquid, which erupted and burned Doughty. Nobody then knew that such a reaction could happen.",
+    held: "The Court of Appeal held the employer not liable. A splash burn was foreseeable, but the eruption from a chemical reaction was a different kind of harm, so it was too remote.",
+    significance: "Usually contrasted with Hughes v Lord Advocate, which took a wider view of the type of harm. It shows how hard it can be to predict how a court will describe the type of harm.",
+    links: ["hughes-v-lord-advocate-1963", "overseas-tankship-uk-ltd-v-morts-dock-and-engineering-co-ltd-the-wagon-mound-no-1-1961"]
+  },
+  {
+    id: "bradford-v-robinson-rentals-ltd-1966", name: "Bradford v Robinson Rentals Ltd", cite: "[1967] 1 WLR 337", year: 1966, court: "HC",
+    area: "tort", topic: "to-negligence", sub: "ng-remoteness", key: false,
+    tags: ["Type of harm", "Employment", "Cold"],
+    gist: "A van driver is sent on a long trip in severe winter weather in an unheated van, and gets frostbite.",
+    principle: "If the general type of harm was foreseeable, the defendant is liable even if the exact injury was unusual.",
+    facts: "An employer sent Bradford on a journey of about 450 miles in a van with no working heater and a broken window, during a very cold winter. He suffered frostbite.",
+    held: "Rees J held the employer liable. Injury from extreme cold was foreseeable. Frostbite was an injury of that type, even though frostbite itself is rare in England.",
+    significance: "Applies the Wagon Mound test with a broad view of the type of harm, like Hughes v Lord Advocate.",
+    links: ["hughes-v-lord-advocate-1963"]
+  },
+  {
     id: "the-wagon-mound-no-2-1966", name: "Overseas Tankship (UK) Ltd v The Miller Steamship Co (The Wagon Mound (No 2))", cite: "[1967] 1 AC 617", year: 1966, court: "PC",
     area: "tort", topic: "to-negligence", sub: "ng-remoteness", key: false,
     tags: ["Foreseeability", "Small risk", "Oil spill"],
@@ -377,6 +465,17 @@ window.TC_CASES.push(
     links: ["alcock-v-chief-constable-of-south-yorkshire-1991", "page-v-smith-1995"]
   },
   {
+    id: "paul-v-royal-wolverhampton-nhs-trust-2024", name: "Paul v Royal Wolverhampton NHS Trust", cite: "[2024] UKSC 1", year: 2024, court: "UKSC",
+    area: "tort", topic: "to-negligence", sub: "ng-psych", key: true,
+    tags: ["Secondary victim", "Medical", "Family"],
+    gist: "Two young girls see their father collapse and die in the street from a heart condition that hospital doctors had negligently failed to diagnose over a year earlier.",
+    principle: "A secondary victim can claim only for witnessing an accident, meaning an external event that causes injury. Seeing a death or illness caused by earlier medical negligence is not enough.",
+    facts: "Hospital doctors negligently failed to diagnose Mr Paul's heart disease. About 14 months later he had a heart attack on a family outing and died. His daughters, aged 12 and 9, saw him collapse and suffered psychiatric injury. Similar claims were heard with theirs.",
+    held: "By 6 to 1, the Supreme Court held that no duty was owed to the daughters. Secondary victim claims depend on witnessing an accident, and a medical crisis caused by earlier negligence is not one. Lord Burrows dissented.",
+    significance: "The leading modern case on secondary victims. It confirms and limits Alcock, and largely closes claims by relatives who witness a death caused by medical negligence.",
+    links: ["alcock-v-chief-constable-of-south-yorkshire-1991", "white-v-chief-constable-of-south-yorkshire-1998"]
+  },
+  {
     id: "bourhill-v-young-1942", name: "Bourhill v Young", cite: "[1943] AC 92", year: 1942, court: "HL",
     area: "tort", topic: "to-negligence", sub: "ng-psych", key: false,
     tags: ["Foreseeability", "Ordinary fortitude", "Motoring"],
@@ -388,6 +487,17 @@ window.TC_CASES.push(
     links: ["mcloughlin-v-obrian-1982"]
   },
   {
+    id: "chadwick-v-british-railways-board-1967", name: "Chadwick v British Railways Board", cite: "[1967] 1 WLR 912", year: 1967, court: "HC",
+    area: "tort", topic: "to-negligence", sub: "ng-psych", key: false,
+    tags: ["Rescuers", "Psychiatric injury", "Train crash"],
+    gist: "A man who lives near a railway line helps for hours at the scene of a terrible train crash, and later suffers a psychiatric illness.",
+    principle: "A rescuer who is in physical danger and suffers psychiatric injury from what he experiences at the scene can recover.",
+    facts: "After the Lewisham rail crash in 1957, in which 90 people died, Mr Chadwick went to help and worked through the night among the dead and injured inside the wreckage. He developed an anxiety neurosis and his estate claimed damages.",
+    held: "Waller J held the Board liable. It was foreseeable that people would come to help, and that a rescuer might suffer shock. Chadwick was owed a duty as a rescuer.",
+    significance: "The classic rescuer case. White v Chief Constable of South Yorkshire later explained that rescuers recover as primary victims only if they were in physical danger or reasonably believed they were, as Chadwick was inside the wreckage.",
+    links: ["white-v-chief-constable-of-south-yorkshire-1998"]
+  },
+  {
     id: "mcloughlin-v-obrian-1982", name: "McLoughlin v O'Brian", cite: "[1983] 1 AC 410", year: 1982, court: "HL",
     area: "tort", topic: "to-negligence", sub: "ng-psych", key: false,
     tags: ["Secondary victim", "Aftermath", "Policy"],
@@ -397,6 +507,17 @@ window.TC_CASES.push(
     held: "The House of Lords allowed her claim. Seeing her family at the hospital about two hours later, before they had been cleaned up, was part of the immediate aftermath of the crash. Her illness was a foreseeable result, and policy did not require the claim to fail.",
     significance: "Extended liability to the “aftermath” of an incident. It was a basis for the control mechanisms in Alcock.",
     links: ["alcock-v-chief-constable-of-south-yorkshire-1991", "bourhill-v-young-1942"]
+  },
+  {
+    id: "mcfarlane-v-ee-caledonia-ltd-1993", name: "McFarlane v EE Caledonia Ltd", cite: "[1994] 2 All ER 1", year: 1993, court: "CA",
+    area: "tort", topic: "to-negligence", sub: "ng-psych", key: false,
+    tags: ["Bystander", "Psychiatric injury", "Oil rig"],
+    gist: "A worker on a support boat watches the Piper Alpha oil rig burn and explode from a distance, and suffers psychiatric illness.",
+    principle: "A bystander who is not in danger and has no close tie to the victims cannot recover for psychiatric injury.",
+    facts: "Mr McFarlane was on a support vessel about 550 metres from Piper Alpha when the rig caught fire and exploded in 1988, killing 167 people. He was not physically hurt and the boat was not in real danger. He suffered psychiatric injury from what he saw.",
+    held: "The Court of Appeal held that he could not recover. He was not a primary victim because he was not in actual danger and could not reasonably have thought he was. As a bystander with no close tie to those killed, he could not satisfy Alcock.",
+    significance: "Confirms the Alcock limit on bystanders. Often used in essays on whether the control mechanisms are fair.",
+    links: ["alcock-v-chief-constable-of-south-yorkshire-1991"]
   },
   {
     id: "hedley-byrne-and-co-ltd-v-heller-and-partners-ltd-1963", name: "Hedley Byrne & Co Ltd v Heller & Partners Ltd", cite: "[1964] AC 465", year: 1963, court: "HL",
@@ -487,6 +608,28 @@ window.TC_CASES.push(
     links: ["jolley-v-sutton-london-borough-council-2000"]
   },
   {
+    id: "haseldine-v-ca-daw-and-son-ltd-1941", name: "Haseldine v CA Daw & Son Ltd", cite: "[1941] 2 KB 343", year: 1941, court: "CA",
+    area: "tort", topic: "to-occupiers", sub: "ol-1957", key: false,
+    tags: ["Independent contractor", "Lift", "Occupier"],
+    gist: "A lift in a block of flats falls to the bottom of its shaft because specialist repairers did the work badly, and a visitor is injured.",
+    principle: "An occupier who reasonably uses a competent independent contractor for technical work is not liable for that contractor's negligence.",
+    facts: "The owners of a block of flats employed a firm of lift engineers to repair the lift. The engineers did the work negligently. The lift fell and injured Mr Haseldine, a visitor.",
+    held: "The Court of Appeal held that the owners were not liable, because they had reasonably trusted a competent specialist with work they could not check themselves. The lift engineers were liable.",
+    significance: "The basis of s2(4)(b) Occupiers' Liability Act 1957 on independent contractors. Compare Woodward v Mayor of Hastings, where simple cleaning work could easily have been checked.",
+    links: ["wheat-v-e-lacon-and-co-ltd-1966"]
+  },
+  {
+    id: "phipps-v-rochester-corporation-1955", name: "Phipps v Rochester Corporation", cite: "[1955] 1 QB 450", year: 1955, court: "HC",
+    area: "tort", topic: "to-occupiers", sub: "ol-1957", key: false,
+    tags: ["Children", "Parental responsibility", "Occupier"],
+    gist: "A five-year-old boy out picking blackberries with his seven-year-old sister falls into an open trench on a building site and breaks his leg.",
+    principle: "An occupier can expect that the parents of very young children will not let them go unaccompanied to dangerous places, and is not liable if they do.",
+    facts: "The council was building houses and had dug a deep trench on open land that local children used to play on. A five-year-old boy went there with his seven-year-old sister and fell into the trench.",
+    held: "Devlin J held that the council was not liable. A reasonable occupier is entitled to assume that parents will not let very young children wander unaccompanied into such places. Responsibility for young children rests mainly with their parents.",
+    significance: "Balances the duty to child visitors under s2(3)(a) OLA 1957 with the responsibility of parents. Compare Glasgow Corporation v Taylor.",
+    links: ["glasgow-corporation-v-taylor-1922", "jolley-v-sutton-london-borough-council-2000"]
+  },
+  {
     id: "roles-v-nathan-1963", name: "Roles v Nathan", cite: "[1963] 1 WLR 1117", year: 1963, court: "CA",
     area: "tort", topic: "to-occupiers", sub: "ol-1957", key: false,
     tags: ["Specialist visitors", "Warnings", "Chimney sweeps"],
@@ -507,6 +650,17 @@ window.TC_CASES.push(
     held: "The House of Lords held the council liable. The risk that children would play on the boat and be injured was foreseeable. It did not matter that the precise way in which the injury happened, the boat collapsing as they jacked it up, was unexpected.",
     significance: "Shows that occupiers must take particular care towards children. It applies the broad approach to remoteness in Hughes v Lord Advocate.",
     links: ["hughes-v-lord-advocate-1963", "tomlinson-v-congleton-borough-council-2003"]
+  },
+  {
+    id: "darby-v-national-trust-2001", name: "Darby v National Trust", cite: "[2001] EWCA Civ 189", year: 2001, court: "CA",
+    area: "tort", topic: "to-occupiers", sub: "ol-1957", key: false,
+    tags: ["Obvious risk", "Warnings", "Drowning"],
+    gist: "A man drowns while swimming in a pond on National Trust land, and his widow says there should have been warning signs.",
+    principle: "An occupier does not have to warn adult visitors about risks that are obvious.",
+    facts: "Mr Darby drowned while swimming in a pond at a National Trust property. Other people often swam there. His widow argued that the Trust should have put up notices warning against swimming.",
+    held: "The Court of Appeal held the Trust not liable. The risk of drowning in an open pond was obvious to any adult, so no warning was needed. A sign would have told him nothing he did not already know.",
+    significance: "Confirms the obvious risk principle for lawful visitors. It fits with Tomlinson v Congleton BC on personal responsibility.",
+    links: ["tomlinson-v-congleton-borough-council-2003"]
   },
   {
     id: "tomlinson-v-congleton-borough-council-2003", name: "Tomlinson v Congleton Borough Council", cite: "[2003] UKHL 47", year: 2003, court: "HL",
@@ -542,6 +696,39 @@ window.TC_CASES.push(
     links: ["addie-v-dumbreck-1929", "tomlinson-v-congleton-borough-council-2003"]
   },
   {
+    id: "revill-v-newbery-1995", name: "Revill v Newbery", cite: "[1996] QB 567", year: 1995, court: "CA",
+    area: "tort", topic: "to-occupiers", sub: "ol-1984", key: false,
+    tags: ["Trespasser", "Illegality", "Contributory negligence"],
+    gist: "An elderly man guarding his allotment shed fires a shotgun through a hole in the door at night and injures a burglar.",
+    principle: "An occupier owes a duty even to a trespasser who is committing a crime, and the claimant's illegality does not automatically defeat his claim.",
+    facts: "Newbery, aged 76, slept in his allotment shed to protect his property after break-ins. When Revill tried to break in at night, Newbery fired a shotgun through a small hole in the door and injured him.",
+    held: "The Court of Appeal held Newbery liable in negligence, applying the standard in the 1984 Act. The defence of illegality did not apply. Revill's damages were reduced by two-thirds for contributory negligence.",
+    significance: "Shows that trespassers, even criminals, are owed a duty of reasonable care. The decision was controversial and led to s329 Criminal Justice Act 2003, which limits claims by criminals against householders.",
+    links: ["british-railways-board-v-herrington-1972"]
+  },
+  {
+    id: "ratcliff-v-mcconnell-1998", name: "Ratcliff v McConnell", cite: "[1999] 1 WLR 670", year: 1998, court: "CA",
+    area: "tort", topic: "to-occupiers", sub: "ol-1984", key: false,
+    tags: ["Trespasser", "Obvious risk", "Student"],
+    gist: "A student climbs over a locked gate at night to go swimming in his college's closed pool, dives into the shallow end and is paralysed.",
+    principle: "Under the 1984 Act, an occupier owes no duty to warn an adult trespasser about an obvious risk that he chooses to take.",
+    facts: "Ratcliff, a 19-year-old student, had been drinking. He and friends climbed into the college's open-air swimming pool at night, when it was locked and closed for the winter. He dived into the shallow end, hit his head and was left tetraplegic.",
+    held: "The Court of Appeal held the college not liable. Ratcliff knew he was not allowed in and knew the risks of diving into shallow water. The danger was obvious, so there was no duty under s1(3) of the 1984 Act.",
+    significance: "An important trespasser case on obvious risks and personal responsibility, decided before Tomlinson.",
+    links: ["tomlinson-v-congleton-borough-council-2003", "keown-v-coventry-healthcare-nhs-trust-2006"]
+  },
+  {
+    id: "keown-v-coventry-healthcare-nhs-trust-2006", name: "Keown v Coventry Healthcare NHS Trust", cite: "[2006] EWCA Civ 39", year: 2006, court: "CA",
+    area: "tort", topic: "to-occupiers", sub: "ol-1984", key: false,
+    tags: ["Trespasser", "Children", "State of the premises"],
+    gist: "An 11-year-old boy climbs the outside of a hospital fire escape for fun, falls and is badly injured.",
+    principle: "The 1984 Act protects only against dangers due to the state of the premises. A risk that comes from the trespasser's own chosen activity is not covered.",
+    facts: "Keown, aged 11, climbed the underside of a fire escape at a hospital, showing off to friends. He fell about 30 feet and suffered serious injuries. He knew that what he was doing was dangerous.",
+    held: "The Court of Appeal held that the Trust was not liable. There was nothing wrong with the fire escape. The danger came from what Keown chose to do, not from the state of the premises.",
+    significance: "Applies Tomlinson to a child trespasser. Old enough children who know they are taking a risk are treated much like adults.",
+    links: ["tomlinson-v-congleton-borough-council-2003", "ratcliff-v-mcconnell-1998"]
+  },
+  {
     id: "st-helens-smelting-co-v-tipping-1865", name: "St Helen's Smelting Co v Tipping", cite: "(1865) 11 HL Cas 642", year: 1865, court: "HL",
     area: "tort", topic: "to-land", sub: "ld-nuisance", key: true,
     tags: ["Private nuisance", "Locality", "Industrial pollution"],
@@ -551,6 +738,17 @@ window.TC_CASES.push(
     held: "The House of Lords held the company liable. When property is physically damaged, it does not matter that the area is industrial. Locality only matters in questions of personal comfort.",
     significance: "Distinguishes between damage to property and interference with comfort, which is a key distinction in private nuisance.",
     links: ["sturges-v-bridgman-1879"]
+  },
+  {
+    id: "fearn-v-board-of-trustees-of-the-tate-gallery-2023", name: "Fearn v Board of Trustees of the Tate Gallery", cite: "[2023] UKSC 4", year: 2023, court: "UKSC",
+    area: "tort", topic: "to-land", sub: "ld-nuisance", key: true,
+    tags: ["Private nuisance", "Privacy", "Overlooking"],
+    gist: "Thousands of visitors to a gallery's viewing platform look straight into the glass-walled flats next door and take photos of the residents.",
+    principle: "Constant visual intrusion into a home can be a private nuisance. The question is whether the use of land is common and ordinary, and the public benefit of the use is no defence to liability.",
+    facts: "The Tate Modern opened a viewing platform on its new extension. Visitors could see straight into the glass-walled flats next door, and many watched, photographed and waved at the residents, some of whom put the pictures online.",
+    held: "By 3 to 2, the Supreme Court held that this was a nuisance. Running a viewing gallery that drew hundreds of thousands of visitors was not a common and ordinary use of land, and it substantially interfered with ordinary use of the homes. That the platform benefited the public was not a defence.",
+    significance: "The leading modern Supreme Court statement of private nuisance. It explains the 'give and take' between neighbours and confirms that public benefit goes to remedy, not liability.",
+    links: ["coventry-v-lawrence-2014", "hunter-v-canary-wharf-ltd-1997"]
   },
   {
     id: "sturges-v-bridgman-1879", name: "Sturges v Bridgman", cite: "(1879) 11 Ch D 852", year: 1879, court: "CA",
@@ -586,6 +784,17 @@ window.TC_CASES.push(
     links: ["sturges-v-bridgman-1879"]
   },
   {
+    id: "hollywood-silver-fox-farm-ltd-v-emmett-1936", name: "Hollywood Silver Fox Farm Ltd v Emmett", cite: "[1936] 2 KB 468", year: 1936, court: "HC",
+    area: "tort", topic: "to-land", sub: "ld-nuisance", key: false,
+    tags: ["Malice", "Noise", "Neighbours"],
+    gist: "In a quarrel with a neighbouring fox farm, a landowner has his son fire guns near the boundary during the breeding season so that the vixens will not breed.",
+    principle: "An act done maliciously to harm a neighbour can be a nuisance, even if the same act done for a good reason would be lawful.",
+    facts: "Emmett wanted the fox farm next door to remove a sign. When it refused, he had his son fire guns on his own land near the boundary during the breeding season, intending to frighten the vixens so that they would not breed or would kill their young.",
+    held: "Macnaghten J held that this was a nuisance and granted an injunction. Emmett's malicious purpose made the noise unreasonable, even though shooting on his own land would normally be lawful.",
+    significance: "Confirms Christie v Davey on malice in nuisance.",
+    links: ["christie-v-davey-1893"]
+  },
+  {
     id: "hunter-v-canary-wharf-ltd-1997", name: "Hunter v Canary Wharf Ltd", cite: "[1997] AC 655", year: 1997, court: "HL",
     area: "tort", topic: "to-land", sub: "ld-nuisance-parties", key: true,
     tags: ["Private nuisance", "Who can sue", "Proprietary interest"],
@@ -595,6 +804,17 @@ window.TC_CASES.push(
     held: "The House of Lords held that only those with an interest in the land, such as owners or tenants, could sue. It overruled Khorasandjian v Bush. It also held that interference with reception by the mere presence of a building is not actionable.",
     significance: "Sets the rules on who can sue in private nuisance. Harassment claims by those without an interest in land now fall under the Protection from Harassment Act 1997.",
     links: []
+  },
+  {
+    id: "malone-v-laskey-1907", name: "Malone v Laskey", cite: "[1907] 2 KB 141", year: 1907, court: "CA",
+    area: "tort", topic: "to-land", sub: "ld-nuisance-parties", key: false,
+    tags: ["Who can sue", "Proprietary interest"],
+    gist: "Vibrations from a neighbour's engine loosen a bracket in a house, and a water tank falls on the tenant's wife.",
+    principle: "Only a person with an interest in the land can sue in private nuisance.",
+    facts: "Vibration from an electricity generator on the defendants' land loosened a bracket holding a water tank in the claimant's house. The tank fell and injured Mrs Malone. She was the wife of the tenant's manager and had no interest in the property herself.",
+    held: "The Court of Appeal held that she could not sue in nuisance because she had no proprietary interest in the land.",
+    significance: "Confirmed by Hunter v Canary Wharf (1997), which overruled a case that had tried to depart from it.",
+    links: ["hunter-v-canary-wharf-ltd-1997"]
   },
   {
     id: "sedleigh-denfield-v-ocallaghan-1940", name: "Sedleigh-Denfield v O'Callaghan", cite: "[1940] AC 880", year: 1940, court: "HL",
@@ -608,6 +828,17 @@ window.TC_CASES.push(
     links: ["hunter-v-canary-wharf-ltd-1997"]
   },
   {
+    id: "leakey-v-national-trust-1979", name: "Leakey v National Trust", cite: "[1980] QB 485", year: 1979, court: "CA",
+    area: "tort", topic: "to-land", sub: "ld-nuisance-parties", key: false,
+    tags: ["Natural hazard", "Measured duty", "Landslip"],
+    gist: "A large natural mound on National Trust land, weakened by weather, slides onto the neighbours' houses below.",
+    principle: "An occupier who knows of a natural hazard on his land that threatens a neighbour must do what is reasonable in the circumstances to prevent the harm.",
+    facts: "Houses in Somerset stood below Burrow Mump, a large mound owned by the National Trust. The Trust knew the mound was unstable. After a dry summer and wet autumn, part of it slipped onto the claimants' land. The Trust refused to help.",
+    held: "The Court of Appeal held the Trust liable. It knew of the danger and could have taken reasonable steps. The duty is a measured one that takes account of the occupier's own resources.",
+    significance: "Extends Sedleigh-Denfield to natural hazards. Network Rail v Williams later applied it to Japanese knotweed.",
+    links: ["sedleigh-denfield-v-ocallaghan-1940"]
+  },
+  {
     id: "miller-v-jackson-1977", name: "Miller v Jackson", cite: "[1977] QB 966", year: 1977, court: "CA",
     area: "tort", topic: "to-land", sub: "ld-nuisance-defences", key: false,
     tags: ["Sport", "Coming to the nuisance", "Public interest", "Cricket"],
@@ -617,6 +848,17 @@ window.TC_CASES.push(
     held: "By a majority, the Court of Appeal held that the club was liable in negligence and nuisance. Coming to the nuisance was no defence. A different majority refused an injunction because of the public interest in village cricket, and awarded damages instead.",
     significance: "Shows the public interest affecting the remedy. Kennaway v Thompson (1981) took a stricter line in favour of injunctions, but Coventry v Lawrence (2014) supports weighing public interest when choosing between damages and an injunction.",
     links: ["sturges-v-bridgman-1879", "coventry-v-lawrence-2014"]
+  },
+  {
+    id: "kennaway-v-thompson-1980", name: "Kennaway v Thompson", cite: "[1981] QB 88", year: 1980, court: "CA",
+    area: "tort", topic: "to-land", sub: "ld-nuisance-defences", key: false,
+    tags: ["Injunction", "Noise", "Public interest"],
+    gist: "A woman builds a house by a lake, and the noise from motor-boat racing on the lake grows worse over the years.",
+    principle: "Where a nuisance is shown, the claimant is normally entitled to an injunction, and the public interest in the activity does not usually justify refusing one.",
+    facts: "Mrs Kennaway built a house next to a lake used by a motor-boat racing club. Over time the club held more and larger events with much noisier boats. She sued in nuisance.",
+    held: "The Court of Appeal granted an injunction that limited the number and noise of events rather than stopping all racing. It followed Shelfer and declined to follow the approach in Miller v Jackson.",
+    significance: "Shows that a court can tailor an injunction to allow some activity to continue. Its rejection of Miller v Jackson has been softened by Coventry v Lawrence.",
+    links: ["miller-v-jackson-1977", "shelfer-v-city-of-london-electric-lighting-co-1895", "coventry-v-lawrence-2014"]
   },
   {
     id: "rylands-v-fletcher-1868", name: "Rylands v Fletcher", cite: "(1868) LR 3 HL 330", year: 1868, court: "HL",
@@ -639,6 +881,28 @@ window.TC_CASES.push(
     held: "The House of Lords held the tannery not liable. Foreseeability of damage is a requirement under Rylands, as in nuisance, and the damage was not foreseeable at the time of the spills. Lord Goff said that pollution should be dealt with by statute.",
     significance: "Brought Rylands closer to nuisance and negligence by adding foreseeability. It signalled that environmental liability should be regulated by legislation.",
     links: ["rylands-v-fletcher-1868"]
+  },
+  {
+    id: "nichols-v-marsland-1876", name: "Nichols v Marsland", cite: "(1876) 2 Ex D 1", year: 1876, court: "CA",
+    area: "tort", topic: "to-land", sub: "ld-rylands", key: false,
+    tags: ["Act of God", "Defences", "Flooding"],
+    gist: "Exceptionally heavy rain causes artificial lakes on an estate to burst their banks and sweep away four bridges downstream.",
+    principle: "Act of God, an event of nature so extraordinary that no human foresight could provide against it, is a defence to Rylands v Fletcher.",
+    facts: "Mrs Marsland had artificial ornamental lakes on her land. A storm of quite exceptional violence caused them to overflow, and the escaping water destroyed four county bridges.",
+    held: "The Court of Appeal held her not liable. The rainfall was so extraordinary that it amounted to an act of God.",
+    significance: "The standard example of the act of God defence, although later courts have rarely accepted it, because severe weather is usually foreseeable.",
+    links: ["rylands-v-fletcher-1868"]
+  },
+  {
+    id: "rickards-v-lothian-1913", name: "Rickards v Lothian", cite: "[1913] AC 263", year: 1913, court: "PC",
+    area: "tort", topic: "to-land", sub: "ld-rylands", key: false,
+    tags: ["Non-natural use", "Third party", "Water"],
+    gist: "Someone blocks a washbasin on an upper floor of an office building and leaves the tap on, flooding the office below.",
+    principle: "Rylands v Fletcher requires a special use bringing increased danger to others, not the ordinary use of land; and the defendant is not liable for the deliberate act of a stranger.",
+    facts: "An unknown person blocked the overflow of a washbasin in a lavatory on the top floor of an office building and turned on the tap. Water overflowed and damaged the claimant's stock on a lower floor.",
+    held: "The Privy Council held the landlord not liable. A normal domestic water supply was not a non-natural use of land, and the flood was caused by the malicious act of a third party.",
+    significance: "Lord Moulton's definition of non-natural use is still cited, and the case also shows the defence of the act of a stranger. Compare Transco.",
+    links: ["rylands-v-fletcher-1868", "transco-plc-v-stockport-metropolitan-borough-council-2003"]
   },
   {
     id: "read-v-j-lyons-and-co-ltd-1946", name: "Read v J Lyons & Co Ltd", cite: "[1947] AC 156", year: 1946, court: "HL",
@@ -707,6 +971,17 @@ window.TC_CASES.push(
     links: ["lister-v-hesley-hall-ltd-2001"]
   },
   {
+    id: "various-claimants-v-wm-morrison-supermarkets-plc-2020", name: "Various Claimants v WM Morrison Supermarkets plc", cite: "[2020] UKSC 12", year: 2020, court: "UKSC",
+    area: "tort", topic: "to-vicarious", sub: "vl-course", key: true,
+    tags: ["Close connection", "Data leak", "Employment"],
+    gist: "An employee with a grudge leaks the payroll details of nearly 100,000 colleagues online to harm his employer.",
+    principle: "An employer is not vicariously liable where the employee was pursuing a personal vendetta rather than doing his job, even if his job gave him the opportunity.",
+    facts: "Skelton, a senior auditor at Morrisons, was given payroll data to send to the external auditors. Angry about an earlier disciplinary matter, he copied it and posted the personal details of about 100,000 staff on the internet. Employees sued Morrisons.",
+    held: "The Supreme Court held Morrisons not liable. Skelton was not acting in the course of his employment but on a personal vendetta to harm his employer. It said Mohamud had been misunderstood: it did not create a new test.",
+    significance: "Narrows the close connection test after Mohamud. Motive is relevant to whether an employee was doing the employer's business.",
+    links: ["mohamud-v-wm-morrison-supermarkets-plc-2016", "lister-v-hesley-hall-ltd-2001"]
+  },
+  {
     id: "limpus-v-london-general-omnibus-co-1862", name: "Limpus v London General Omnibus Co", cite: "(1862) 1 H & C 526", year: 1862, court: "Hist",
     area: "tort", topic: "to-vicarious", sub: "vl-course", key: false,
     tags: ["Course of employment", "Prohibited acts", "Employment"],
@@ -716,6 +991,28 @@ window.TC_CASES.push(
     held: "The Exchequer Chamber held the employer liable. He was doing the job he had been employed to do, which was to drive the bus, albeit in a way that his employer forbade. An employer cannot avoid liability by simply forbidding an improper way of doing the job.",
     significance: "The classic example of an unauthorised mode of doing an authorised act. It is contrasted with acts which are entirely separate from the job.",
     links: ["lister-v-hesley-hall-ltd-2001"]
+  },
+  {
+    id: "century-insurance-co-ltd-v-northern-ireland-road-transport-board-1942", name: "Century Insurance Co Ltd v Northern Ireland Road Transport Board", cite: "[1942] AC 509", year: 1942, court: "HL",
+    area: "tort", topic: "to-vicarious", sub: "vl-course", key: false,
+    tags: ["Course of employment", "Fire", "Petrol"],
+    gist: "A petrol tanker driver lights a cigarette and throws away the match while delivering petrol, causing an explosion.",
+    principle: "An employee who does his job in a careless way is still acting in the course of employment.",
+    facts: "A tanker driver was transferring petrol into an underground tank at a garage. While it flowed, he lit a cigarette and threw the lit match on the floor. There was a fire and an explosion that damaged the garage.",
+    held: "The House of Lords held the employer liable. He was doing his job of delivering petrol when he lit the cigarette, so it was a negligent way of carrying out his authorised work.",
+    significance: "A classic example of a negligent way of doing an authorised act, and so within the Salmond test.",
+    links: ["limpus-v-london-general-omnibus-co-1862", "rose-v-plenty-1976"]
+  },
+  {
+    id: "hilton-v-thomas-burton-rhodes-ltd-1961", name: "Hilton v Thomas Burton (Rhodes) Ltd", cite: "[1961] 1 WLR 705", year: 1961, court: "HC",
+    area: "tort", topic: "to-vicarious", sub: "vl-course", key: false,
+    tags: ["Frolic of his own", "Course of employment", "Motoring"],
+    gist: "Workmen take their employer's van to a café miles away for tea during work time, and one of them is killed by the driver's careless driving on the way back.",
+    principle: "An employer is not liable for an employee on a 'frolic of his own' that has nothing to do with his job.",
+    facts: "Workmen were allowed to use their employer's van to travel to and from a demolition site. During the day, they drove several miles to a café, changed their minds and turned back. On the way back the driver crashed and a passenger was killed.",
+    held: "Diplock J held the employer not liable. The trip had nothing to do with the work, so the driver was on a frolic of his own and outside the course of employment.",
+    significance: "The standard example of a frolic. Contrast Rose v Plenty, where the forbidden act still furthered the employer's business.",
+    links: ["rose-v-plenty-1976"]
   },
   {
     id: "rose-v-plenty-1976", name: "Rose v Plenty", cite: "[1976] 1 WLR 141", year: 1976, court: "CA",
@@ -738,6 +1035,28 @@ window.TC_CASES.push(
     held: "The Supreme Court held the Institute vicariously liable. The relationship was akin to employment. The brothers' work furthered the order's mission, it created the risk of abuse, and they acted under the order's control.",
     significance: "Widened vicarious liability beyond employment. The five factors set out by Lord Phillips were refined in Cox and Barclays.",
     links: ["barclays-bank-plc-v-various-claimants-2020"]
+  },
+  {
+    id: "cox-v-ministry-of-justice-2016", name: "Cox v Ministry of Justice", cite: "[2016] UKSC 10", year: 2016, court: "UKSC",
+    area: "tort", topic: "to-vicarious", sub: "vl-akin", key: false,
+    tags: ["Akin to employment", "Prisoners"],
+    gist: "A prisoner working in a prison kitchen accidentally drops a sack of rice on the catering manager's back.",
+    principle: "A relationship is akin to employment if the person carries out activities that are an integral part of the defendant's business, for its benefit, so that the risk of harm is created by the defendant giving them that work.",
+    facts: "Mrs Cox was catering manager at a prison. A prisoner working in the kitchen negligently dropped a sack of rice on her, injuring her back. Prisoners were paid a small sum and worked as part of the prison's own operation.",
+    held: "The Supreme Court held the Ministry vicariously liable. The prisoners were integrated into the prison's work and did it for the prison's benefit, so the relationship was akin to employment even though they had no contract.",
+    significance: "Refines the Christian Brothers factors and shows vicarious liability beyond employment. Compare Barclays Bank v Various Claimants.",
+    links: ["various-claimants-v-catholic-child-welfare-society-2012", "barclays-bank-plc-v-various-claimants-2020"]
+  },
+  {
+    id: "armes-v-nottinghamshire-county-council-2017", name: "Armes v Nottinghamshire County Council", cite: "[2017] UKSC 60", year: 2017, court: "UKSC",
+    area: "tort", topic: "to-vicarious", sub: "vl-akin", key: false,
+    tags: ["Akin to employment", "Children", "Abuse"],
+    gist: "A girl placed in foster care by a council is abused by her foster parents, and later sues the council.",
+    principle: "A local authority can be vicariously liable for abuse by foster parents, because they are closely integrated into its work of caring for children.",
+    facts: "Ms Armes was in the care of Nottinghamshire County Council in the 1980s and was placed with foster parents who abused her. She sued the council.",
+    held: "By a majority, the Supreme Court held the council vicariously liable. It recruited, trained, approved and supervised the foster parents, who cared for the child as part of the council's own activity. Lord Hughes dissented.",
+    significance: "Extends vicarious liability to foster care, applying Cox. Shows the policy concern to provide a solvent defendant for abuse claims.",
+    links: ["cox-v-ministry-of-justice-2016", "various-claimants-v-catholic-child-welfare-society-2012"]
   },
   {
     id: "barclays-bank-plc-v-various-claimants-2020", name: "Barclays Bank plc v Various Claimants", cite: "[2020] UKSC 13", year: 2020, court: "UKSC",
@@ -784,6 +1103,28 @@ window.TC_CASES.push(
     links: ["froom-v-butcher-1975"]
   },
   {
+    id: "gough-v-thorne-1966", name: "Gough v Thorne", cite: "[1966] 1 WLR 1387", year: 1966, court: "CA",
+    area: "tort", topic: "to-defences", sub: "df-contributory", key: false,
+    tags: ["Children", "Contributory negligence", "Motoring"],
+    gist: "A 13-year-old girl is waved across a road by a lorry driver and is hit by a car overtaking the lorry.",
+    principle: "A child is judged by the standard of care to be expected of an ordinary child of the same age.",
+    facts: "A lorry driver stopped and signalled to a 13-year-old girl that it was safe to cross. She stepped out past the lorry without checking and was hit by a car that was negligently overtaking it.",
+    held: "The Court of Appeal held that she was not contributorily negligent. A girl of her age could reasonably trust the lorry driver's signal.",
+    significance: "Shows that children are not held to an adult standard. Compare Mullin v Richards on the duty owed by children.",
+    links: ["mullin-v-richards-1998"]
+  },
+  {
+    id: "owens-v-brimmell-1976", name: "Owens v Brimmell", cite: "[1977] QB 859", year: 1976, court: "HC",
+    area: "tort", topic: "to-defences", sub: "df-contributory", key: false,
+    tags: ["Drink-driving", "Passenger", "Reduction in damages"],
+    gist: "A man goes drinking with a friend and then accepts a lift home from him, and is injured when the friend crashes.",
+    principle: "A passenger who knows, or ought to know, that the driver is drunk is contributorily negligent in accepting a lift.",
+    facts: "Owens and Brimmell went on a pub crawl together and both drank heavily. Owens then rode as a passenger in Brimmell's car. Brimmell crashed and Owens was badly injured.",
+    held: "Watkins J held that Owens was contributorily negligent and reduced his damages by 20 per cent.",
+    significance: "Shows contributory negligence for passengers. Compare Morris v Murray, where the risk was so extreme that volenti applied.",
+    links: ["morris-v-murray-1990", "froom-v-butcher-1975"]
+  },
+  {
     id: "capps-v-miller-1989", name: "Capps v Miller", cite: "[1989] 1 WLR 839", year: 1989, court: "CA",
     area: "tort", topic: "to-defences", sub: "df-contributory", key: false,
     tags: ["Contributory negligence", "Motoring", "Helmet"],
@@ -815,6 +1156,17 @@ window.TC_CASES.push(
     held: "The House of Lords held the employer liable. Smith knew about the risk, but he had not freely agreed to run it. Mere knowledge, and continuing to work, did not amount to consent to the danger.",
     significance: "Shows how narrowly the courts apply volenti, especially in the workplace where employees are not truly free. See also ICI v Shatwell.",
     links: ["ici-ltd-v-shatwell-1964"]
+  },
+  {
+    id: "haynes-v-harwood-1934", name: "Haynes v Harwood", cite: "[1935] 1 KB 146", year: 1934, court: "CA",
+    area: "tort", topic: "to-defences", sub: "df-volenti", key: false,
+    tags: ["Rescuers", "Volenti non fit injuria", "Police"],
+    gist: "A police officer is injured stopping runaway horses that were left unattended in a busy street full of children.",
+    principle: "Volenti does not apply to a rescuer who acts to save others from a danger created by the defendant's negligence.",
+    facts: "The defendant's servant left a horse-drawn van unattended in a busy street. A boy threw a stone and the horses bolted. A police officer on duty ran out and stopped them, but was injured.",
+    held: "The Court of Appeal held the defendant liable. The officer had not freely accepted the risk, because he acted under a duty to protect people, and a rescue was a foreseeable result of the negligence.",
+    significance: "The leading case that volenti is not a defence against rescuers. It also shows that a foreseeable intervention does not break the chain of causation.",
+    links: ["chadwick-v-british-railways-board-1967"]
   },
   {
     id: "morris-v-murray-1990", name: "Morris v Murray", cite: "[1991] 2 QB 6", year: 1990, court: "CA",
