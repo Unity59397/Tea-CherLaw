@@ -3,6 +3,28 @@
 window.TC_CASES = window.TC_CASES || [];
 window.TC_CASES.push(
   {
+    id: "re-s-children-care-order-implementation-of-care-plan-2002", name: "Re S (Children) (Care Order: Implementation of Care Plan)", cite: "[2002] UKHL 10", year: 2002, court: "HL",
+    area: "human-rights", topic: "hr-framework", sub: "hrf-s3", key: false,
+    tags: ["s3 limits", "Interpretation"],
+    gist: "The Court of Appeal reads new powers into the Children Act to let courts supervise care plans.",
+    principle: "Section 3 HRA lets courts read legislation compatibly \"so far as possible\", but not to change a fundamental feature of an Act. That would be amending it, which is for Parliament.",
+    facts: "The Court of Appeal used s3 HRA to read into the Children Act 1989 a system of \"starred milestones\", so that the courts could keep checking a local authority's care plan once a care order had been made.",
+    held: "The House of Lords reversed this. Giving courts supervision of care orders went against a fundamental feature of the Act, which gave that responsibility to local authorities.",
+    significance: "Shows the limits of s3. Compare Ghaidan v Godin-Mendoza, where reading in \"as if they were\" husband and wife was within the Act's scheme.",
+    links: ["ghaidan-v-godin-mendoza-2004"]
+  },
+  {
+    id: "bellinger-v-bellinger-2003", name: "Bellinger v Bellinger", cite: "[2003] UKHL 21", year: 2003, court: "HL",
+    area: "human-rights", topic: "hr-framework", sub: "hrf-s4", key: true,
+    tags: ["Declaration of incompatibility", "Gender recognition"],
+    gist: "A transgender woman asks the court to recognise her marriage to a man.",
+    principle: "Where legislation cannot be read compatibly with Convention rights, the courts can only make a declaration of incompatibility under s4. Changing the law is for Parliament.",
+    facts: "Mrs Bellinger was born male and had gender reassignment surgery. She married a man in 1981. The Matrimonial Causes Act 1973 said a marriage was void unless the parties were \"respectively male and female\", which the courts interpreted by reference to sex at birth.",
+    held: "The House of Lords refused to reinterpret the Act under s3, because recognising gender reassignment raised wide policy issues for Parliament. It made a declaration of incompatibility with Articles 8 and 12.",
+    significance: "Parliament responded with the Gender Recognition Act 2004, showing how s4 leaves the final decision with Parliament.",
+    links: ["a-v-secretary-of-state-for-the-home-department-2004"]
+  },
+  {
     id: "a-v-secretary-of-state-for-the-home-department-2004", name: "A v Secretary of State for the Home Department (the Belmarsh case)", cite: "[2004] UKHL 56", year: 2004, court: "HL",
     area: "human-rights", topic: "hr-framework", sub: "hrf-s4", key: true,
     tags: ["Declaration of incompatibility", "Terrorism", "Dissent"],
@@ -14,6 +36,17 @@ window.TC_CASES.push(
     links: ["ghaidan-v-godin-mendoza-2004"]
   },
   {
+    id: "poplar-housing-and-regeneration-community-association-ltd-v-donoghue-2001", name: "Poplar Housing and Regeneration Community Association Ltd v Donoghue", cite: "[2001] EWCA Civ 595", year: 2001, court: "CA",
+    area: "human-rights", topic: "hr-framework", sub: "hrf-s6", key: false,
+    tags: ["Hybrid public authority", "Housing association"],
+    gist: "A housing association set up by a council tries to evict a tenant.",
+    principle: "A body can be a \"hybrid\" public authority if its functions are closely tied to those of a public body.",
+    facts: "Poplar Housing was set up by a council to take over its housing stock. It housed Ms Donoghue on the council's behalf, then sought possession of her home.",
+    held: "Poplar was a public authority in providing her housing, because of its close links with the council. But the eviction did not breach Article 8.",
+    significance: "An early example of how courts decide whether a body is a hybrid public authority.",
+    links: ["yl-v-birmingham-city-council-2007"]
+  },
+  {
     id: "aston-cantlow-parochial-church-council-v-wallbank-2003", name: "Aston Cantlow and Wilmcote with Billesley Parochial Church Council v Wallbank", cite: "[2003] UKHL 37", year: 2003, court: "HL",
     area: "human-rights", topic: "hr-framework", sub: "hrf-s6", key: false,
     tags: ["Public authority", "Hybrid body", "Property"],
@@ -23,6 +56,17 @@ window.TC_CASES.push(
     held: "The House of Lords held that the council was not a core public authority. It was a church body that was not governmental, and it was enforcing a private property right. The claim under s6 failed.",
     significance: "A leading case on the meaning of public authority in s6 HRA, and on the difference between core and hybrid authorities.",
     links: ["a-v-secretary-of-state-for-the-home-department-2004"]
+  },
+  {
+    id: "yl-v-birmingham-city-council-2007", name: "YL v Birmingham City Council", cite: "[2007] UKHL 27", year: 2007, court: "HL",
+    area: "human-rights", topic: "hr-framework", sub: "hrf-s6", key: false,
+    tags: ["Public authority", "Private care home"],
+    gist: "An elderly woman placed in a private care home by the council is told she must leave.",
+    principle: "A private company is not a public authority under s6 HRA just because it provides a service under contract with a public body.",
+    facts: "YL, an 84-year-old with Alzheimer's, was placed in a privately run care home by the council, which paid most of the fees. The home wanted to move her out and she argued this breached her Article 8 rights.",
+    held: "By 3 to 2, the House of Lords held that the care home was not performing functions of a public nature. It was a private company running a business, so it was not bound by s6.",
+    significance: "Heavily criticised. Parliament reversed the result for publicly arranged care, now in s73 Care Act 2014.",
+    links: ["aston-cantlow-parochial-church-council-v-wallbank-2003"]
   },
   {
     id: "mccann-v-united-kingdom-1995", name: "McCann v United Kingdom", cite: "(1995) 21 EHRR 97", year: 1995, court: "ECtHR",
@@ -58,6 +102,72 @@ window.TC_CASES.push(
     links: ["redmond-bate-v-dpp-1999"]
   },
   {
+    id: "p-v-cheshire-west-and-chester-council-2014", name: "P v Cheshire West and Chester Council", cite: "[2014] UKSC 19", year: 2014, court: "UKSC",
+    area: "human-rights", topic: "hr-art5", sub: "a5-detention", key: true,
+    tags: ["Deprivation of liberty", "Acid test"],
+    gist: "Disabled adults living in care settings are under constant supervision and not free to leave.",
+    principle: "A person is deprived of their liberty if they are under continuous supervision and control and are not free to leave. This \"acid test\" is the same for disabled people as for anyone else.",
+    facts: "The case concerned three adults with learning disabilities who lived in care placements. They were under continuous supervision and control and were not free to leave, though they seemed content.",
+    held: "All three were deprived of their liberty, so they were entitled to the Article 5 safeguards. Their contentment or the good purpose of the placement did not change that.",
+    significance: "Gave the \"acid test\" for deprivation of liberty.",
+    links: ["hl-v-united-kingdom-2004"]
+  },
+  {
+    id: "hl-v-united-kingdom-2004", name: "HL v United Kingdom", cite: "(2004) 40 EHRR 761", year: 2004, court: "ECtHR",
+    area: "human-rights", topic: "hr-art5", sub: "a5-detention", key: false,
+    tags: ["Deprivation of liberty", "Mental capacity"],
+    gist: "An autistic man who cannot consent is kept in hospital without being formally detained.",
+    principle: "Keeping someone who lacks capacity in hospital under complete control can be a deprivation of liberty, which needs proper legal safeguards under Article 5.",
+    facts: "HL was autistic and could not speak. He was admitted to Bournewood Hospital as an \"informal\" patient, so he was not formally sectioned, and his carers were not allowed to visit.",
+    held: "There was a breach of Article 5. He was deprived of his liberty without proper legal procedure or a way to challenge it.",
+    significance: "Known as the \"Bournewood gap\". It led to the Deprivation of Liberty Safeguards under the Mental Capacity Act 2005.",
+    links: ["p-v-cheshire-west-and-chester-council-2014"]
+  },
+  {
+    id: "golder-v-united-kingdom-1975", name: "Golder v United Kingdom", cite: "(1975) 1 EHRR 524", year: 1975, court: "ECtHR",
+    area: "human-rights", topic: "hr-art6", sub: "a6-fair-trial", key: true,
+    tags: ["Access to court"],
+    gist: "A prisoner is refused permission to contact a solicitor about suing a prison officer.",
+    principle: "Article 6 includes a right of access to a court. A right to a fair hearing would mean little if a person could be prevented from bringing a case at all.",
+    facts: "Golder was a prisoner. A prison officer accused him of assault, which was later dropped. Golder wanted to sue the officer for libel, but the Home Secretary refused him permission to contact a solicitor.",
+    held: "There was a breach of Article 6(1), which includes an implied right of access to a court. Stopping him contacting a solicitor also breached Article 8.",
+    significance: "The foundation of the right of access to justice, later relied on in R (UNISON) v Lord Chancellor.",
+    links: ["r-unison-v-lord-chancellor-2017"]
+  },
+  {
+    id: "othman-abu-qatada-v-united-kingdom-2012", name: "Othman (Abu Qatada) v United Kingdom", cite: "(2012) 55 EHRR 1", year: 2012, court: "ECtHR",
+    area: "human-rights", topic: "hr-art6", sub: "a6-fair-trial", key: false,
+    tags: ["Deportation", "Torture evidence"],
+    gist: "The UK tries to deport a man to Jordan, where he may be tried on evidence obtained by torture.",
+    principle: "A state must not send someone to another country where there is a real risk of a flagrant denial of justice, such as a trial using evidence obtained by torture.",
+    facts: "Abu Qatada was a radical cleric whom the UK wanted to deport to Jordan to face terrorism charges. Evidence against him there may have been obtained by torturing others.",
+    held: "Deportation would breach Article 6, because of the real risk that evidence obtained by torture would be used. There was no breach of Article 3, given Jordan's assurances.",
+    significance: "The first case where the court found that a deportation would breach Article 6. He was deported after a UK–Jordan treaty in 2013.",
+    links: []
+  },
+  {
+    id: "s-and-marper-v-united-kingdom-2008", name: "S and Marper v United Kingdom", cite: "(2009) 48 EHRR 50", year: 2008, court: "ECtHR",
+    area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: true,
+    tags: ["DNA retention", "Police powers"],
+    gist: "The police keep the DNA and fingerprints of two people who were never convicted.",
+    principle: "Keeping the DNA and fingerprints of people who are not convicted, for ever and without distinction, breaches Article 8.",
+    facts: "S, aged 11, was acquitted of attempted robbery, and charges against Mr Marper were dropped. The police kept their fingerprints and DNA indefinitely under the law in England and Wales.",
+    held: "The Grand Chamber unanimously held that this was a disproportionate interference with Article 8.",
+    significance: "Led to the Protection of Freedoms Act 2012, which limits how long such data can be kept.",
+    links: []
+  },
+  {
+    id: "pjs-v-news-group-newspapers-ltd-2016", name: "PJS v News Group Newspapers Ltd", cite: "[2016] UKSC 26", year: 2016, court: "UKSC",
+    area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: true,
+    tags: ["Injunction", "Internet"],
+    gist: "A celebrity keeps an injunction even though his identity is all over the internet abroad.",
+    principle: "An injunction to protect privacy can continue even if the information is widely available online, because further publication can still cause intrusion and distress.",
+    facts: "PJS, a well-known person in the entertainment business, had a sexual encounter with others. A newspaper wanted to publish the story. He got an interim injunction, but his identity was later published in the US and Scotland and spread online.",
+    held: "The Supreme Court restored the injunction. Privacy is about intrusion, not just secrecy, and publication in English newspapers would cause much greater harm.",
+    significance: "Contrast AG v Guardian (No 2), where confidence was lost once the information was public.",
+    links: ["campbell-v-mgn-ltd-2004", "attorney-general-v-guardian-newspapers-ltd-no-2-1990"]
+  },
+  {
     id: "kaye-v-robertson-1990", name: "Kaye v Robertson", cite: "[1991] FSR 62", year: 1990, court: "CA",
     area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: false,
     tags: ["No right to privacy", "Malicious falsehood", "Media"],
@@ -67,6 +177,61 @@ window.TC_CASES.push(
     held: "The Court of Appeal held that English law had no right to privacy. It granted an injunction only on the basis of malicious falsehood, as the paper wrongly suggested that he had agreed to the interview. Leggatt LJ called for Parliament to act.",
     significance: "Showed the gap in English law before the Human Rights Act. It was later filled by the development of misuse of private information, as in Campbell v MGN.",
     links: ["campbell-v-mgn-ltd-2004"]
+  },
+  {
+    id: "peck-v-united-kingdom-2003", name: "Peck v United Kingdom", cite: "(2003) 36 EHRR 41", year: 2003, court: "ECtHR",
+    area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: false,
+    tags: ["CCTV", "Public place"],
+    gist: "A council gives the media CCTV footage of a man moments after he tried to take his own life.",
+    principle: "Releasing footage of a person filmed in a public place can breach Article 8, especially if it goes far beyond what a passer-by would see.",
+    facts: "Peck was filmed by council CCTV in a street at night holding a knife, shortly after he had tried to take his own life. The council released the footage to the media, and his face was not properly masked when it was broadcast.",
+    held: "There was a breach of Article 8, and of Article 13 because he had no effective remedy in UK law.",
+    significance: "Shows that being in public does not remove all privacy.",
+    links: []
+  },
+  {
+    id: "von-hannover-v-germany-2004", name: "Von Hannover v Germany", cite: "(2005) 40 EHRR 1", year: 2004, court: "ECtHR",
+    area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: false,
+    tags: ["Celebrities", "Photographs"],
+    gist: "Princess Caroline of Monaco complains about magazine photos of her daily life.",
+    principle: "Article 8 can protect even well-known people from publication of photos of their private life in public places, where there is no contribution to a debate of general interest.",
+    facts: "German magazines published photos of Princess Caroline doing everyday things, such as shopping, riding and on holiday. The German courts allowed most of them because she was a public figure.",
+    held: "There was a breach of Article 8. The photos did not contribute to any debate of general interest and she had a legitimate expectation of privacy.",
+    significance: "Influential in how UK courts balance Articles 8 and 10.",
+    links: ["campbell-v-mgn-ltd-2004"]
+  },
+  {
+    id: "mosley-v-news-group-newspapers-ltd-2008", name: "Mosley v News Group Newspapers Ltd", cite: "[2008] EWHC 1777 (QB)", year: 2008, court: "HC",
+    area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: false,
+    tags: ["Sexual activity", "Public interest"],
+    gist: "A newspaper reveals details of a motor sport leader's private sexual activities.",
+    principle: "Private sexual activity between consenting adults attracts a reasonable expectation of privacy. Publication needs a real public interest to justify it.",
+    facts: "The News of the World published a story and secretly filmed video about Max Mosley, President of the FIA, taking part in sado-masochistic activity with sex workers. It claimed the event had a Nazi theme.",
+    held: "There was no Nazi theme, so no public interest. Mosley was awarded £60,000 damages for misuse of private information.",
+    significance: "One of the largest privacy awards. Mosley's later claim that the UK should require advance notice to people before publication failed at the ECtHR.",
+    links: ["campbell-v-mgn-ltd-2004"]
+  },
+  {
+    id: "murray-v-express-newspapers-plc-2008", name: "Murray v Express Newspapers plc", cite: "[2008] EWCA Civ 446", year: 2008, court: "CA",
+    area: "human-rights", topic: "hr-art8", sub: "a8-privacy", key: false,
+    tags: ["Children", "Photographs"],
+    gist: "A photographer secretly takes a photo of JK Rowling's baby son in the street.",
+    principle: "A child may have a reasonable expectation of privacy even in a public place, depending on all the circumstances.",
+    facts: "A photographer used a long lens to take a photo of JK Rowling's 19-month-old son, David, in his pushchair in an Edinburgh street. The photo was published in a magazine.",
+    held: "The claim should not have been struck out. It was arguable that the child had a reasonable expectation of privacy.",
+    significance: "Shows how the Campbell test applies to children of celebrities.",
+    links: ["campbell-v-mgn-ltd-2004"]
+  },
+  {
+    id: "sunday-times-v-united-kingdom-1979", name: "Sunday Times v United Kingdom", cite: "(1979) 2 EHRR 245", year: 1979, court: "ECtHR",
+    area: "human-rights", topic: "hr-art10-11", sub: "a10-expression", key: true,
+    tags: ["Contempt of court", "Press"],
+    gist: "A newspaper is stopped from publishing an article on the thalidomide drug scandal.",
+    principle: "Restrictions on freedom of expression must be \"necessary in a democratic society\". Stopping the press from covering matters of great public concern needs strong justification.",
+    facts: "The Sunday Times wanted to publish an article on the drug thalidomide, which had caused birth defects. Claims against the maker were being negotiated. The House of Lords upheld an injunction for contempt of court.",
+    held: "There was a breach of Article 10. The injunction was not necessary, given the public interest in the story.",
+    significance: "Led to the Contempt of Court Act 1981.",
+    links: []
   },
   {
     id: "redmond-bate-v-dpp-1999", name: "Redmond-Bate v DPP", cite: "(1999) 163 JP 789", year: 1999, court: "DC",
@@ -80,6 +245,28 @@ window.TC_CASES.push(
     links: ["r-v-howell-1981", "dpp-v-ziegler-2021"]
   },
   {
+    id: "animal-defenders-international-v-united-kingdom-2013", name: "Animal Defenders International v United Kingdom", cite: "(2013) 57 EHRR 21", year: 2013, court: "ECtHR",
+    area: "human-rights", topic: "hr-art10-11", sub: "a10-expression", key: false,
+    tags: ["Political advertising", "Margin of appreciation"],
+    gist: "A campaign group is banned from showing a TV advert because it is political.",
+    principle: "States have a margin of appreciation in limiting freedom of expression, especially where Parliament has carefully considered the issue.",
+    facts: "ADI wanted to show a TV advert about the treatment of primates. The Communications Act 2003 banned political advertising on TV and radio, so it was refused.",
+    held: "The Grand Chamber held by 9 to 8 that there was no breach of Article 10. The ban was a proportionate way to stop wealthy groups dominating debate.",
+    significance: "Shows the margin of appreciation in action. The court gave weight to the careful review of the ban by Parliament and the UK courts.",
+    links: []
+  },
+  {
+    id: "r-miller-v-college-of-policing-2021", name: "R (Miller) v College of Policing", cite: "[2021] EWCA Civ 1926", year: 2021, court: "CA",
+    area: "human-rights", topic: "hr-art10-11", sub: "a10-expression", key: false,
+    tags: ["Non-crime hate incidents", "Chilling effect"],
+    gist: "Police visit a man at work about his tweets on transgender issues and record a \"hate incident\".",
+    principle: "Police action and guidance that discourages lawful speech can be an interference with Article 10, and must be justified.",
+    facts: "Harry Miller posted tweets about transgender issues. A complaint was made and recorded as a \"non-crime hate incident\". A police officer visited his workplace and warned him about his conduct.",
+    held: "The Court of Appeal held that the guidance on recording these incidents breached Article 10, because it lacked safeguards. The police visit had already been found unlawful.",
+    significance: "Led to new guidance for recording non-crime hate incidents.",
+    links: []
+  },
+  {
     id: "dpp-v-ziegler-2021", name: "DPP v Ziegler", cite: "[2021] UKSC 23", year: 2021, court: "UKSC",
     area: "human-rights", topic: "hr-art10-11", sub: "a11-assembly", key: true,
     tags: ["Protest", "Proportionality", "Lawful excuse", "Highway"],
@@ -89,6 +276,17 @@ window.TC_CASES.push(
     held: "The Supreme Court restored the acquittals. The “lawful excuse” in the Highways Act 1980 must be read in light of Articles 10 and 11, so a court has to make a fact-sensitive proportionality assessment. The district judge was entitled to find that convicting them would be disproportionate.",
     significance: "A leading modern protest case: deliberate disruption does not remove Article 10 and 11 protection but affects the weight it gets. Its reach was limited by Attorney General's Reference (No 1 of 2022), which held that proportionality is not an issue for criminal damage that is more than minor.",
     links: ["redmond-bate-v-dpp-1999"]
+  },
+  {
+    id: "r-laporte-v-chief-constable-of-gloucestershire-2006", name: "R (Laporte) v Chief Constable of Gloucestershire", cite: "[2006] UKHL 55", year: 2006, court: "HL",
+    area: "human-rights", topic: "hr-public-order", sub: "po-breach", key: true,
+    tags: ["Imminence", "Protest"],
+    gist: "Police stop coaches of protesters heading to an air base and send them back to London.",
+    principle: "Police can only take preventive action to stop a breach of the peace if one is imminent. Action must also be proportionate.",
+    facts: "Coaches carrying protesters to a demonstration at RAF Fairford were stopped and searched by police. Some items were found. The police escorted the coaches back to London without letting anyone off.",
+    held: "The police acted unlawfully. No breach of the peace was imminent, and turning back all the protesters was disproportionate. It breached Articles 10 and 11.",
+    significance: "The leading case on breach of the peace and protest. Compare Moss v McLachlan.",
+    links: ["moss-v-mclachlan-1985", "redmond-bate-v-dpp-1999"]
   },
   {
     id: "r-v-howell-1981", name: "R v Howell", cite: "[1982] QB 416", year: 1981, court: "CA",
@@ -102,6 +300,17 @@ window.TC_CASES.push(
     links: ["redmond-bate-v-dpp-1999"]
   },
   {
+    id: "moss-v-mclachlan-1985", name: "Moss v McLachlan", cite: "[1985] IRLR 76", year: 1985, court: "DC",
+    area: "human-rights", topic: "hr-public-order", sub: "po-breach", key: false,
+    tags: ["Imminence", "Miners' strike"],
+    gist: "During the miners' strike, police stop striking miners a few miles from the pits.",
+    principle: "Police may take steps to prevent a breach of the peace they honestly and reasonably believe is about to happen in the near future.",
+    facts: "During the 1984 miners' strike, police stopped a convoy of striking miners at a motorway junction a few miles from several pits where there had been violence. The miners refused to turn back and were arrested.",
+    held: "The convictions were upheld. A breach of the peace was imminent, as the pits were only a few minutes' drive away.",
+    significance: "Contrast Laporte, where there was no real imminence.",
+    links: ["r-laporte-v-chief-constable-of-gloucestershire-2006"]
+  },
+  {
     id: "brutus-v-cozens-1972", name: "Brutus v Cozens", cite: "[1973] AC 854", year: 1972, court: "HL",
     area: "human-rights", topic: "hr-public-order", sub: "po-offences", key: false,
     tags: ["Insulting behaviour", "Protest", "Meaning of words"],
@@ -111,6 +320,61 @@ window.TC_CASES.push(
     held: "The House of Lords held that the behaviour was not insulting. The word has its ordinary meaning and does not need to be given a special legal definition. Conduct can be annoying without being insulting.",
     significance: "A key authority on the ordinary meaning of words and on the freedom to protest. The Public Order Act 1986 replaced the 1936 Act. 'Insulting' still appears in ss4 and 4A of the 1986 Act, but was removed from s5 in 2013.",
     links: ["r-v-howell-1981", "redmond-bate-v-dpp-1999"]
+  },
+  {
+    id: "percy-v-dpp-2001", name: "Percy v DPP", cite: "[2001] EWHC Admin 1125", year: 2001, court: "DC",
+    area: "human-rights", topic: "hr-public-order", sub: "po-offences", key: false,
+    tags: ["s5 Public Order Act", "Proportionality"],
+    gist: "A protester defaces an American flag and stands on it outside a US air base.",
+    principle: "A conviction for a public order offence must be a proportionate interference with freedom of expression.",
+    facts: "Lindis Percy protested against US military policy outside an air base. She defaced an American flag with the words \"Stop Star Wars\" and stood on it in front of US personnel.",
+    held: "Her conviction under s5 Public Order Act 1986 was quashed. The court had not given enough weight to her Article 10 rights.",
+    significance: "Shows how Article 10 limits public order offences.",
+    links: []
+  },
+  {
+    id: "norwood-v-dpp-2003", name: "Norwood v DPP", cite: "[2003] EWHC 1564 (Admin)", year: 2003, court: "DC",
+    area: "human-rights", topic: "hr-public-order", sub: "po-offences", key: false,
+    tags: ["Religiously aggravated", "Poster"],
+    gist: "A man displays a poster saying \"Islam out of Britain\" in his window.",
+    principle: "Speech attacking a religious group can be a religiously aggravated public order offence, and is not protected by Article 10.",
+    facts: "After the 9/11 attacks, Norwood, a BNP organiser, displayed a poster in his window showing the Twin Towers in flames with the words \"Islam out of Britain – Protect the British People\".",
+    held: "His conviction for a religiously aggravated s5 offence was upheld. The ECtHR later said his complaint was inadmissible.",
+    significance: "Shows the limits of protection for hate speech.",
+    links: []
+  },
+  {
+    id: "hammond-v-dpp-2004", name: "Hammond v DPP", cite: "[2004] EWHC 69 (Admin)", year: 2004, court: "DC",
+    area: "human-rights", topic: "hr-public-order", sub: "po-offences", key: false,
+    tags: ["s5 Public Order Act", "Religious preaching"],
+    gist: "An evangelical preacher displays a sign condemning homosexuality in a town centre.",
+    principle: "Expression that is insulting and causes distress can be restricted if it goes beyond legitimate protest. The balance is a matter for the court.",
+    facts: "Mr Hammond preached in Bournemouth with a sign saying \"Stop Immorality\", \"Stop Homosexuality\" and \"Stop Lesbianism\". A crowd gathered and some people were angry and distressed.",
+    held: "His conviction under s5 was upheld. The court could find the restriction proportionate.",
+    significance: "Since 2013, s5 no longer covers \"insulting\" words, so this case may be decided differently today.",
+    links: ["brutus-v-cozens-1972"]
+  },
+  {
+    id: "abdul-v-dpp-2011", name: "Abdul v DPP", cite: "[2011] EWHC 247 (Admin)", year: 2011, court: "DC",
+    area: "human-rights", topic: "hr-public-order", sub: "po-offences", key: false,
+    tags: ["s5 Public Order Act", "Protest"],
+    gist: "Protesters shout abuse at soldiers on a homecoming parade in Luton.",
+    principle: "Freedom of expression does not protect speech that crosses the line into threatening, abusive or insulting behaviour likely to cause harassment, alarm or distress.",
+    facts: "During a parade for soldiers returning from Afghanistan, a group shouted that they were \"murderers\" and \"baby killers\". Members of the public were very upset.",
+    held: "Their convictions under s5 were upheld. The restriction was proportionate and necessary to prevent disorder.",
+    significance: "Shows where the line is drawn under Article 10.",
+    links: []
+  },
+  {
+    id: "osman-v-dpp-1999", name: "Osman v DPP", cite: "(1999) 163 JP 725", year: 1999, court: "DC",
+    area: "human-rights", topic: "hr-police", sub: "pp-stop", key: false,
+    tags: ["Stop and search", "PACE safeguards"],
+    gist: "Police officers search a man without telling him their names or police station.",
+    principle: "Before a search, the officer must give their name and station and the reason for the search. Without this, the search is unlawful.",
+    facts: "Officers searched Osman under s1 PACE. They did not give their names or police station before searching. Osman resisted and was charged with assaulting an officer in the execution of his duty.",
+    held: "His conviction was quashed. The search was unlawful because s2 PACE had not been followed, so the officers were not acting in the execution of their duty.",
+    significance: "Shows that the s2 PACE requirements are mandatory.",
+    links: ["gillan-and-quinton-v-united-kingdom-2010"]
   },
   {
     id: "gillan-and-quinton-v-united-kingdom-2010", name: "Gillan and Quinton v United Kingdom", cite: "(2010) 50 EHRR 45", year: 2010, court: "ECtHR",
@@ -146,6 +410,17 @@ window.TC_CASES.push(
     links: ["christie-v-leachinsky-1947"]
   },
   {
+    id: "hayes-v-chief-constable-of-merseyside-police-2011", name: "Hayes v Chief Constable of Merseyside Police", cite: "[2011] EWCA Civ 911", year: 2011, court: "CA",
+    area: "human-rights", topic: "hr-police", sub: "pp-arrest", key: false,
+    tags: ["Necessity of arrest", "s24 PACE"],
+    gist: "A man is arrested for harassment, and says the arrest was not necessary.",
+    principle: "An officer must honestly believe arrest is necessary for a reason in s24(5) PACE, and that belief must be objectively reasonable.",
+    facts: "Mr Hayes was arrested after his former partner complained of harassment. He argued the police should have considered other options first.",
+    held: "The arrest was lawful. The officer did not have to consider every alternative, as long as his belief that arrest was necessary was honest and reasonable.",
+    significance: "Leading case on the \"necessity\" test for arrest.",
+    links: ["ohara-v-chief-constable-of-the-royal-ulster-constabulary-1997"]
+  },
+  {
     id: "r-v-samuel-1988", name: "R v Samuel", cite: "[1988] QB 615", year: 1988, court: "CA",
     area: "human-rights", topic: "hr-police", sub: "pp-detention", key: false,
     tags: ["Access to solicitor", "Police", "Exclusion of evidence"],
@@ -168,6 +443,17 @@ window.TC_CASES.push(
     links: ["kaye-v-robertson-1990"]
   },
   {
+    id: "halford-v-united-kingdom-1997", name: "Halford v United Kingdom", cite: "(1997) 24 EHRR 523", year: 1997, court: "ECtHR",
+    area: "human-rights", topic: "hr-interception", sub: "ic-interception", key: false,
+    tags: ["Phone tapping", "Workplace"],
+    gist: "A senior police officer's office phone calls are intercepted while she is suing her force.",
+    principle: "Calls made from work can be private under Article 8. Interception without a clear legal basis breaches it.",
+    facts: "Alison Halford was Assistant Chief Constable of Merseyside. She brought a sex discrimination claim against her police force. Calls from her office phones were intercepted to gather evidence against her.",
+    held: "There was a breach of Article 8. She had a reasonable expectation of privacy, and there was no law regulating interception on internal networks.",
+    significance: "Led to the Regulation of Investigatory Powers Act 2000. Compare Malone v UK.",
+    links: ["malone-v-united-kingdom-1984"]
+  },
+  {
     id: "campbell-v-mgn-ltd-2004", name: "Campbell v MGN Ltd", cite: "[2004] UKHL 22", year: 2004, court: "HL",
     area: "human-rights", topic: "hr-confidence", sub: "cf-confidence", key: true,
     tags: ["Misuse of private information", "Media", "Alcohol and drugs", "Dissent"],
@@ -177,6 +463,50 @@ window.TC_CASES.push(
     held: "The House of Lords held by 3 to 2 that the paper had breached her privacy. It was legitimate to correct the false claim that she did not use drugs, but not to publish the details of her therapy or photos of her at a meeting.",
     significance: "A leading case on the tort of misuse of private information. It shows how courts balance Articles 8 and 10 using the HRA.",
     links: ["kaye-v-robertson-1990"]
+  },
+  {
+    id: "argyll-v-argyll-1965", name: "Argyll v Argyll", cite: "[1967] Ch 302", year: 1965, court: "HC",
+    area: "human-rights", topic: "hr-confidence", sub: "cf-confidence", key: false,
+    tags: ["Marriage", "Personal confidences"],
+    gist: "After a divorce, the Duke of Argyll plans to publish his ex-wife's secrets in a newspaper.",
+    principle: "Confidences shared between spouses during marriage are protected by breach of confidence, even after divorce.",
+    facts: "The Duke and Duchess of Argyll divorced. The Duke planned to publish articles revealing secrets the Duchess had told him during their marriage.",
+    held: "An injunction was granted. Marital confidences were protected, and the Duchess's own behaviour did not take away that protection.",
+    significance: "Shows breach of confidence protecting personal, not just commercial, information.",
+    links: []
+  },
+  {
+    id: "coco-v-an-clark-engineers-ltd-1969", name: "Coco v AN Clark (Engineers) Ltd", cite: "[1969] RPC 41", year: 1969, court: "HC",
+    area: "human-rights", topic: "hr-confidence", sub: "cf-confidence", key: false,
+    tags: ["Elements", "Commercial confidence"],
+    gist: "A designer shares details of a moped engine with a company that later makes its own version.",
+    principle: "Breach of confidence needs three things: information with the necessary quality of confidence, given in circumstances creating an obligation of confidence, and unauthorised use of it.",
+    facts: "Coco designed a moped engine and gave details to Clark during talks about manufacturing it. Talks failed and Clark made its own engine, which Coco said used his information.",
+    held: "Megarry J set out the three elements. On the facts, Coco did not show that the information was confidential enough for an interim injunction.",
+    significance: "The classic statement of breach of confidence, adapted in Campbell v MGN into misuse of private information.",
+    links: ["campbell-v-mgn-ltd-2004"]
+  },
+  {
+    id: "attorney-general-v-guardian-newspapers-ltd-no-2-1990", name: "Attorney-General v Guardian Newspapers Ltd (No 2)", cite: "[1990] 1 AC 109", year: 1988, court: "HL",
+    area: "human-rights", topic: "hr-confidence", sub: "cf-confidence", key: false,
+    tags: ["Spycatcher", "Public domain"],
+    gist: "The government tries to stop newspapers publishing extracts from a former spy's memoirs.",
+    principle: "Once confidential information is widely available to the public, the courts will not usually stop further publication.",
+    facts: "Peter Wright, a former MI5 officer, wrote a book called \"Spycatcher\". The government obtained injunctions to stop UK newspapers printing extracts, but the book was published in the USA and elsewhere and widely read.",
+    held: "The permanent injunctions were refused. The information was now in the public domain, so there was no longer any confidentiality to protect.",
+    significance: "Contrast PJS v NGN, where privacy, unlike confidence, could still be protected.",
+    links: ["pjs-v-news-group-newspapers-ltd-2016"]
+  },
+  {
+    id: "hrh-prince-of-wales-v-associated-newspapers-ltd-2006", name: "HRH Prince of Wales v Associated Newspapers Ltd", cite: "[2006] EWCA Civ 1776", year: 2006, court: "CA",
+    area: "human-rights", topic: "hr-confidence", sub: "cf-confidence", key: false,
+    tags: ["Private journals", "Employee"],
+    gist: "A newspaper publishes extracts from Prince Charles's private journals, leaked by an employee.",
+    principle: "Information from private documents leaked by an employee in breach of duty is protected, unless publication is in the public interest.",
+    facts: "Prince Charles kept journals of his overseas trips, which were sent to a limited circle. An employee leaked one about the handover of Hong Kong to China. The Mail on Sunday published extracts.",
+    held: "The Prince won. The journals were private, the employee owed a duty of confidence, and the public interest did not justify publication.",
+    significance: "Shows how the courts balance Article 8 against Article 10.",
+    links: ["campbell-v-mgn-ltd-2004"]
   },
   {
     id: "handyside-v-united-kingdom-1976", name: "Handyside v United Kingdom", cite: "(1976) 1 EHRR 737", year: 1976, court: "ECtHR",
@@ -201,6 +531,39 @@ window.TC_CASES.push(
     links: ["handyside-v-united-kingdom-1976", "shaw-v-dpp-1961"]
   },
   {
+    id: "r-v-calder-and-boyars-ltd-1968", name: "R v Calder and Boyars Ltd", cite: "[1969] 1 QB 151", year: 1968, court: "CA",
+    area: "human-rights", topic: "hr-obscenity", sub: "ob-obscenity", key: false,
+    tags: ["Public good defence", "Literature"],
+    gist: "Publishers of the novel \"Last Exit to Brooklyn\" are convicted under the Obscene Publications Act.",
+    principle: "Under s4 Obscene Publications Act 1959, the jury must weigh the merits of a work against its obscenity in deciding if it is for the public good.",
+    facts: "Calder and Boyars published \"Last Exit to Brooklyn\", which contained descriptions of violence, drug use and sex. They were convicted.",
+    held: "The conviction was quashed because the jury had not been properly directed on how to weigh the public good defence.",
+    significance: "Shows the role of the public good defence for literature.",
+    links: []
+  },
+  {
+    id: "dpp-v-whyte-1972", name: "DPP v Whyte", cite: "[1972] AC 849", year: 1972, court: "HL",
+    area: "human-rights", topic: "hr-obscenity", sub: "ob-obscenity", key: false,
+    tags: ["Deprave and corrupt", "Already corrupted"],
+    gist: "A bookshop sells pornography mostly to middle-aged men, who it says are already \"corrupted\".",
+    principle: "Material can deprave and corrupt even people who are already depraved, because it can keep them corrupted or make them worse.",
+    facts: "A bookshop sold pornographic material. Most customers were middle-aged men who had bought such material before. The magistrates acquitted, saying they were already corrupt.",
+    held: "The House of Lords held that the acquittal was wrong. Depraving and corrupting includes keeping corrupted people in that state.",
+    significance: "An important interpretation of the test in the Obscene Publications Act 1959.",
+    links: ["r-v-hicklin-1868"]
+  },
+  {
+    id: "r-v-perrin-2002", name: "R v Perrin", cite: "[2002] EWCA Crim 747", year: 2002, court: "CA",
+    area: "human-rights", topic: "hr-obscenity", sub: "ob-obscenity", key: false,
+    tags: ["Internet", "Publication"],
+    gist: "A man runs a website with free obscene preview pages that can be viewed in the UK.",
+    principle: "Material is published in England when it is downloaded here, even if the website is based abroad.",
+    facts: "Perrin ran a website based in the US. It had a free preview page showing obscene images, which a police officer viewed from England.",
+    held: "His conviction was upheld. Making the material available to be downloaded in England was publication there.",
+    significance: "Applies the 1959 Act to the internet, so foreign websites viewable in England can be prosecuted here.",
+    links: ["r-v-hicklin-1868"]
+  },
+  {
     id: "sim-v-stretch-1936", name: "Sim v Stretch", cite: "(1936) 52 TLR 669", year: 1936, court: "HL",
     area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: true,
     tags: ["Defamatory meaning", "Right-thinking members of society"],
@@ -223,6 +586,39 @@ window.TC_CASES.push(
     links: ["sim-v-stretch-1936", "reynolds-v-times-newspapers-ltd-1999"]
   },
   {
+    id: "tolley-v-js-fry-and-sons-ltd-1931", name: "Tolley v JS Fry and Sons Ltd", cite: "[1931] AC 333", year: 1931, court: "HL",
+    area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: false,
+    tags: ["Innuendo"],
+    gist: "A chocolate maker uses a famous amateur golfer in an advert without his permission.",
+    principle: "A statement can be defamatory through innuendo, where it suggests something defamatory to those with extra knowledge.",
+    facts: "Fry's used a cartoon of Tolley, a well-known amateur golfer, in an advert for chocolate without his consent. Amateurs were not supposed to accept payment.",
+    held: "The advert was defamatory by innuendo. Readers would assume he had been paid, so had compromised his amateur status.",
+    significance: "The classic example of defamation by innuendo, where the meaning depends on facts known to readers.",
+    links: ["sim-v-stretch-1936"]
+  },
+  {
+    id: "byrne-v-deane-1937", name: "Byrne v Deane", cite: "[1937] 1 KB 818", year: 1937, court: "CA",
+    area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: false,
+    tags: ["Right-thinking members of society"],
+    gist: "A golf club member is accused, in a poem pinned up at the club, of reporting illegal gambling machines to the police.",
+    principle: "A statement is only defamatory if it would lower the claimant in the eyes of right-thinking members of society. Saying someone reported a crime does not do that.",
+    facts: "Illegal gambling machines at a golf club were reported to the police and removed. A verse was put up on the club notice board suggesting Byrne had reported them.",
+    held: "The verse was not defamatory. Right-thinking people would not think less of someone for reporting a crime.",
+    significance: "Shows the \"right-thinking members of society\" test: the law does not protect a reputation among wrongdoers.",
+    links: ["sim-v-stretch-1936"]
+  },
+  {
+    id: "charleston-v-news-group-newspapers-ltd-1995", name: "Charleston v News Group Newspapers Ltd", cite: "[1995] 2 AC 65", year: 1995, court: "HL",
+    area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: false,
+    tags: ["Whole publication", "Headline"],
+    gist: "Two soap actors' faces are put on pornographic images under a sensational headline.",
+    principle: "A publication must be read as a whole. A defamatory headline or photo can be cancelled out by the text of the article.",
+    facts: "The News of the World published pictures of two Neighbours actors' faces superimposed on bodies in pornographic poses. The text said the pictures were fakes made by a computer game maker.",
+    held: "The article was not defamatory, because when read as a whole it made clear the images were fake.",
+    significance: "The \"bane and antidote\" rule: the defamatory part and the correction must be read together, as an ordinary reader would.",
+    links: []
+  },
+  {
     id: "berkoff-v-burchill-1996", name: "Berkoff v Burchill", cite: "[1996] 4 All ER 1008", year: 1996, court: "CA",
     area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: false,
     tags: ["Ridicule", "Media", "Defamatory meaning"],
@@ -232,6 +628,17 @@ window.TC_CASES.push(
     held: "By a majority, the Court of Appeal held that the words were capable of being defamatory, so the claim could go to trial. Calling an actor hideously ugly could expose him to ridicule and damage his career.",
     significance: "Shows that ridicule can be enough for defamation, extending the test in Sim v Stretch.",
     links: ["sim-v-stretch-1936"]
+  },
+  {
+    id: "monroe-v-hopkins-2017", name: "Monroe v Hopkins", cite: "[2017] EWHC 433 (QB)", year: 2017, court: "HC",
+    area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: false,
+    tags: ["Social media", "Serious harm"],
+    gist: "A newspaper columnist wrongly tweets that a food writer approved of defacing a war memorial.",
+    principle: "Tweets can be defamatory. Serious harm under s1 Defamation Act 2013 can be shown by the scale of publication and the seriousness of the claim.",
+    facts: "Katie Hopkins tweeted that Jack Monroe approved of a war memorial being vandalised during a protest. In fact, Monroe had nothing to do with it.",
+    held: "The tweets were defamatory and caused serious harm to Monroe's reputation. Monroe was awarded £24,000.",
+    significance: "A key social media defamation case after the 2013 Act.",
+    links: ["lachaux-v-independent-print-ltd-2019"]
   },
   {
     id: "reynolds-v-times-newspapers-ltd-1999", name: "Reynolds v Times Newspapers Ltd", cite: "[2001] 2 AC 127", year: 1999, court: "HL",
@@ -245,6 +652,28 @@ window.TC_CASES.push(
     links: ["lachaux-v-independent-print-ltd-2019"]
   },
   {
+    id: "serafin-v-malkiewicz-2020", name: "Serafin v Malkiewicz", cite: "[2020] UKSC 23", year: 2020, court: "UKSC",
+    area: "human-rights", topic: "hr-defamation", sub: "de-defences", key: false,
+    tags: ["Public interest defence", "s4 Defamation Act 2013"],
+    gist: "A Polish newspaper in London publishes an article accusing a businessman of dishonesty.",
+    principle: "For the public interest defence under s4 Defamation Act 2013, the publisher must reasonably believe publication was in the public interest. The steps taken to check the story matter.",
+    facts: "A newspaper for the Polish community in London published an article accusing Mr Serafin of dishonest conduct. He sued.",
+    held: "The Supreme Court held that the trial judge had dealt with the case unfairly and ordered a retrial. It considered how the public interest defence in s4 should be applied.",
+    significance: "The Supreme Court's main guidance on s4, which replaced the Reynolds defence.",
+    links: ["reynolds-v-times-newspapers-ltd-1999"]
+  },
+  {
+    id: "thomas-v-news-group-newspapers-ltd-2001", name: "Thomas v News Group Newspapers Ltd", cite: "[2001] EWCA Civ 1233", year: 2001, court: "CA",
+    area: "human-rights", topic: "hr-harassment", sub: "ha-harassment", key: false,
+    tags: ["Press", "Course of conduct"],
+    gist: "A newspaper publishes articles about a black police clerk that lead to hate mail.",
+    principle: "Publishing newspaper articles can be harassment where they are calculated to cause alarm and distress, if not a reasonable exercise of free speech.",
+    facts: "Ms Thomas, a black police clerk, complained about police officers' racist remarks. The Sun published articles about her, which led to hate mail.",
+    held: "Her harassment claim could go to trial. Press articles could amount to harassment.",
+    significance: "Shows how harassment can apply to the press.",
+    links: []
+  },
+  {
     id: "majrowski-v-guys-and-st-thomas-nhs-trust-2006", name: "Majrowski v Guy's and St Thomas' NHS Trust", cite: "[2006] UKHL 34", year: 2006, court: "HL",
     area: "human-rights", topic: "hr-harassment", sub: "ha-harassment", key: false,
     tags: ["Protection from Harassment Act 1997", "Employment", "Vicarious liability"],
@@ -256,6 +685,39 @@ window.TC_CASES.push(
     links: []
   },
   {
+    id: "hayes-v-willoughby-2013", name: "Hayes v Willoughby", cite: "[2013] UKSC 17", year: 2013, court: "UKSC",
+    area: "human-rights", topic: "hr-harassment", sub: "ha-harassment", key: false,
+    tags: ["Defence of preventing crime", "Rationality"],
+    gist: "A former employee pursues years of complaints accusing his ex-boss of fraud.",
+    principle: "To rely on the defence that conduct was for preventing or detecting crime, the defendant must have acted rationally, not just honestly.",
+    facts: "Willoughby became obsessed with Hayes, his former employer, and for six years made complaints to authorities that Hayes was guilty of fraud. Investigations found nothing.",
+    held: "The defence did not apply, because his conduct was irrational. It was harassment.",
+    significance: "Leading case on the defences in s1(3) Protection from Harassment Act 1997.",
+    links: ["majrowski-v-guys-and-st-thomas-nhs-trust-2006"]
+  },
+  {
+    id: "basely-v-clarkson-1681", name: "Basely v Clarkson", cite: "(1681) 3 Lev 37", year: 1681, court: "Hist",
+    area: "human-rights", topic: "hr-trespass", sub: "tl-trespass", key: false,
+    tags: ["Intention", "Mistake"],
+    gist: "A man mistakenly mows his neighbour's grass, thinking it is his own.",
+    principle: "Trespass only requires an intentional act of entering the land. A mistaken belief that the land is your own is no defence.",
+    facts: "Clarkson owned land next to Basely's. He cut grass on Basely's land, thinking it was his own.",
+    held: "He was liable for trespass. He had intended to go where he went, even though he was mistaken about who owned it.",
+    significance: "Shows that trespass to land is a tort of strict liability as to ownership.",
+    links: []
+  },
+  {
+    id: "kelsen-v-imperial-tobacco-co-1957", name: "Kelsen v Imperial Tobacco Co", cite: "[1957] 2 QB 334", year: 1957, court: "HC",
+    area: "human-rights", topic: "hr-trespass", sub: "tl-trespass", key: false,
+    tags: ["Airspace", "Advertising sign"],
+    gist: "A tobacco company's sign overhangs a neighbour's shop by a few inches.",
+    principle: "Trespass to land includes invading the airspace immediately above the land.",
+    facts: "Imperial Tobacco put up a large advertising sign on the building next to Kelsen's shop. It overhung his airspace by about eight inches.",
+    held: "The sign was a trespass to Kelsen's airspace, and a mandatory injunction was granted to have it removed.",
+    significance: "Contrast Bernstein v Skyviews, which limits airspace rights to a reasonable height.",
+    links: ["bernstein-v-skyviews-and-general-ltd-1977"]
+  },
+  {
     id: "bernstein-v-skyviews-and-general-ltd-1977", name: "Bernstein of Leigh v Skyviews & General Ltd", cite: "[1978] QB 479", year: 1977, court: "HC",
     area: "human-rights", topic: "hr-trespass", sub: "tl-trespass", key: false,
     tags: ["Airspace", "Aerial photograph", "Property", "Privacy"],
@@ -265,6 +727,17 @@ window.TC_CASES.push(
     held: "Griffiths J held that there was no trespass. The plane was at a height that did not affect his enjoyment of the land. There was also no general right to privacy against photography from the air.",
     significance: "Sets the limit on trespass to airspace. It also shows the absence of a right to privacy in English law at the time.",
     links: ["kaye-v-robertson-1990"]
+  },
+  {
+    id: "league-against-cruel-sports-ltd-v-scott-1985", name: "League Against Cruel Sports Ltd v Scott", cite: "[1986] QB 240", year: 1985, court: "HC",
+    area: "human-rights", topic: "hr-trespass", sub: "tl-trespass", key: false,
+    tags: ["Hunting", "Intention or negligence"],
+    gist: "Hunting hounds repeatedly run onto land owned by an anti-hunting group.",
+    principle: "The master of a hunt is liable for trespass by hounds if he intended them to enter, or negligently failed to stop them.",
+    facts: "The League owned land on Exmoor as a sanctuary for deer. Hounds from a local hunt kept entering it.",
+    held: "The master was liable for trespass where he had intended the hounds to enter or had negligently failed to stop them, and an injunction was granted.",
+    significance: "Shows trespass by things sent onto land, not just by people.",
+    links: []
   },
   {
     id: "dpp-v-jones-1999", name: "DPP v Jones", cite: "[1999] 2 AC 240", year: 1999, court: "HL",
