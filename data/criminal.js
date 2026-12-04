@@ -30,7 +30,7 @@ window.TC_CASES.push(
     tags: ["Reverse burden", "Human Rights Act 1998", "Motoring"],
     gist: "A drunk man found in a parked car says he did not mean to drive, but the law makes him prove it.",
     principle: "A reverse legal burden does not breach Article 6(2) if it is a reasonable and proportionate response to a real problem.",
-    facts: "Sheldrake was found drunk in charge of a car. Section 5(2) of the Road Traffic Act 1988 gave a defence if there was no likelihood of his driving while over the limit, but the legal burden of proving this was on him. ",
+    facts: "Sheldrake was found drunk in charge of a car. Section 5(2) Road Traffic Act 1988 gives a defence if there was no likelihood of driving while over the limit, but puts the legal burden of proving this on the defendant.",
     held: "The House of Lords held that the burden in s5(2) was justified and proportionate, so Article 6(2) was not breached.",
     significance: "A balancing case on reverse burdens, to set against Lambert. The courts look at the aim, how serious the offence is and how hard the burden is for the defendant to meet. Shows that the presumption of innocence is not absolute.",
     links: ["r-v-lambert-2001", "woolmington-v-dpp-1935"]
@@ -164,7 +164,7 @@ window.TC_CASES.push(
     principle: "The defendant must take the victim as he finds her. Unusual weakness or vulnerability does not prevent the defendant being the legal cause of the death.",
     facts: "Hayward ran after his wife in the street, threatening violence, after a quarrel. She fell down dead. A post-mortem found that she had an abnormal thymus condition, which meant that fright and exertion could kill her. The accused was charged with manslaughter.",
     held: "The trial judge directed the jury that if the death was caused by the combination of ill-treatment and fear, the accused was guilty even though a healthy person would have survived it. The accused was convicted of manslaughter.",
-    significance: "An early example of the thin skull (egg shell skull) rule in a criminal case. It was applied to physical weakness in Blaue and approved in the later cases of Dawson and Smith.",
+    significance: "An early example of the thin skull rule in criminal law: the defendant takes the victim as he finds her. Blaue (1975) later extended the rule beyond physical weakness to the victim's beliefs.",
     links: ["r-v-blaue-1975"]
   },
   {
@@ -329,7 +329,7 @@ window.TC_CASES.push(
     principle: "A jury may find intention if death or serious harm was a virtual certainty from the defendant's act and the defendant realised that.",
     facts: "Nedrick had a grudge against a woman. He poured paraffin through her letterbox and set it alight, saying he only wanted to frighten her. A child died in the fire and he was convicted of murder.",
     held: "The Court of Appeal substituted manslaughter. It set out a model direction: the jury should ask how probable the consequence was, and whether the defendant appreciated that death or serious injury was a virtual certainty. If so, they may find intention.",
-    significance: "The leading test on oblique intent before Woollin, which put the test into a safer form as a rule of evidence.",
+    significance: "The model direction on oblique intent until Woollin, which approved it but changed 'infer' to 'find'. Still useful for showing how the test developed from Moloney and Hancock.",
     links: ["r-v-woollin-1998", "r-v-hancock-and-shankland-1985"]
   },
   {
@@ -357,7 +357,7 @@ window.TC_CASES.push(
   {
     id: "r-v-g-2003", name: "R v G", cite: "[2003] UKHL 50", year: 2003, court: "HL",
     area: "criminal", topic: "cl-mens-rea", sub: "mr-recklessness", key: true,
-    tags: ["Subjective recklessness", "Children", "Overruled"],
+    tags: ["Subjective recklessness", "Children", "Practice Statement 1966", "Criminal Damage Act 1971"],
     gist: "Two boys aged eleven and twelve set fire to newspapers behind a shop, leave them burning and the fire spreads, causing about a million pounds of damage.",
     principle: "Recklessness requires the defendant to be aware of a risk that exists or will exist and to act unreasonably in taking it.",
     facts: "G and another, aged 11 and 12, lit newspapers behind a Co-op and left. The fire spread to the shop and nearby buildings. They had not thought it would spread. They were convicted of arson under the Caldwell test.",
@@ -415,7 +415,7 @@ window.TC_CASES.push(
     tags: ["Transferred malice", "Foetus", "Manslaughter"],
     gist: "A man stabs his pregnant girlfriend, the baby is born early, and the child dies about four months later because of the premature birth.",
     principle: "Transferred malice cannot be applied twice, from mother to foetus and then to child, so murder fails. But unlawful act manslaughter is possible because the intent to harm the mother and the unlawful act supply the mens rea.",
-    facts: "Having stabbed his pregnant girlfriend, the defendant knew she was pregnant. The baby was born prematurely as a result and died after around four months from complications of the early birth. The defendant was acquitted of murder at trial and the Attorney-General referred points of law.",
+    facts: "The defendant stabbed his girlfriend, knowing she was pregnant. The wound caused the baby to be born very prematurely, and the baby died about four months later because of the early birth. He was acquitted of the baby's murder, and the Attorney-General referred the law to the Court of Appeal and then the House of Lords.",
     held: "The House of Lords held that the defendant could not be convicted of murder because the intent to harm the mother could not be transferred twice, and a foetus is not a person. But the defendant could be guilty of manslaughter on the facts.",
     significance: "The leading case on transferred malice and unborn children. It shows the limits of the doctrine and the way unlawful act manslaughter fills the gap. It has been criticised for the way it stretches transferred malice.",
     links: ["r-v-latimer-1886", "r-v-pembliton-1874", "dpp-v-newbury-and-jones-1976"]
@@ -437,8 +437,8 @@ window.TC_CASES.push(
     tags: ["Continuing act", "Assault", "Police"],
     gist: "A driver accidentally parks on a police officer's foot, then deliberately leaves the car there for a few moments when told to move.",
     principle: "Actus reus and mens rea must coincide, but the actus reus can be treated as a continuing act.",
-    facts: "Fagan, told by PC Morris to park, drove onto the officer's foot. Told to move off, he swore and refused for some time, and then switched off the engine. He was convicted of assaulting a police officer.",
-    held: "The Divisional Court upheld the conviction by a majority. Driving on was not complete until the car moved, so he formed the intent to cause the touch while the act was still continuing.",
+    facts: "PC Morris told Fagan to park his car by the kerb. Fagan drove onto the officer's foot, apparently by accident. When told to move, he swore, switched off the engine and refused for a while before moving off. He was convicted of assaulting a police officer in the execution of his duty.",
+    held: "By a majority, the Divisional Court upheld the conviction. Leaving the car on the officer's foot was a continuing act, so the battery lasted until the car moved. Fagan formed the intent while the act was still going on.",
     significance: "A leading case on coincidence, sometimes seen as an omission to move the car. Compare Thabo Meli and Miller.",
     links: ["r-v-miller-1983", "thabo-meli-v-r-1954"]
   },
@@ -494,7 +494,7 @@ window.TC_CASES.push(
     principle: "There is a presumption that mens rea is required, so an honest and reasonable mistake can be a defence to an offence that does not expressly say so.",
     facts: "Sherras, a publican, was charged with serving alcohol to a police constable on duty. The officer had removed his arm badge. Sherras reasonably believed the constable was off duty.",
     held: "The Divisional Court quashed the conviction. The offence had no wording to exclude mens rea, and there is a presumption that Parliament intends a guilty mind to be required. He reasonably believed the officer was off duty.",
-    significance: "The origin of the presumption of mens rea. It is contrasted with Cundy v Le Cocq, where the court found a strict liability offence.",
+    significance: "A classic early statement of the presumption of mens rea, given by Wright J. Contrast Cundy v Le Cocq, where a similar licensing offence was held to be strict.",
     links: ["cundy-v-le-cocq-1884", "sweet-v-parsley-1969"]
   },
   {
@@ -523,7 +523,7 @@ window.TC_CASES.push(
     id: "cundy-v-le-cocq-1884", name: "Cundy v Le Cocq", cite: "(1884) 13 QBD 207", year: 1884, court: "DC",
     area: "criminal", topic: "cl-strict", sub: "sl-regulatory", key: false,
     tags: ["Alcohol and drugs", "Licensing"],
-    gist: "A licensee serves a man who is drunk without realising it, in a pub whose licence forbids selling alcohol to a drunk person.",
+    gist: "A pub landlord serves a customer who is drunk, without realising it, and is prosecuted for selling alcohol to a drunken person.",
     principle: "A publican who sells alcohol to an intoxicated person commits the offence whether or not he knew the person was drunk.",
     facts: "Cundy, a licensee, sold alcohol to a man who was already drunk. He did not realise this and had no reason to. He was convicted under the Licensing Act 1872.",
     held: "The Divisional Court upheld the conviction. The statute made it an offence to sell to a drunken person, so knowledge of the drunkenness was not an element.",
@@ -540,6 +540,17 @@ window.TC_CASES.push(
     held: "The House of Lords upheld the conviction. The offence covered anyone who caused the pollution, and the company need not have intended or been negligent. The seriousness of pollution justified strict liability.",
     significance: "Typical of strict liability in regulatory offences. Often used to justify strict liability for companies where public safety or the environment is at stake.",
     links: ["gammon-hong-kong-ltd-v-attorney-general-of-hong-kong-1984"]
+  },
+  {
+    id: "smedleys-ltd-v-breed-1974", name: "Smedleys Ltd v Breed", cite: "[1974] AC 839", year: 1974, court: "HL",
+    area: "criminal", topic: "cl-strict", sub: "sl-regulatory", key: false,
+    tags: ["Consumer", "Food safety", "Regulatory"],
+    gist: "A caterpillar is found in a tin of peas that a food company had processed with every reasonable precaution.",
+    principle: "A regulatory offence of selling food not of the quality demanded is one of strict liability, even though the producer took care.",
+    facts: "A customer found a caterpillar in a tin of peas produced by Smedleys. The company had taken care over its production process. It was prosecuted under the Food and Drugs Act 1955 for selling food not of the quality demanded.",
+    held: "The House of Lords upheld the conviction. The offence was one of strict liability, so the company's care in production did not avoid liability.",
+    significance: "An example of strict liability in consumer protection, where the aim is to maintain high standards. Compare Alphacell, another strict liability case.",
+    links: ["alphacell-ltd-v-woodward-1972", "pharmaceutical-society-of-great-britain-v-storkwain-ltd-1986"]
   },
   {
     id: "pharmaceutical-society-of-great-britain-v-storkwain-ltd-1986", name: "Pharmaceutical Society of Great Britain v Storkwain Ltd", cite: "[1986] 1 WLR 903", year: 1986, court: "HL",
@@ -562,17 +573,6 @@ window.TC_CASES.push(
     held: "The Divisional Court held the owners guilty. The offence did not require knowledge of the buyer's age. Applying Gammon, the offence was one of social concern, and strict liability would encourage owners to take care to stop sales to children.",
     significance: "Applies the Gammon factors to a modern regulatory offence. It also shows that employers can be liable for the acts of staff even where they gave clear instructions. Compare Alphacell and Sweet v Parsley.",
     links: ["gammon-hong-kong-ltd-v-attorney-general-of-hong-kong-1984", "alphacell-ltd-v-woodward-1972", "pharmaceutical-society-of-great-britain-v-storkwain-ltd-1986"]
-  },
-  {
-    id: "smedleys-ltd-v-breed-1974", name: "Smedleys Ltd v Breed", cite: "[1974] AC 839", year: 1974, court: "HL",
-    area: "criminal", topic: "cl-strict", sub: "sl-absolute", key: false,
-    tags: ["Consumer", "Food safety", "Regulatory"],
-    gist: "A caterpillar is found in a tin of peas that a food company had processed with every reasonable precaution.",
-    principle: "A regulatory offence of selling food not of the quality demanded is one of strict liability, even though the producer took care.",
-    facts: "A customer found a caterpillar in a tin of peas produced by Smedleys. The company had taken care over its production process. It was prosecuted under the Food and Drugs Act 1955 for selling food not of the quality demanded.",
-    held: "The House of Lords upheld the conviction. The offence was one of strict liability, so the company's care in production did not avoid liability.",
-    significance: "An example of strict liability in consumer protection, where the aim is to maintain high standards. Compare Alphacell, another strict liability case.",
-    links: ["alphacell-ltd-v-woodward-1972", "pharmaceutical-society-of-great-britain-v-storkwain-ltd-1986"]
   },
   {
     id: "r-v-vickers-1957", name: "R v Vickers", cite: "[1957] 2 QB 664", year: 1957, court: "CA",
@@ -778,8 +778,8 @@ window.TC_CASES.push(
     tags: ["Manslaughter", "Burglary", "Dangerousness", "Vulnerable victim"],
     gist: "Burglars break into an elderly man's home, and he dies of a heart attack some time after they leave.",
     principle: "In deciding whether an act was dangerous, the reasonable person is given the knowledge the defendant gained while committing the act, such as the victim's frailty.",
-    facts: "Watson and another man burgled the home of an 87-year-old man. The householder came downstairs and the burglars left. He died of a heart attack some time later, and Watson was convicted of manslaughter.",
-    held: "The Court of Appeal said that the reasonable person has the knowledge which the burglars gained while they were in the house, such as the victim's age and frailty, so the risk of harm might have been obvious. The conviction was quashed because the jury had not been directed to consider what the burglars knew and when.",
+    facts: "Watson and another man burgled the home of a frail 87-year-old man, who woke up and confronted them. They abused him verbally and left. About 90 minutes later, as police and council workers arrived, he died of a heart attack.",
+    held: "The Court of Appeal said the reasonable person has the knowledge the burglars gained during the burglary, including the victim's age and frailty, so the act could be dangerous. But the conviction was quashed because it was not proved that the burglary, rather than the later events, caused the heart attack.",
     significance: "Develops Dawson and James on the dangerousness test by adding knowledge gained during the act. It shows that the law applies an objective test of dangerousness, but with the knowledge the defendant acquired.",
     links: ["r-v-dawson-and-james-1976", "r-v-church-1965"]
   },
@@ -821,10 +821,10 @@ window.TC_CASES.push(
     area: "criminal", topic: "cl-fatal", sub: "fo-gnm", key: false,
     tags: ["Medical", "Objective test", "Optician"],
     gist: "An optician fails to examine the back of a young boy's eyes, which would have revealed a condition that went on to cause his death.",
-    principle: "The risk of death must be obvious and serious to a reasonable person, whether or not the defendant realised it.",
+    principle: "In gross negligence manslaughter, the serious and obvious risk of death is judged on what the defendant knew at the time of the breach, not on what she would have known if she had done her job properly.",
     facts: "An optician failed to carry out a test that would have shown raised pressure at the back of a boy's eyes caused by a brain tumour. The boy later died. She was convicted of gross negligence manslaughter.",
-    held: "The Court of Appeal upheld the conviction. The test is objective, and the question is whether a reasonable person in the defendant's position would have foreseen a serious and obvious risk of death. The defendant's own awareness is not required.",
-    significance: "Settles that the defendant's own foresight is not needed in gross negligence manslaughter, which keeps it distinct from recklessness.",
+    held: "The Court of Appeal quashed the conviction. Because Rose had not looked at the back of the boy's eyes, there was nothing in front of her that showed a risk of death. A risk that would only have been obvious if she had done the test could not be used.",
+    significance: "Limits gross negligence manslaughter for professionals: carelessness in failing to find a risk is not enough. The test is still objective, but it is based on the information the defendant actually had.",
     links: ["r-v-adomako-1994", "r-v-misra-and-srivastava-2004"]
   },
   {
@@ -911,7 +911,7 @@ window.TC_CASES.push(
     gist: "A boy fires an air gun pellet that hits another man's eye and causes internal bleeding but breaks no skin.",
     principle: "A wound requires a break in the continuity of the whole skin, so internal bleeding is not a wound.",
     facts: "A pellet from an air gun struck the victim near the eye and caused a ruptured blood vessel in the eye. The defendant was convicted of unlawful wounding under s20.",
-    held: "The Divisional Court quashed the conviction. A wound requires the break of the whole skin, not just the inner skin, so bruising and internal bleeding are not enough. It would have been a case of s20 GBH instead.",
+    held: "The Divisional Court quashed the conviction. A wound requires a break in the whole skin, not just an internal blood vessel. Internal bleeding could still be actual or grievous bodily harm, but it is not a wound.",
     significance: "Authority for the definition of a wound. Also shows the need to charge GBH rather than wounding for internal injury.",
     links: ["r-v-savage-dpp-v-parmenter-1991"]
   },
@@ -1006,7 +1006,7 @@ window.TC_CASES.push(
   {
     id: "ivey-v-genting-casinos-uk-ltd-2017", name: "Ivey v Genting Casinos (UK) Ltd", cite: "[2017] UKSC 67", year: 2017, court: "UKSC",
     area: "criminal", topic: "cl-property", sub: "pr-theft-mr", key: true,
-    tags: ["Dishonesty", "Overruled", "Obiter", "Casino"],
+    tags: ["Dishonesty", "Obiter", "Casino", "Ghosh test replaced"],
     gist: "A professional gambler wins several million pounds at baccarat using a technique that exploits flaws in the cards, and the casino refuses to pay.",
     principle: "Dishonesty is judged by finding the defendant's actual state of mind and then applying the standards of ordinary decent people.",
     facts: "Phil Ivey won about £7.7 million at baccarat by “edge sorting”, which relied on the casino staff turning cards in a way that revealed their pattern. The casino refused to pay out, arguing he had cheated.",
@@ -1039,12 +1039,12 @@ window.TC_CASES.push(
   {
     id: "r-v-barton-and-booth-2020", name: "R v Barton and Booth", cite: "[2020] EWCA Crim 575", year: 2020, court: "CA",
     area: "criminal", topic: "cl-property", sub: "pr-theft-mr", key: false,
-    tags: ["Dishonesty", "Overruled", "Vulnerable victim"],
+    tags: ["Dishonesty", "Precedent", "Vulnerable victim"],
     gist: "The owner of a care home is convicted of dishonestly taking money from elderly residents, and argues that the old dishonesty test should have been put to the jury.",
     principle: "The Ivey test of dishonesty applies in criminal cases, and the Ghosh test no longer represents the law.",
     facts: "Barton owned a care home. Elderly residents gave or left her money and property. She and her associate were convicted of theft and fraud. The appeal asked which test of dishonesty applied.",
     held: "The Court of Appeal held that the statement about Ghosh in Ivey was correct and should be followed, even though obiter. The jury should decide the defendant's state of knowledge and then whether the conduct was dishonest by objective standards.",
-    significance: "Settles that the Ivey test applies in criminal law, although the Court of Appeal has no power to overrule the House of Lords' decision in Ghosh. It said the Ivey statement was binding in effect.",
+    significance: "Settles that the Ivey test applies in criminal law. A specially constituted Court of Appeal chose to follow the Supreme Court's obiter statement in Ivey rather than its own earlier decision in Ghosh. Also a useful precedent example.",
     links: ["ivey-v-genting-casinos-uk-ltd-2017"]
   },
   {
@@ -1149,13 +1149,13 @@ window.TC_CASES.push(
   {
     id: "r-v-shivpuri-1986", name: "R v Shivpuri", cite: "[1987] AC 1", year: 1986, court: "HL",
     area: "criminal", topic: "cl-attempts", sub: "at-mr", key: true,
-    tags: ["Impossibility", "Overruled", "Practice Statement"],
+    tags: ["Impossibility", "Practice Statement 1966", "Criminal Attempts Act 1981"],
     gist: "A man takes a package he believes contains illegal drugs, but it holds only harmless vegetable matter, and he is charged with attempting to deal in drugs.",
     principle: "A defendant can be guilty of attempting an offence even though success is impossible, if they believed the facts made it a crime.",
     facts: "Shivpuri was told that a suitcase contained heroin or cannabis. He took it, but it actually contained a harmless vegetable matter. He was charged with attempting to be knowingly concerned in dealing with prohibited drugs.",
     held: "The House of Lords upheld the conviction and overruled Anderton v Ryan (1985). Under the Criminal Attempts Act 1981, impossibility is no defence, and the court looks at what the defendant intended.",
     significance: "One of the first uses of the Practice Statement in a criminal case. Settles that factual impossibility is not a defence to attempt.",
-    links: ["r-v-g-2003"]
+    links: ["anderton-v-ryan-1985"]
   },
   {
     id: "r-v-sullivan-1983", name: "R v Sullivan", cite: "[1984] AC 156", year: 1983, court: "HL",
@@ -1250,7 +1250,7 @@ window.TC_CASES.push(
     area: "criminal", topic: "cl-mental-defences", sub: "md-automatism", key: false,
     tags: ["Self-induced automatism", "Diabetes", "Medical"],
     gist: "A diabetic man, who took his insulin but did not eat enough, hits his former partner's new boyfriend over the head with an iron bar.",
-    principle: "Self-induced automatism is a defence to a specific intent crime unless the defendant was reckless, and it is no defence to a basic intent crime if he knew he risked losing control.",
+    principle: "Self-induced automatism can be a defence to a specific intent crime. For a basic intent crime, it is a defence unless the defendant knew his conduct might make him aggressive, unpredictable or uncontrolled.",
     facts: "Bailey was a diabetic who took his insulin but did not eat. He suffered a hypoglycaemic episode and hit another man on the head with an iron bar. He said that he was in a state of automatism and was charged with wounding with intent.",
     held: "The Court of Appeal said the judge wrongly directed the jury that self-induced incapacity was no defence, when the question for a specific intent offence was whether Bailey had formed that intent. The appeal was dismissed, as there was no miscarriage of justice given that he armed himself and the medical evidence.",
     significance: "Deals with self-induced automatism from a medical condition. Compare it with Quick, where the defendant was not at fault.",
@@ -1429,7 +1429,7 @@ window.TC_CASES.push(
     principle: "If the force used in self-defence is excessive, the defence fails completely, and there is no halfway defence reducing murder to manslaughter.",
     facts: "Clegg, a soldier on patrol in Northern Ireland, fired at a speeding car that failed to stop at a checkpoint. The last shot hit a woman in the back as the car was driving away. He said he had acted to protect colleagues.",
     held: "The House of Lords upheld the murder conviction. The last shot was fired when the threat had passed, so it was not self-defence. The defence is an all or nothing one, and there is no partial defence of excessive force.",
-    significance: "Authority that excessive self-defence does not reduce murder to manslaughter. It is a main point when evaluating the all-or-nothing nature of self-defence.",
+    significance: "Authority that excessive force in self-defence does not reduce murder to manslaughter. Clegg was later cleared at a retrial on fresh evidence, but the legal rule stands. For murder, loss of control (2009 Act) now covers a fear of serious violence.",
     links: ["r-v-martin-anthony-2001"]
   },
   {
@@ -1446,7 +1446,7 @@ window.TC_CASES.push(
   {
     id: "r-v-howe-1986", name: "R v Howe", cite: "[1987] AC 417", year: 1986, court: "HL",
     area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: true,
-    tags: ["Murder", "Overruled", "Policy"],
+    tags: ["Murder", "Practice Statement 1966", "Policy"],
     gist: "Two men take part in the torture and killing of two victims and claim they were afraid of the man who led the group.",
     principle: "Duress is not available as a defence to murder, whether the defendant is the principal or an accomplice.",
     facts: "Howe and Bannister took part in the torture and killing of two men. They claimed they had acted because they feared the leader of the group. They were convicted of murder.",
@@ -1473,7 +1473,7 @@ window.TC_CASES.push(
     principle: "A threat does not have to be capable of being carried out immediately for duress to apply, and it can be enough that it is operating on the defendant's mind.",
     facts: "Hudson and Taylor, aged 17 and 19, were witnesses in a trial, and they gave false evidence. They said that a man with a reputation for violence had threatened to cut them up if they identified a defendant, and he was in the public gallery.",
     held: "The Court of Appeal quashed their convictions for perjury. The threat did not have to be immediately capable of being carried out, and the police could not have protected them from the threat while they were in court.",
-    significance: "A leading case on the imminence of the threat in duress. It was later qualified in Abdul-Hussain.",
+    significance: "A leading case on imminence and police protection in duress. The House of Lords in Hasan (2005) said it had gone too far in favour of the defendant.",
     links: ["r-v-graham-1981", "r-v-abdul-hussain-1998"]
   },
   {
@@ -1539,7 +1539,7 @@ window.TC_CASES.push(
     principle: "Necessity, such as the need to survive, is not a defence to murder, however desperate the circumstances.",
     facts: "After the yacht Mignonette sank, Dudley, Stephens and Brooks, together with the cabin boy Richard Parker, were adrift in a lifeboat. Parker was ill. After nearly three weeks, Dudley killed him and the men ate him. They were rescued four days later.",
     held: "The court held that necessity was no defence to murder. There was no legal duty or justification that allowed a person to take an innocent life to save his own. They were sentenced to death, later commuted to six months' imprisonment.",
-    significance: "The original authority on necessity and murder. It was followed in Re A (Conjoined Twins), where the court distinguished it.",
+    significance: "The classic authority that necessity is no defence to murder. It was distinguished in Re A (Conjoined Twins) (2000).",
     links: ["re-a-children-conjoined-twins-surgical-separation-2000"]
   },
   {
@@ -1602,7 +1602,7 @@ window.TC_CASES.push(
     area: "criminal", topic: "cl-general-defences", sub: "gd-consent", key: false,
     tags: ["Fraud", "Medical", "Nature and quality"],
     gist: "A man tells women he is carrying out research into breast cancer and examines their breasts, and they agree because they think he is medically trained.",
-    principle: "Consent is not valid if it is given to the nature and quality of the act, and agreeing to a medical examination is not consent to touching for a non-medical purpose.",
+    principle: "Consent is not valid where the victim is deceived about the nature or quality of the act. Agreeing to a medical examination is not consent to touching for a non-medical purpose.",
     facts: "Tabassum, who had no medical qualifications, told women that he was preparing a database for a breast cancer clinic. He persuaded them to allow him to examine their breasts. They consented because they thought he was medically trained.",
     held: "The Court of Appeal upheld the convictions for indecent assault. The women had consented to touching only for a medical purpose, which was not what he was doing, so their consent was to a different nature and quality of act.",
     significance: "A key case on fraud and consent. The Sexual Offences Act 2003 and the later cases on deception have now modified the law.",
