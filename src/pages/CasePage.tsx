@@ -31,10 +31,11 @@ export default function CasePage({ data }: { data: CasePageData }) {
       </nav>
       <p className="eyebrow">{A.label} &middot; {T.t.label}</p>
       <h1 className="page-title"><i>{c.name}</i></h1>
-      <p className="meta">{meta}{A.papers && A.papers.length ? ' · OCR ' + A.papers.join(', ') : ''}</p>
+      <p className="meta">{c.key && <span className="key-badge">Key case</span>}{meta}{A.papers && A.papers.length ? ' · OCR ' + A.papers.join(', ') : ''}</p>
+      {S.s.beyond && <p className="beyond-note"><strong>Beyond the spec.</strong> {S.s.label} is not named in the OCR H418 specification. Some teachers still use it for wider reading.</p>}
       {mounted && <div className="case-tools"><BookmarkButton id={c.id} name={c.name} label /><PlaylistButton id={c.id} /><ShareButton c={c} label /></div>}
       <p className="lede">{c.gist}</p>
-      <h2>The rule</h2><p>{c.principle}</p>
+      <section className="rule-box" aria-labelledby="rule-h"><h2 id="rule-h">The rule</h2><p>{c.principle}</p></section>
       <h2>Facts</h2><p>{c.facts}</p>
       <h2>What the court held</h2><p>{c.held}</p>
       <h2>Why it matters</h2><p>{c.significance}</p>

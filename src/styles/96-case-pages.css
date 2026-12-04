@@ -16,3 +16,9 @@
 .idx-area h4 { font: 700 1rem/1.3 var(--font-body); color: var(--ink-2); margin: 1.1em 0 .4em; scroll-margin-top: 80px; }
 .idx-list { padding-left: 1.2em; margin: 0; display: grid; gap: 4px; }
 @media (min-width: 760px) { .idx-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; } }
+/* the rule, highlighted so it is the first thing students read; key case and "beyond the spec" labels */
+.case-page .rule-box { margin-top: 1.6em; padding: 16px 20px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--brass); border-radius: 4px; }
+.case-page .rule-box h2 { margin-top: 0; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; font-family: var(--font-body); color: var(--ink-2); }
+.case-page .rule-box p { margin-top: 6px; font: 600 1.125rem/1.55 var(--font-display); color: var(--ink); }
+.key-badge { display: inline-block; margin-right: 10px; padding: 1px 8px; border-radius: 999px; background: var(--brass-soft); border: 1px solid var(--brass); color: var(--ink); font-weight: 700; font-size: .75rem; }
+.beyond-note { margin-top: 12px; padding: 10px 14px; border: 1px dashed var(--ink-2); border-radius: 4px; font-size: .875rem; color: var(--ink-2); }

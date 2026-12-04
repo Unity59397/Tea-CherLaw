@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import LibraryResults from '../components/library/LibraryResults';
 import LibraryTree from '../components/library/LibraryTree';
+import LibraryOverview from '../components/library/LibraryOverview';
 import { NO_FILTERS, filterCases, nodeLabel, nodeParam, openRowsFor, parseNode, type Filters, type Sort, type TreeNode } from '../components/library/filtering';
 import { LibraryShell } from '../components/Shell';
 import { Icon } from '../lib/icons';
@@ -21,6 +22,7 @@ function LibraryView({ data }: { data: Data }) {
   const [f, setF] = useState<Filters>(NO_FILTERS);
   const [exp, setExp] = useState<ReadonlySet<string>>(() => new Set(node ? openRowsFor(node) : []));
   const [side, setSide] = useState(false);
+  const [everything, setEverything] = useState(false);
   const deck = useStore(deckStore), startFeed = useStartFeed();
   const list = useMemo(() => filterCases(data.cases, f, node, tag), [data, f, node?.k, node?.id, tag]);   // eslint-disable-line react-hooks/exhaustive-deps
   const courts = COURT_ORDER.filter(c => data.cases.some(x => x.court === c));
@@ -49,7 +51,7 @@ function LibraryView({ data }: { data: Data }) {
   return (
     <div className="wrap lib">
       <h1 className="page-title">Case library</h1>
-      <p className="lede">{plural(data.cases.length, 'case')} sorted by area, topic and sub-topic. Search, filter by paper or court, or follow a common thread. Add cases to your deck as you browse, then revise them from the bar at the bottom or from the Revise page. Every case also has its own page, and <Link to="/cases/">all cases are listed on one page</Link>.</p>
+      <p className="lede">{plural(data.cases.length, 'case')}, sorted by area, topic and sub-topic. Pick a topic, search, or follow a common thread. Add cases to your deck as you go, then revise them as flashcards. Prefer a plain list? <Link to="/cases/">See every case on one page</Link>.</p>
       <div className="toolbar" role="search">
         <label className="field grow"><span className="lbl">Search</span><Icon.search /><input id="q" type="search" placeholder="Case name, tag or rule" value={f.q} onChange={e => set('q', e.target.value)} autoComplete="off" /></label>
         <label className="field"><span className="lbl">Paper</span><select id="f-paper" value={f.paper} onChange={e => set('paper', e.target.value)}><option value="">All papers</option>{PAPERS.map(p => <option key={p.n} value={p.n}>{p.n}</option>)}</select></label>
@@ -69,7 +71,9 @@ function LibraryView({ data }: { data: Data }) {
         <aside className={'side' + (side ? ' open' : '')} id="side" aria-label="Browse by topic">
           <LibraryTree data={data} node={node} exp={exp} onToggle={toggleRow} onAll={() => { setUrl(null, tag); setSide(false); }} onPick={n => { setUrl(n, tag); setSide(false); }} />
         </aside>
-        <section id="results" aria-live="polite"><LibraryResults list={list} byTopic={f.sort === 'topic'} onRevise={() => startFeed(list.map(c => c.id))} onClear={clearAll} /></section>
+        <section id="results" aria-live="polite">{!node && !tag && !f.q && !f.paper && !f.court && !f.key && f.sort === 'topic' && !everything
+          ? <LibraryOverview data={data} onPick={n => { setUrl(n, tag); window.scrollTo({ top: 0 }); }} onShowAll={() => setEverything(true)} />
+          : <LibraryResults key={(node ? nodeParam(node) : '') + '|' + tag} list={list} byTopic={f.sort === 'topic'} compact={!f.q && !tag && !f.key && (!node || node.k === 'area')} onRevise={() => startFeed(list.map(c => c.id))} onClear={clearAll} onPickSub={id => { setUrl({ k: 'sub', id }, tag); window.scrollTo({ top: 0 }); }} />}</section>
       </div>
       <div className="deckbar" id="deckbar" hidden={deck.length === 0}>
         <span><strong>{plural(deck.length, 'case')}</strong> in your deck</span>

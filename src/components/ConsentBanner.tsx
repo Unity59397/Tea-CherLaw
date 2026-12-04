@@ -17,7 +17,7 @@ export default function ConsentBanner() {
   const done = (p: boolean) => { saveConsent(p); closeConsent(); setManage(false); };
   return (
     <div id="consent-root">
-      <section className="cb" role="dialog" aria-modal="false" aria-labelledby="cb-t" aria-describedby="cb-d">
+      <section className={'cb' + (manage ? ' cb-manage' : '')} role="dialog" aria-modal="false" aria-labelledby="cb-t" aria-describedby="cb-d">
         <h2 id="cb-t" tabIndex={-1} ref={head}>Your privacy choices</h2>
         <p id="cb-d">Tea-cher doesn’t track you. Your browser stores your deck, saved cases, marks and settings so the site works. That is essential. With your permission it can also remember which cases you viewed recently. <Link to="/privacy">Read our privacy policy</Link>.</p>
         {manage ? (
@@ -36,7 +36,7 @@ export default function ConsentBanner() {
           <div className="cb-actions">
             <button type="button" className="btn btn-primary" onClick={() => done(true)}>Accept all</button>
             <button type="button" className="btn btn-primary" onClick={() => done(false)}>Reject all</button>
-            <button type="button" className="btn" onClick={() => setManage(true)}>Manage choices</button>
+            <button type="button" className="btn" onClick={() => setManage(true)}>Manage</button>
           </div>
         )}
       </section>

@@ -4,12 +4,12 @@ import type { Data } from '../../lib/data';
 import { TAX } from '../../lib/taxonomy';
 import type { NodeKind, TreeNode } from './filtering';
 
-interface RowProps { k: NodeKind; id: string; label: string; count: number; hasKids: boolean; open: boolean; node: TreeNode | null; onPick: (n: TreeNode) => void; onToggle: (id: string) => void }
-function Row({ k, id, label, count, hasKids, open, node, onPick, onToggle }: RowProps) {
+interface RowProps { k: NodeKind; id: string; label: string; beyond?: boolean; count: number; hasKids: boolean; open: boolean; node: TreeNode | null; onPick: (n: TreeNode) => void; onToggle: (id: string) => void }
+function Row({ k, id, label, beyond, count, hasKids, open, node, onPick, onToggle }: RowProps) {
   const on = !!node && node.k === k && node.id === id;
   return (
     <div className={'trow l-' + k + (on ? ' on' : '')}>
-      <button type="button" className="tnode" aria-current={on ? 'true' : undefined} onClick={() => onPick({ k, id })}><span>{label}</span><span className="n">{count}</span></button>
+      <button type="button" className="tnode" aria-current={on ? 'true' : undefined} onClick={() => onPick({ k, id })}><span>{label}{beyond && <span className="beyond" title="Not named in the OCR H418 specification">Beyond spec</span>}</span><span className="n">{count}</span></button>
       {hasKids && <button type="button" className={'tcaret' + (open ? ' open' : '')} aria-expanded={open} aria-label={(open ? 'Collapse ' : 'Expand ') + label} onClick={() => onToggle(id)}><Icon.chev /></button>}
     </div>
   );
@@ -32,7 +32,7 @@ export default function LibraryTree({ data, node, exp, onPick, onAll, onToggle }
               return (
                 <div key={t.id} style={{ display: 'contents' }}>
                   <Row k="topic" id={t.id} label={t.label} count={ct} hasKids open={ot} node={node} onPick={onPick} onToggle={onToggle} />
-                  {ot && t.subs.map(s => { const cs = cnt('sub', s.id); return cs ? <Row key={s.id} k="sub" id={s.id} label={s.label} count={cs} hasKids={false} open={false} node={node} onPick={onPick} onToggle={onToggle} /> : null; })}
+                  {ot && t.subs.map(s => { const cs = cnt('sub', s.id); return cs ? <Row key={s.id} k="sub" id={s.id} label={s.label} beyond={s.beyond} count={cs} hasKids={false} open={false} node={node} onPick={onPick} onToggle={onToggle} /> : null; })}
                 </div>
               );
             })}
