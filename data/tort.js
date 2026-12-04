@@ -43,7 +43,7 @@ window.TC_CASES.push(
     principle: "The police do not owe a duty of care to individual members of the public in investigating crime, partly for reasons of public policy.",
     facts: "Jacqueline Hill was murdered by Peter Sutcliffe, the Yorkshire Ripper. Her mother sued the police, claiming that mistakes in the investigation meant he was not caught earlier, and that they were negligent.",
     held: "The House of Lords struck out the claim. There was no proximity because Jacqueline was just one of a large class of potential victims. Public policy also meant police should not be diverted by fear of litigation from the task of catching criminals.",
-    significance: "Established the general police immunity in negligence. It has been narrowed by later cases such as Robinson and criticised under Article 6 in Osman v UK.",
+    significance: "Long treated as giving the police a blanket immunity. Robinson (2018) explained that Hill does not do that: the police are liable like anyone else for harm their own acts cause, but generally owe no duty to protect people from criminals. Criticised under Article 6 in Osman v UK (1998).",
     links: ["michael-v-chief-constable-of-south-wales-police-2015", "robinson-v-chief-constable-of-west-yorkshire-police-2018"]
   },
   {
@@ -109,7 +109,7 @@ window.TC_CASES.push(
     principle: "A defendant is not in breach of duty if the risk of harm is very small and was reasonably judged to be negligible.",
     facts: "Miss Stone was hit by a cricket ball hit out of the ground by a batsman. The fence was 17 feet high, and the ball travelled over 100 yards. In about 30 years, balls had gone out around six times, and no one had been injured.",
     held: "The House of Lords held that the cricket club was not negligent. The chance of injury was so small that a reasonable person would not have thought it worth taking further precautions.",
-    significance: "A key case on the probability of harm as a factor in breach. Compare it with Miller v Jackson, where later events made the risk greater.",
+    significance: "The key case on probability of harm as a factor in breach. Compare Miller v Jackson, where balls landed in neighbouring gardens several times a season, so the risk was much higher.",
     links: ["paris-v-stepney-borough-council-1951"]
   },
   {
@@ -140,8 +140,8 @@ window.TC_CASES.push(
     tags: ["Medical", "Children", "Logical basis"],
     gist: "A doctor fails to attend a child with breathing difficulties, and he suffers a cardiac arrest and brain damage.",
     principle: "A professional opinion that supports a practice must be capable of withstanding logical analysis, or the court need not accept it.",
-    facts: "Patrick Bolitho, aged two, had breathing difficulties. A doctor was called but did not attend and a nurse did not intubate him. He suffered a cardiac arrest and brain damage. Experts disagreed about whether intubation would have been standard.",
-    held: "The House of Lords held that the Bolam test applies, but a court can reject a body of opinion if it has no logical basis. On the facts the doctor's view was logical, and in any case the doctor would not have intubated the child, so there was no causation.",
+    facts: "Patrick Bolitho, aged two, was in hospital with breathing difficulties. A nurse called the senior registrar, who did not come. He suffered a cardiac arrest and brain damage. The registrar said she would not have intubated him even if she had come, and experts disagreed about whether that would have been proper.",
+    held: "The House of Lords held that the failure to attend was a breach, but it did not cause the harm. A responsible body of doctors would not have intubated, and that view was logical, so not intubating would not have been negligent. A court can reject expert opinion that cannot stand up to logical analysis.",
     significance: "Prevents the Bolam test from allowing the medical profession to set its own standard. It is a key case for evaluating professional negligence.",
     links: ["bolam-v-friern-hospital-management-committee-1957"]
   },
@@ -185,7 +185,7 @@ window.TC_CASES.push(
     gist: "A firefighter is injured when a heavy jack slides in a lorry that is carrying it to rescue a trapped woman.",
     principle: "The social value of the activity can justify taking a greater risk, so a defendant acting in an emergency is judged less strictly.",
     facts: "A woman was trapped under a heavy vehicle. The fire crew needed a heavy lifting jack, which was loaded onto an ordinary lorry because the special vehicle was not available. During the journey, the jack slid and injured Watt, a fireman.",
-    held: "The Court of Appeal held that the fire authority was not liable. The risk of saving a life justified the risk taken.",
+    held: "The Court of Appeal held that the fire authority was not liable. The need to save a life justified taking a risk that would not be acceptable for an ordinary commercial purpose.",
     significance: "A classic example of the utility of the defendant's conduct as a factor in breach of duty.",
     links: ["latimer-v-aec-ltd-1953"]
   },
@@ -338,7 +338,7 @@ window.TC_CASES.push(
     tags: ["Foreseeability", "Small risk", "Oil spill"],
     gist: "Ship owners whose vessels are burnt in the same oil fire sue the owners of the Wagon Mound, with better evidence about how likely fire was.",
     principle: "A defendant is liable if damage of that type was a real, even if small, risk that a reasonable person would not ignore, since eliminating it would cost little.",
-    facts: "The Wagon Mound spilled oil in Sydney Harbour, and welding sparks ignited it, burning the claimants' ships. The claimants' ships were damaged in the fire. The evidence showed that furnace oil spilled on water could catch fire, a risk that was real though small.",
+    facts: "This claim arose from the same oil spill as Wagon Mound (No 1). The owners of ships burnt in the fire sued. This time the evidence showed that furnace oil on water could catch fire, a risk that was small but real, and that the ship's engineer should have known it.",
     held: "The Privy Council held the defendants liable in negligence. The risk of fire was a real one and a reasonable person would have taken the simple step of preventing the spill, so the damage was not too remote.",
     significance: "Distinguishes Bolton v Stone: the risk was small but cheap to avoid. It refines the foreseeability test for remoteness.",
     links: ["overseas-tankship-uk-ltd-v-morts-dock-and-engineering-co-ltd-the-wagon-mound-no-1-1961", "bolton-v-stone-1951"]
@@ -394,7 +394,7 @@ window.TC_CASES.push(
     gist: "A mother is told that her family have been hurt in a road crash and sees them in hospital, covered in blood and badly injured, about two hours later.",
     principle: "A secondary victim may recover if psychiatric harm was foreseeable, based on the closeness of the relationship, the proximity to the event or its aftermath, and the way the shock was caused.",
     facts: "Mrs McLoughlin's husband and children were in a serious road accident caused by a negligent lorry driver. She was at home, two miles away. She was told, and saw them in hospital about two hours later, still in a terrible state. She developed severe psychiatric illness.",
-    held: "The House of Lords allowed her claim. The hospital scene was part of the immediate aftermath of the crash, and her illness was a foreseeable result. The policy factors set out by Lord Wilberforce were not a bar to recovery.",
+    held: "The House of Lords allowed her claim. Seeing her family at the hospital about two hours later, before they had been cleaned up, was part of the immediate aftermath of the crash. Her illness was a foreseeable result, and policy did not require the claim to fail.",
     significance: "Extended liability to the “aftermath” of an incident. It was a basis for the control mechanisms in Alcock.",
     links: ["alcock-v-chief-constable-of-south-yorkshire-1991", "bourhill-v-young-1942"]
   },
@@ -460,7 +460,7 @@ window.TC_CASES.push(
     gist: "A solicitor delays drafting a new will and the client dies before it is signed, leaving two daughters without the money they were meant to receive.",
     principle: "A solicitor can owe a duty to intended beneficiaries of a will, if his negligence causes them to lose the benefit, since otherwise no one could sue.",
     facts: "Mr Barber cut out his daughters from his will after a quarrel. They were reconciled and he instructed his solicitors to prepare a new will leaving them each £9,000. The solicitors delayed for weeks and Barber died before it was made.",
-    held: "The House of Lords held by a majority that the solicitors were liable to the daughters. Without a duty to them, the solicitor's negligence would go unpunished, and the loss would be unremedied. Two judges dissented.",
+    held: "By a majority of 3 to 2, the House of Lords held that the solicitors owed the daughters a duty. Otherwise there would be a gap in the law: the estate suffered no loss and the only people who did could not sue.",
     significance: "A well-known extension of liability for pure economic loss, and an application of the assumption of responsibility principle.",
     links: ["henderson-v-merrett-syndicates-ltd-1994"]
   },
@@ -588,7 +588,7 @@ window.TC_CASES.push(
   {
     id: "hunter-v-canary-wharf-ltd-1997", name: "Hunter v Canary Wharf Ltd", cite: "[1997] AC 655", year: 1997, court: "HL",
     area: "tort", topic: "to-land", sub: "ld-nuisance-parties", key: true,
-    tags: ["Private nuisance", "Standing", "Overruled"],
+    tags: ["Private nuisance", "Who can sue", "Proprietary interest"],
     gist: "Hundreds of local residents say a huge tower interferes with their television reception, and many of them have no ownership of their homes.",
     principle: "Only a person with a proprietary interest in the land can sue in private nuisance, and interference with television reception by a building is not a nuisance.",
     facts: "Residents in the Isle of Dogs sued the developers of the Canary Wharf Tower for interfering with TV reception and for dust from road building. Many of them were relatives or lodgers who did not own or rent their homes.",
@@ -614,8 +614,8 @@ window.TC_CASES.push(
     gist: "Residents of a new house built beside a village cricket ground are hit by cricket balls and ask for the matches to be stopped.",
     principle: "It is no defence to nuisance that the claimant came to the nuisance, but the public interest can justify refusing an injunction and awarding damages instead.",
     facts: "Cricket had been played at the ground since 1905. A new housing estate was built next to it, and the Millers bought a house with a garden next to the ground. Balls often landed in their garden and house despite a high fence.",
-    held: "The Court of Appeal held that the club was liable in nuisance and negligence. The club had not got a defence because the Millers came to the nuisance. The court, however, refused an injunction because of the public interest in the club, and awarded damages.",
-    significance: "Shows the role of public interest when the court decides on a remedy. It has been questioned since Coventry v Lawrence.",
+    held: "By a majority, the Court of Appeal held that the club was liable in negligence and nuisance. Coming to the nuisance was no defence. A different majority refused an injunction because of the public interest in village cricket, and awarded damages instead.",
+    significance: "Shows the public interest affecting the remedy. Kennaway v Thompson (1981) took a stricter line in favour of injunctions, but Coventry v Lawrence (2014) supports weighing public interest when choosing between damages and an injunction.",
     links: ["sturges-v-bridgman-1879", "coventry-v-lawrence-2014"]
   },
   {
@@ -625,7 +625,7 @@ window.TC_CASES.push(
     gist: "A mill owner's new reservoir bursts through old mine shafts and floods a neighbour's coal mine.",
     principle: "A person who brings onto their land and keeps there something likely to do mischief if it escapes is strictly liable for the damage if it does escape.",
     facts: "Rylands had a reservoir built on his land to supply his mill. Contractors failed to seal old mine shafts under the land. When the reservoir was filled, water burst through the shafts and flooded Fletcher's connected mine workings.",
-    held: "The House of Lords held Rylands liable. A person who, for his own purposes, brings onto his land something that is likely to cause damage if it escapes, and which is not natural to the land, must keep it in at his peril.",
+    held: "The House of Lords upheld Blackburn J's rule from the lower court: a person who brings onto his land for his own purposes something likely to do mischief if it escapes must keep it in at his peril. Lord Cairns added that the use of the land must be non-natural.",
     significance: "The origin of strict liability for dangerous things escaping from land. It has been narrowed by later cases, including Cambridge Water and Transco.",
     links: ["cambridge-water-co-v-eastern-counties-leather-plc-1994", "transco-plc-v-stockport-metropolitan-borough-council-2003"]
   },
@@ -756,7 +756,7 @@ window.TC_CASES.push(
     tags: ["Seat belts", "Motoring", "Reduction in damages"],
     gist: "A driver who is hit head-on by a negligent driver is not wearing his seat belt and suffers worse injuries as a result.",
     principle: "Failure to wear a seat belt is contributory negligence, and damages can be reduced by 25 per cent where it would have prevented injury, or 15 per cent where it would have reduced it.",
-    facts: "Froom was driving without his seat belt when Butcher drove into him head-on. Butcher was at fault, but Froom suffered head injuries and cuts to his fingers that would have been avoided or reduced if he had worn his belt.",
+    facts: "Froom was driving without a seat belt when Butcher, who was driving negligently, crashed into him head-on. Froom suffered head and chest injuries which a seat belt would probably have prevented.",
     held: "The Court of Appeal held that Froom was contributorily negligent, as a reasonable person would wear a belt. Lord Denning set out guidelines on how much to reduce the award, depending on the effect that the belt would have had.",
     significance: "The leading case on contributory negligence in road accidents. It shows the courts applying a fixed guideline for reductions.",
     links: ["jones-v-livox-quarries-ltd-1952"]
@@ -790,7 +790,7 @@ window.TC_CASES.push(
     gist: "A motorcyclist wearing a helmet with the strap undone is hit by a car and suffers a head injury, and his compensation is reduced.",
     principle: "Failure to fasten a crash helmet properly is contributory negligence, though the reduction can be less than for omitting to wear a seat belt.",
     facts: "Capps was riding a motorcycle when a car driven by Miller pulled out and hit him. He had a helmet on but had not fastened the chin strap, and it came off. He suffered serious head injuries and sued for damages.",
-    held: "The Court of Appeal held that there was contributory negligence, but a reduction of damages only. Not fastening the strap was less culpable than wearing no helmet at all.",
+    held: "The Court of Appeal held that he was contributorily negligent and reduced his damages by 10 per cent. Not fastening the strap was less blameworthy than wearing no helmet at all.",
     significance: "Extends the reasoning in Froom v Butcher on safety equipment. It shows that a small fault in using safety equipment can still reduce damages.",
     links: ["froom-v-butcher-1975"]
   },
@@ -822,7 +822,7 @@ window.TC_CASES.push(
     tags: ["Alcohol and drugs", "Volenti non fit injuria", "Aircraft"],
     gist: "After a long drinking session, a man agrees to go for a flight in a small plane piloted by his very drunk friend, and it crashes.",
     principle: "A passenger who accepts a flight with a pilot he knows to be extremely drunk has accepted the risk, so the defence of volenti succeeds.",
-    facts: "Murray, who had been drinking heavily for hours, suggested a flight in his light aircraft. Morris, who had also been drinking, went with him. The plane crashed soon after take-off and both men died. Morris's estate claimed against Murray's estate.",
+    facts: "After hours of drinking together, Murray suggested a flight in his light aircraft and Morris drove them to the airfield. The plane crashed soon after take-off. Murray was killed and Morris was badly injured. Morris sued Murray's estate.",
     held: "The Court of Appeal held that volenti applied. Morris knew that Murray was so drunk that there was an obvious risk that the flight would be dangerous, and he nevertheless chose to go, so he had accepted the risk.",
     significance: "Shows volenti operating as a complete defence where the claimant fully understands a serious risk. Compare Nettleship v Weston, which refused volenti in a driving case.",
     links: ["ici-ltd-v-shatwell-1964"]
@@ -834,8 +834,8 @@ window.TC_CASES.push(
     gist: "A drunk, uninsured motorcyclist crashes, killing himself and injuring his passenger, who had encouraged him to drive recklessly.",
     principle: "A claim can be defeated by illegality (ex turpi causa) where the claimant was a knowing party to the unlawful activity that caused his injury.",
     facts: "Pitts, aged 18, was a pillion passenger on a motorbike driven by Hunt, who was drunk, unlicensed and uninsured. Pitts knew this and encouraged Hunt to drive dangerously. Hunt crashed, was killed, and Pitts was seriously hurt. Pitts claimed from Hunt's estate.",
-    held: "The Court of Appeal dismissed his claim on the ground of illegality, because he was a knowing party to Hunt's unlawful driving.",
-    significance: "Illustrates the illegality defence in tort. The law on illegality was later reconsidered by the Supreme Court in Patel v Mirza (2016).",
+    held: "The Court of Appeal dismissed the claim because of illegality: Pitts was a full and knowing party to the dangerous driving. Volenti could not apply because s149 Road Traffic Act 1988 stops a driver relying on it against a passenger.",
+    significance: "The leading tort example of illegality (ex turpi causa). The general approach to illegality was later reshaped by the Supreme Court in Patel v Mirza (2016).",
     links: ["morris-v-murray-1990", "ici-ltd-v-shatwell-1964"]
   },
   {
