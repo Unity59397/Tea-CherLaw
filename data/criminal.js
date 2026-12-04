@@ -135,6 +135,17 @@ window.TC_CASES.push(
     links: ["r-v-pagett-1983"]
   },
   {
+    id: "r-v-kimsey-1996", name: "R v Kimsey", cite: "[1996] Crim LR 35", year: 1996, court: "CA",
+    area: "criminal", topic: "cl-actus-reus", sub: "ar-factual", key: false,
+    tags: ["Significant contribution"],
+    gist: "A driver races another car at high speed, and the other driver crashes and dies.",
+    principle: "The defendant's act need only be \"more than a slight or trifling link\" to the death. It need not be the main cause.",
+    facts: "Kimsey was racing another driver at high speed. The other driver lost control and was killed. It was unclear exactly what had happened.",
+    held: "His conviction was upheld. The jury had been properly told that his driving only had to be more than a slight or trifling link.",
+    significance: "A useful way of expressing the \"de minimis\" rule in legal causation.",
+    links: ["r-v-white-1910"]
+  },
+  {
     id: "r-v-blaue-1975", name: "R v Blaue", cite: "[1975] 1 WLR 1411", year: 1975, court: "CA",
     area: "criminal", topic: "cl-actus-reus", sub: "ar-legal", key: true,
     tags: ["Thin skull rule", "Legal causation", "Religion"],
@@ -531,6 +542,17 @@ window.TC_CASES.push(
     links: []
   },
   {
+    id: "callow-v-tillstone-1900", name: "Callow v Tillstone", cite: "(1900) 83 LT 411", year: 1900, court: "DC",
+    area: "criminal", topic: "cl-strict", sub: "sl-regulatory", key: false,
+    tags: ["No fault", "Food safety"],
+    gist: "A butcher sells unfit meat after a vet had told him it was safe.",
+    principle: "Strict liability offences can be committed without fault, even where the defendant took all reasonable care.",
+    facts: "A vet negligently certified a carcass as safe to eat. The butcher relied on this and sold the meat, which was unfit for human consumption.",
+    held: "The butcher was guilty. The offence was strict liability, so his reliance on the vet was no defence.",
+    significance: "A classic example showing the harshness of strict liability.",
+    links: ["smedleys-ltd-v-breed-1974"]
+  },
+  {
     id: "alphacell-ltd-v-woodward-1972", name: "Alphacell Ltd v Woodward", cite: "[1972] AC 824", year: 1972, court: "HL",
     area: "criminal", topic: "cl-strict", sub: "sl-regulatory", key: false,
     tags: ["Pollution", "Regulatory offence", "Company"],
@@ -641,6 +663,17 @@ window.TC_CASES.push(
     links: ["r-v-clinton-parker-and-evans-2012", "r-v-duffy-1949", "attorney-general-for-jersey-v-holley-2005"]
   },
   {
+    id: "r-v-ibrams-and-gregory-1981", name: "R v Ibrams and Gregory", cite: "(1981) 74 Cr App R 154", year: 1981, court: "CA",
+    area: "criminal", topic: "cl-fatal", sub: "fo-loss-of-control", key: false,
+    tags: ["Planning", "Cooling off"],
+    gist: "Two men plan to attack a man who has been bullying them, and carry out the plan days later.",
+    principle: "There is no sudden loss of control where the killing was planned and there was time to cool off.",
+    facts: "The victim had bullied and terrorised the defendants for some time. They planned to attack him, and did so several days later. He died.",
+    held: "The defence of provocation was not available. There had been time to cool off and the attack was planned.",
+    significance: "Decided under the old provocation law, but still a useful example of a considered desire for revenge under s54(4).",
+    links: ["r-v-duffy-1949"]
+  },
+  {
     id: "r-v-clinton-parker-and-evans-2012", name: "R v Clinton, Parker and Evans", cite: "[2012] EWCA Crim 2", year: 2012, court: "CA",
     area: "criminal", topic: "cl-fatal", sub: "fo-loss-of-control", key: false,
     tags: ["Loss of control", "Sexual infidelity", "Coroners and Justice Act 2009"],
@@ -661,6 +694,17 @@ window.TC_CASES.push(
     held: "The Court of Appeal upheld the murder conviction. Voluntary intoxication has no place in the objective test in s54(1)(c). Drink could still be relevant to whether the defendant actually lost control, but not to how a person of normal tolerance would have reacted.",
     significance: "Shows how s54(1)(c) works and that the defendant is compared with a sober person. It follows the general rule that voluntary intoxication is not a defence. Compare Dawes and Clinton, Parker and Evans.",
     links: ["r-v-dawes-hatter-and-bowyer-2013", "r-v-clinton-parker-and-evans-2012"]
+  },
+  {
+    id: "r-v-jewell-2014", name: "R v Jewell", cite: "[2014] EWCA Crim 414", year: 2014, court: "CA",
+    area: "criminal", topic: "cl-fatal", sub: "fo-loss-of-control", key: false,
+    tags: ["Planning", "Loss of control"],
+    gist: "A man shoots a colleague after packing a bag with weapons and other items.",
+    principle: "There must be sufficient evidence of a genuine loss of self-control. Clear planning points against it.",
+    facts: "Jewell shot a work colleague dead. He had packed a bag with a gun, knives, a change of clothes and other items. He said he had been afraid of the victim and had lost control.",
+    held: "The judge was right not to leave loss of control to the jury. The evidence showed planning, not a loss of control.",
+    significance: "Shows how planning affects the defence, along with s54(4) Coroners and Justice Act 2009 on considered desire for revenge.",
+    links: ["r-v-clinton-parker-and-evans-2012"]
   },
   {
     id: "r-v-golds-2016", name: "R v Golds", cite: "[2016] UKSC 61", year: 2016, court: "UKSC",
@@ -762,6 +806,28 @@ window.TC_CASES.push(
     links: ["r-v-church-1965"]
   },
   {
+    id: "r-v-mitchell-1983", name: "R v Mitchell", cite: "[1983] QB 741", year: 1983, court: "CA",
+    area: "criminal", topic: "cl-fatal", sub: "fo-uam", key: false,
+    tags: ["Unlawful act", "Transferred malice"],
+    gist: "A man pushes an old man in a post office queue, who falls on an elderly woman who later dies.",
+    principle: "The unlawful act in unlawful act manslaughter does not have to be aimed at the person who dies.",
+    facts: "Mitchell pushed into a queue at a post office. A 72-year-old man told him off, so Mitchell hit him. The man fell against an 89-year-old woman, who broke her leg and died later of a blood clot.",
+    held: "Mitchell was guilty of unlawful act manslaughter. It did not matter that his unlawful act was aimed at someone else.",
+    significance: "Applies a form of transferred malice to unlawful act manslaughter.",
+    links: ["r-v-latimer-1886"]
+  },
+  {
+    id: "r-v-dawson-1985", name: "R v Dawson", cite: "(1985) 81 Cr App R 150", year: 1985, court: "CA",
+    area: "criminal", topic: "cl-fatal", sub: "fo-uam", key: false,
+    tags: ["Dangerousness", "Sober and reasonable person"],
+    gist: "A petrol station attendant with a heart problem dies after an attempted robbery.",
+    principle: "The dangerousness of the unlawful act is judged by a sober and reasonable person who knows only what the defendant knew.",
+    facts: "Three men tried to rob a petrol station, wearing masks and armed with a pickaxe handle and an imitation gun. The 60-year-old attendant had a heart condition and died of a heart attack.",
+    held: "The convictions were quashed. A sober and reasonable person would not have known about the heart condition, so harm from shock alone was not foreseeable.",
+    significance: "Contrast R v Watson, where the victim's frailty would have been obvious.",
+    links: ["r-v-watson-1989"]
+  },
+  {
     id: "r-v-goodfellow-1986", name: "R v Goodfellow", cite: "(1986) 83 Cr App R 23", year: 1986, court: "CA",
     area: "criminal", topic: "cl-fatal", sub: "fo-uam", key: false,
     tags: ["Manslaughter", "Arson", "Dangerousness"],
@@ -793,6 +859,28 @@ window.TC_CASES.push(
     held: "The House of Lords upheld the conviction. The ordinary law of negligence decides whether there was a duty and breach. The jury then decides whether the conduct was so bad, having regard to the risk of death, as to be criminal.",
     significance: "The leading case on gross negligence manslaughter. Criticised as circular, because the jury decides whether something is a crime by deciding whether it is criminal.",
     links: ["r-v-rose-2017"]
+  },
+  {
+    id: "r-v-bateman-1925", name: "R v Bateman", cite: "(1925) 19 Cr App R 8", year: 1925, court: "CA",
+    area: "criminal", topic: "cl-fatal", sub: "fo-gnm", key: false,
+    tags: ["Gross negligence", "Medical"],
+    gist: "A doctor is accused of manslaughter after a woman dies following a difficult childbirth.",
+    principle: "For gross negligence manslaughter, negligence must go beyond a matter of compensation and show such disregard for the life and safety of others as to deserve punishment.",
+    facts: "A doctor delivered a baby. The mother suffered serious internal injuries and died. He was convicted of manslaughter on the basis of his negligent treatment.",
+    held: "His conviction was quashed. The court set out the high threshold for criminal negligence.",
+    significance: "The source of the \"gross negligence\" test later approved in R v Adomako.",
+    links: ["r-v-adomako-1994"]
+  },
+  {
+    id: "r-v-wacker-2002", name: "R v Wacker", cite: "[2002] EWCA Crim 1944", year: 2002, court: "CA",
+    area: "criminal", topic: "cl-fatal", sub: "fo-gnm", key: false,
+    tags: ["Duty of care", "Illegality"],
+    gist: "A lorry driver smuggling 60 people closes the only air vent, and 58 of them suffocate.",
+    principle: "A duty of care can exist for gross negligence manslaughter even if the defendant and victim were taking part in a crime together.",
+    facts: "Wacker drove a lorry carrying 60 Chinese nationals into the UK illegally. He closed the only air vent to avoid detection. When the lorry was searched at Dover, 58 had died of suffocation.",
+    held: "He was guilty of gross negligence manslaughter. The fact that the victims were part of a joint illegal act did not stop him owing them a duty of care.",
+    significance: "Shows that criminal law does not apply the civil rule that bars claims by people taking part in crime.",
+    links: ["r-v-adomako-1994"]
   },
   {
     id: "r-v-misra-and-srivastava-2004", name: "R v Misra and Srivastava", cite: "[2004] EWCA Crim 2375", year: 2004, court: "CA",
@@ -850,6 +938,39 @@ window.TC_CASES.push(
     links: ["r-v-chan-fook-1993"]
   },
   {
+    id: "tuberville-v-savage-1669", name: "Tuberville v Savage", cite: "(1669) 1 Mod Rep 3", year: 1669, court: "Hist",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-assault", key: false,
+    tags: ["Words negating assault"],
+    gist: "A man puts his hand on his sword but says he will not use it because the judges are in town.",
+    principle: "Words can cancel out what would otherwise be an assault, by showing that no immediate violence will be used.",
+    facts: "During an argument, Tuberville put his hand on his sword and said, \"If it were not assize-time, I would not take such language from you.\" The judges were in town for the assizes.",
+    held: "There was no assault. His words made clear he was not going to use violence then, so the other man could not fear immediate force.",
+    significance: "The classic example of words negating an assault. Compare R v Ireland, where words or silence can create an assault.",
+    links: ["r-v-ireland-and-r-v-burstow-1997"]
+  },
+  {
+    id: "r-v-logdon-1976", name: "R v Logdon", cite: "[1976] Crim LR 121", year: 1976, court: "DC",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-assault", key: false,
+    tags: ["Fear of violence", "Imitation weapon"],
+    gist: "A man shows a woman a replica gun in a drawer and threatens to hold her hostage.",
+    principle: "An assault is committed if the victim fears immediate force, even if the defendant cannot actually carry out the threat.",
+    facts: "Logdon showed a woman a pistol in a drawer and said he would hold her hostage until he was paid money he said he was owed. The gun was a replica, but she did not know that and was terrified.",
+    held: "He was guilty of assault. What mattered was that she feared immediate violence, not whether the gun was real.",
+    significance: "Confirms that the focus of assault is on what the victim apprehends.",
+    links: []
+  },
+  {
+    id: "dpp-v-k-a-minor-1990", name: "DPP v K (a minor)", cite: "[1990] 1 WLR 1067", year: 1990, court: "DC",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-assault", key: false,
+    tags: ["Indirect battery"],
+    gist: "A schoolboy hides acid in a hand dryer, and another pupil is scarred when she uses it.",
+    principle: "Battery can be committed indirectly, by applying force through an object or substance rather than by direct touch.",
+    facts: "A 15-year-old boy took acid from a chemistry lesson. To hide it, he put it in a hot-air hand dryer. Another pupil used the dryer and was sprayed in the face with acid, leaving a permanent scar.",
+    held: "The Divisional Court held that the boy could be guilty of assault occasioning actual bodily harm, because force could be applied indirectly.",
+    significance: "Still cited for indirect battery. Its reasoning on recklessness used the old objective test, which was later rejected and is no longer good law.",
+    links: ["haystead-v-chief-constable-of-derbyshire-2000"]
+  },
+  {
     id: "r-v-constanza-1997", name: "R v Constanza", cite: "[1997] 2 Cr App R 492", year: 1997, court: "CA",
     area: "criminal", topic: "cl-nonfatal", sub: "nf-assault", key: false,
     tags: ["Stalking", "Words as assault", "Psychiatric injury"],
@@ -861,6 +982,28 @@ window.TC_CASES.push(
     links: ["r-v-ireland-and-r-v-burstow-1997"]
   },
   {
+    id: "haystead-v-chief-constable-of-derbyshire-2000", name: "Haystead v Chief Constable of Derbyshire", cite: "[2000] 3 All ER 890", year: 2000, court: "DC",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-assault", key: false,
+    tags: ["Indirect battery", "Transferred force"],
+    gist: "A man punches a woman who is holding a baby, and the baby falls and hits its head.",
+    principle: "Battery can be committed indirectly, where force applied to one person causes force to be applied to another.",
+    facts: "Haystead punched a woman twice in the face while she was holding her baby. She dropped the baby, which hit its head on the floor.",
+    held: "He was guilty of battery of the baby. It did not matter that he had not touched the child directly.",
+    significance: "Confirms indirect battery, along with DPP v K.",
+    links: ["dpp-v-k-a-minor-1990"]
+  },
+  {
+    id: "r-v-miller-1954", name: "R v Miller (1954)", cite: "[1954] 2 QB 282", year: 1954, court: "HC",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-abh", key: false,
+    tags: ["Meaning of ABH", "Psychiatric harm"],
+    gist: "A husband attacks his wife, who suffers a hysterical and nervous condition.",
+    principle: "Actual bodily harm includes any hurt or injury calculated to interfere with the health or comfort of the victim. It need not be serious or permanent.",
+    facts: "Miller was charged with assaulting his wife, from whom he was separated. As well as the physical attack, she said she was left in a hysterical and nervous condition.",
+    held: "Lynskey J held that a hysterical and nervous condition caused by an assault could be actual bodily harm.",
+    significance: "The classic definition of ABH. R v Chan-Fook later said psychiatric harm must be a recognised condition, not mere emotions.",
+    links: ["r-v-chan-fook-1993"]
+  },
+  {
     id: "r-v-chan-fook-1993", name: "R v Chan-Fook", cite: "[1994] 1 WLR 689", year: 1993, court: "CA",
     area: "criminal", topic: "cl-nonfatal", sub: "nf-abh", key: false,
     tags: ["Psychiatric injury", "Actual bodily harm"],
@@ -870,6 +1013,28 @@ window.TC_CASES.push(
     held: "The Court of Appeal quashed the conviction. “Bodily harm” covers any hurt or injury interfering with health or comfort and includes psychiatric injury, but it does not cover fear, distress or panic that is not a clinical condition.",
     significance: "Used with Ireland and Burstow, which confirmed it. Expert medical evidence is needed.",
     links: ["r-v-ireland-and-r-v-burstow-1997"]
+  },
+  {
+    id: "t-v-dpp-2003", name: "T v DPP", cite: "[2003] EWHC 266 (Admin)", year: 2003, court: "DC",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-abh", key: false,
+    tags: ["Meaning of ABH", "Unconsciousness"],
+    gist: "A boy is kicked in the head and briefly knocked unconscious.",
+    principle: "A loss of consciousness, even for a short time, is actual bodily harm.",
+    facts: "The victim was attacked by a group and kicked. He lost consciousness for a short time but had no other lasting injury.",
+    held: "The temporary loss of consciousness was ABH, because it was an injury to the body's functions, even if only briefly.",
+    significance: "Shows that ABH covers more than visible injury.",
+    links: []
+  },
+  {
+    id: "dpp-v-smith-michael-ross-2006", name: "DPP v Smith (Michael Ross)", cite: "[2006] EWHC 94 (Admin)", year: 2006, court: "DC",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-abh", key: false,
+    tags: ["Meaning of ABH", "Hair"],
+    gist: "A man cuts off his girlfriend's ponytail without her consent.",
+    principle: "Hair is part of the body, so cutting it off without consent can be actual bodily harm, even without pain.",
+    facts: "During an argument, Smith cut off his former girlfriend's ponytail and some hair from the top of her head with kitchen scissors.",
+    held: "This was ABH. Hair is part of the body and cutting off a substantial amount was harm that was more than trivial.",
+    significance: "Shows that ABH does not require pain or a lasting injury.",
+    links: []
   },
   {
     id: "r-v-savage-dpp-v-parmenter-1991", name: "R v Savage; DPP v Parmenter", cite: "[1992] 1 AC 699", year: 1991, court: "HL",
@@ -905,6 +1070,28 @@ window.TC_CASES.push(
     links: ["r-v-dica-2004"]
   },
   {
+    id: "dpp-v-smith-1961", name: "DPP v Smith", cite: "[1961] AC 290", year: 1961, court: "HL",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-gbh", key: false,
+    tags: ["Meaning of GBH", "Really serious harm"],
+    gist: "A driver carrying stolen goods throws off a police officer who is clinging to his car, killing him.",
+    principle: "Grievous bodily harm means \"really serious\" harm. It is for the jury to decide, using ordinary language, whether the harm reaches that level.",
+    facts: "Smith was stopped by a police officer while carrying stolen goods. He drove off with the officer clinging to the car. The officer was thrown off into another car and killed.",
+    held: "The House of Lords upheld his murder conviction. It said \"grievous\" bodily harm simply means really serious harm.",
+    significance: "Still the meaning of GBH. Its objective test of intention was reversed by s8 Criminal Justice Act 1967.",
+    links: ["r-v-bollom-2003"]
+  },
+  {
+    id: "r-v-mowatt-1968", name: "R v Mowatt", cite: "[1968] 1 QB 421", year: 1968, court: "CA",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-gbh", key: false,
+    tags: ["Mens rea of s20", "Maliciously"],
+    gist: "A man hits and throttles a police officer during a struggle, causing serious injury.",
+    principle: "For s20 Offences Against the Person Act 1861, \"maliciously\" means the defendant foresaw that some physical harm might result. They need not foresee serious harm.",
+    facts: "Mowatt was involved in a fight and repeatedly punched another man, causing serious injuries.",
+    held: "His conviction under s20 was upheld. It was enough that he foresaw some physical harm, even if not serious harm.",
+    significance: "Approved by the House of Lords in R v Savage; DPP v Parmenter.",
+    links: ["r-v-savage-dpp-v-parmenter-1991"]
+  },
+  {
     id: "jcc-v-eisenhower-1983", name: "JCC (a minor) v Eisenhower", cite: "[1984] QB 331", year: 1983, court: "DC",
     area: "criminal", topic: "cl-nonfatal", sub: "nf-gbh", key: false,
     tags: ["Wound", "Air gun"],
@@ -914,6 +1101,17 @@ window.TC_CASES.push(
     held: "The Divisional Court quashed the conviction. A wound requires a break in the whole skin, not just an internal blood vessel. Internal bleeding could still be actual or grievous bodily harm, but it is not a wound.",
     significance: "Authority for the definition of a wound. Also shows the need to charge GBH rather than wounding for internal injury.",
     links: ["r-v-savage-dpp-v-parmenter-1991"]
+  },
+  {
+    id: "r-v-bollom-2003", name: "R v Bollom", cite: "[2003] EWCA Crim 2846", year: 2003, court: "CA",
+    area: "criminal", topic: "cl-nonfatal", sub: "nf-gbh", key: false,
+    tags: ["Meaning of GBH", "Vulnerable victim"],
+    gist: "A 17-month-old child is found with bruises and abrasions all over her body.",
+    principle: "When deciding whether harm is \"really serious\", the jury should consider the injuries in the context of the victim, including their age and health.",
+    facts: "A 17-month-old child had bruises and abrasions on her body, arms and legs. Bollom was charged with causing GBH with intent.",
+    held: "The Court of Appeal said the severity of injuries should be judged taking into account the victim. The jury could consider the child's age. His conviction was reduced to ABH on other grounds.",
+    significance: "Shows that what counts as GBH can depend on who the victim is.",
+    links: ["dpp-v-smith-1961"]
   },
   {
     id: "r-v-gomez-1992", name: "R v Gomez", cite: "[1993] AC 442", year: 1992, court: "HL",
@@ -938,6 +1136,17 @@ window.TC_CASES.push(
     links: ["r-v-gomez-1992"]
   },
   {
+    id: "r-v-turner-no-2-1971", name: "R v Turner (No 2)", cite: "[1971] 1 WLR 901", year: 1971, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-theft-ar", key: false,
+    tags: ["Belonging to another", "Possession"],
+    gist: "A man takes his own car back from a garage without paying for the repairs.",
+    principle: "Property \"belongs to another\" if that person has possession or control of it. A person can steal their own property.",
+    facts: "Turner left his car at a garage for repairs. When the repairs were done, he used a spare key to drive the car away without paying.",
+    held: "He was guilty of theft. The garage was in possession of the car, so it belonged to another under s5(1) Theft Act 1968.",
+    significance: "Shows how wide \"belonging to another\" is under s5(1): even the owner can steal from someone with possession.",
+    links: []
+  },
+  {
     id: "r-v-hall-1972", name: "R v Hall", cite: "[1973] 1 QB 126", year: 1972, court: "CA",
     area: "criminal", topic: "cl-property", sub: "pr-theft-ar", key: false,
     tags: ["Property belonging to another", "Travel agent", "Deposits"],
@@ -947,6 +1156,17 @@ window.TC_CASES.push(
     held: "The Court of Appeal quashed the convictions. The customers had no right to have the money kept separate or used for the flights, so there was no obligation within s5(3) and the money did not belong to anyone else once it was paid.",
     significance: "Shows the limits of s5(3). Compare it with Klineberg and Marsden (1999), where the money was held in a trust-like way.",
     links: []
+  },
+  {
+    id: "r-v-woodman-1974", name: "R v Woodman", cite: "[1974] QB 754", year: 1974, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-theft-ar", key: false,
+    tags: ["Belonging to another", "Control"],
+    gist: "A man takes scrap metal from a disused factory, though the owners did not know it was there.",
+    principle: "A person can be in control of property on their land even if they do not know it is there.",
+    facts: "A company sold all the scrap metal on a disused factory site, but some was left behind. The site was fenced off. Woodman took the remaining scrap.",
+    held: "He was guilty of theft. The company still controlled the site, so it controlled the scrap, even if it did not know it was there.",
+    significance: "Shows that control of land can mean control of things on it.",
+    links: ["r-v-turner-no-2-1971"]
   },
   {
     id: "oxford-v-moss-1978", name: "Oxford v Moss", cite: "(1978) 68 Cr App R 183", year: 1978, court: "DC",
@@ -1037,6 +1257,28 @@ window.TC_CASES.push(
     links: []
   },
   {
+    id: "r-v-small-1987", name: "R v Small", cite: "(1987) 86 Cr App R 170", year: 1987, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-theft-mr", key: false,
+    tags: ["Dishonesty", "Belief abandoned"],
+    gist: "A man takes a car he believes has been abandoned, with the keys in it.",
+    principle: "Under s2(1)(c) Theft Act 1968, a person is not dishonest if they believe the owner cannot be found by taking reasonable steps. The belief need only be honest.",
+    facts: "Small took a car that had been left in the same place for over two weeks, with the keys in it, a flat battery and no petrol. He said he believed it had been abandoned.",
+    held: "His conviction was quashed. The jury should have been told that an honest belief, even if unreasonable, was enough.",
+    significance: "One of the specific situations where s2 says a person is not dishonest.",
+    links: ["r-v-barton-and-booth-2020"]
+  },
+  {
+    id: "r-v-velumyl-1989", name: "R v Velumyl", cite: "[1989] Crim LR 299", year: 1989, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-theft-mr", key: false,
+    tags: ["Intention to permanently deprive", "Money"],
+    gist: "A manager takes money from his employer's safe, meaning to repay it a few days later.",
+    principle: "Taking money intending to repay it with different notes and coins is still an intention to permanently deprive.",
+    facts: "Velumyl, a company manager, took £1,050 from the office safe. He said he had lent it to a friend and intended to put it back after the weekend.",
+    held: "He was guilty of theft. He did not intend to return the same notes and coins, so he intended to permanently deprive.",
+    significance: "Shows how intention to permanently deprive applies to money.",
+    links: ["r-v-lloyd-1985"]
+  },
+  {
     id: "r-v-barton-and-booth-2020", name: "R v Barton and Booth", cite: "[2020] EWCA Crim 575", year: 2020, court: "CA",
     area: "criminal", topic: "cl-property", sub: "pr-theft-mr", key: false,
     tags: ["Dishonesty", "Precedent", "Vulnerable victim"],
@@ -1070,6 +1312,50 @@ window.TC_CASES.push(
     links: ["r-v-dawson-and-james-1976"]
   },
   {
+    id: "corcoran-v-anderton-1980", name: "Corcoran v Anderton", cite: "(1980) 71 Cr App R 104", year: 1980, court: "DC",
+    area: "criminal", topic: "cl-property", sub: "pr-robbery", key: false,
+    tags: ["Appropriation", "Force"],
+    gist: "Two youths try to pull a woman's handbag from her, but drop it and run off.",
+    principle: "Theft, and therefore robbery, is complete when the property is appropriated. The defendant does not have to get away with it.",
+    facts: "One youth hit a woman in the back and tugged at her handbag, so she let go of it. She fell, and they ran off without the bag.",
+    held: "He was guilty of robbery. Taking hold of the bag and tugging it was an appropriation, so the theft was complete.",
+    significance: "Shows how early appropriation happens, following R v Gomez.",
+    links: ["r-v-gomez-1992"]
+  },
+  {
+    id: "r-v-clouden-1987", name: "R v Clouden", cite: "[1987] Crim LR 56", year: 1987, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-robbery", key: false,
+    tags: ["Force"],
+    gist: "A man wrenches a shopping bag out of a woman's hand.",
+    principle: "Whether \"force\" has been used for robbery is a question for the jury, using the ordinary meaning of the word.",
+    facts: "Clouden pulled a shopping bag from a woman's grip and ran off with it.",
+    held: "His conviction for robbery was upheld. The jury could decide that wrenching the bag from her hand was force on the person.",
+    significance: "Shows that little force is needed for robbery.",
+    links: ["r-v-dawson-and-james-1976"]
+  },
+  {
+    id: "r-v-lockley-1995", name: "R v Lockley", cite: "[1995] Crim LR 656", year: 1995, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-robbery", key: false,
+    tags: ["Continuing appropriation", "Timing of force"],
+    gist: "Shoplifters use force on a shopkeeper who tries to stop them leaving with beer.",
+    principle: "Force used while making off with stolen goods can be \"at the time of\" stealing, because appropriation can be a continuing act.",
+    facts: "Lockley took cans of beer from an off-licence and used force on the shopkeeper who tried to stop him.",
+    held: "His conviction for robbery was upheld. Following R v Hale, the appropriation was continuing when the force was used.",
+    significance: "Confirms R v Hale: appropriation can continue while the thief is making off, so later force can still make it robbery.",
+    links: ["r-v-hale-1978"]
+  },
+  {
+    id: "r-v-vinall-2011", name: "R v Vinall", cite: "[2011] EWCA Crim 2652", year: 2011, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-robbery", key: false,
+    tags: ["Intention at time of force"],
+    gist: "Men pull a cyclist off his bike and then abandon it 50 yards away.",
+    principle: "For robbery, the defendant must have the intention to permanently deprive at the time the force is used.",
+    facts: "Vinall and another man hit a cyclist and he fell off his bike. They walked off with it and abandoned it in a bus shelter about 50 yards away.",
+    held: "The robbery conviction was quashed. The jury had not been properly directed on whether they intended to permanently deprive when they used force.",
+    significance: "Shows that the theft and the force must coincide: the intention to permanently deprive must exist when the force is used.",
+    links: []
+  },
+  {
     id: "r-v-collins-1972", name: "R v Collins", cite: "[1973] QB 100", year: 1972, court: "CA",
     area: "criminal", topic: "cl-property", sub: "pr-burglary", key: false,
     tags: ["Trespasser", "Entry", "Mens rea"],
@@ -1092,6 +1378,17 @@ window.TC_CASES.push(
     links: ["r-v-collins-1972"]
   },
   {
+    id: "b-and-s-v-leathley-1979", name: "B and S v Leathley", cite: "[1979] Crim LR 314", year: 1979, court: "HC",
+    area: "criminal", topic: "cl-property", sub: "pr-burglary", key: false,
+    tags: ["Building"],
+    gist: "Thieves take goods from a freezer container left in a farmyard.",
+    principle: "A structure with some permanence can be a \"building\" for burglary, even if it could be moved.",
+    facts: "A large freezer container had been in a farmyard for two years, resting on railway sleepers and connected to electricity. It had doors and a lock and was used to store goods.",
+    held: "The container had enough permanence to be a building, so entering it as a trespasser and taking goods was burglary.",
+    significance: "Contrast B and S v Leathley with Norfolk Constabulary v Seekings and Gould.",
+    links: ["norfolk-constabulary-v-seekings-and-gould-1986"]
+  },
+  {
     id: "r-v-walkington-1979", name: "R v Walkington", cite: "[1979] 1 WLR 1169", year: 1979, court: "CA",
     area: "criminal", topic: "cl-property", sub: "pr-burglary", key: false,
     tags: ["Trespasser", "Part of a building", "Shop"],
@@ -1101,6 +1398,28 @@ window.TC_CASES.push(
     held: "The Court of Appeal upheld the conviction. The counter area was part of the building and the public were not allowed there, so he entered it as a trespasser when he went in, and he had the intention to steal at the time.",
     significance: "Shows how “part of a building” can make a customer into a burglar. It is a key case on trespass in burglary.",
     links: ["r-v-collins-1972", "r-v-jones-and-smith-1976"]
+  },
+  {
+    id: "r-v-brown-1985", name: "R v Brown", cite: "[1985] Crim LR 212", year: 1985, court: "CA",
+    area: "criminal", topic: "cl-property", sub: "pr-burglary", key: false,
+    tags: ["Entry"],
+    gist: "A man is found with the top half of his body through a broken shop window.",
+    principle: "Entry for burglary need only be \"effective\". A person does not have to get their whole body into the building.",
+    facts: "Brown was seen standing on the street with the upper half of his body inside a broken shop window, rummaging through goods.",
+    held: "His conviction was upheld. Partly going into the building was an effective entry.",
+    significance: "Moved the law on from R v Collins' \"effective and substantial\" test. Later, R v Ryan went further.",
+    links: ["r-v-collins-1972", "r-v-ryan-1996"]
+  },
+  {
+    id: "norfolk-constabulary-v-seekings-and-gould-1986", name: "Norfolk Constabulary v Seekings and Gould", cite: "[1986] Crim LR 167", year: 1986, court: "HC",
+    area: "criminal", topic: "cl-property", sub: "pr-burglary", key: false,
+    tags: ["Building"],
+    gist: "Men break into lorry trailers used as storage at a supermarket.",
+    principle: "A vehicle that still has wheels and is used as storage is not a \"building\" for burglary.",
+    facts: "A supermarket was using two lorry trailers, with wheels and connected to electricity, for storage. The defendants broke into them.",
+    held: "The trailers were still vehicles, not buildings, so breaking into them was not burglary.",
+    significance: "Shows that permanence matters when deciding what a building is.",
+    links: ["b-and-s-v-leathley-1979"]
   },
   {
     id: "r-v-ryan-1996", name: "R v Ryan", cite: "(1996) 160 JP 85", year: 1996, court: "CA",
@@ -1147,6 +1466,28 @@ window.TC_CASES.push(
     links: ["r-v-gullefer-1987"]
   },
   {
+    id: "r-v-geddes-1996", name: "R v Geddes", cite: "[1996] Crim LR 894", year: 1996, court: "CA",
+    area: "criminal", topic: "cl-attempts", sub: "at-ar", key: false,
+    tags: ["More than merely preparatory"],
+    gist: "A man is found in a school toilet with a knife, rope and tape, but has not approached any child.",
+    principle: "An act is only more than merely preparatory if the defendant has actually tried to commit the offence, rather than just preparing for it.",
+    facts: "Geddes was found in the boys' toilets of a school, which he had no right to be in. He had a rucksack containing a knife, rope and masking tape. He had not contacted any pupil.",
+    held: "His conviction for attempted false imprisonment was quashed. He had only prepared and had not started to commit the offence.",
+    significance: "A key case on the line between preparation and attempt.",
+    links: ["r-v-gullefer-1987", "r-v-campbell-1990"]
+  },
+  {
+    id: "r-v-tosti-1997", name: "R v Tosti", cite: "[1997] Crim LR 746", year: 1997, court: "CA",
+    area: "criminal", topic: "cl-attempts", sub: "at-ar", key: false,
+    tags: ["More than merely preparatory"],
+    gist: "Two men hide cutting equipment near a barn and look at the padlock on its door.",
+    principle: "Examining the lock of a building, having brought equipment to break in, can be more than merely preparatory.",
+    facts: "Tosti and another man hid oxyacetylene cutting equipment near a barn. They then examined the padlock on the door, but ran off when they realised they had been seen.",
+    held: "Their convictions for attempted burglary were upheld. They had moved on from preparation to the act itself.",
+    significance: "Contrast R v Geddes. Here the defendants had started on the act of breaking in, not just preparing.",
+    links: ["r-v-geddes-1996"]
+  },
+  {
     id: "r-v-shivpuri-1986", name: "R v Shivpuri", cite: "[1987] AC 1", year: 1986, court: "HL",
     area: "criminal", topic: "cl-attempts", sub: "at-mr", key: true,
     tags: ["Impossibility", "Practice Statement 1966", "Criminal Attempts Act 1981"],
@@ -1156,6 +1497,17 @@ window.TC_CASES.push(
     held: "The House of Lords upheld the conviction and overruled Anderton v Ryan (1985). Under the Criminal Attempts Act 1981, impossibility is no defence, and the court looks at what the defendant intended.",
     significance: "One of the first uses of the Practice Statement in a criminal case. Settles that factual impossibility is not a defence to attempt.",
     links: ["anderton-v-ryan-1985"]
+  },
+  {
+    id: "r-v-whybrow-1951", name: "R v Whybrow", cite: "(1951) 35 Cr App R 141", year: 1951, court: "CA",
+    area: "criminal", topic: "cl-attempts", sub: "at-mr", key: false,
+    tags: ["Attempted murder", "Intention to kill"],
+    gist: "A man electrocutes his wife in the bath.",
+    principle: "For attempted murder, the defendant must intend to kill. An intention to cause serious harm is not enough.",
+    facts: "Whybrow wired up a soap dish so that his wife got an electric shock in the bath. She survived.",
+    held: "The judge was wrong to say that an intention to cause GBH would do. Attempted murder needs an intention to kill. His conviction was upheld because the jury would have convicted anyway.",
+    significance: "Attempted murder needs a higher mens rea than murder itself.",
+    links: []
   },
   {
     id: "r-v-sullivan-1983", name: "R v Sullivan", cite: "[1984] AC 156", year: 1983, court: "HL",
@@ -1323,6 +1675,17 @@ window.TC_CASES.push(
     links: ["dpp-v-majewski-1976"]
   },
   {
+    id: "attorney-general-for-northern-ireland-v-gallagher-1963", name: "Attorney-General for Northern Ireland v Gallagher", cite: "[1963] AC 349", year: 1963, court: "HL",
+    area: "criminal", topic: "cl-mental-defences", sub: "md-intoxication", key: false,
+    tags: ["Dutch courage"],
+    gist: "A man decides to kill his wife, buys a knife and whisky, gets drunk and kills her.",
+    principle: "Intoxication is no defence where the defendant formed the intention before drinking and drank for \"Dutch courage\".",
+    facts: "Gallagher decided to kill his wife. He bought a knife and a bottle of whisky, drank much of it, and then killed her.",
+    held: "He was guilty of murder. He had formed the intention while sober, and could not rely on intoxication he deliberately caused to give himself courage.",
+    significance: "Establishes the \"Dutch courage\" rule: drink taken to carry out a plan already made does not help the defendant.",
+    links: ["dpp-v-majewski-1976"]
+  },
+  {
     id: "r-v-lipman-1969", name: "R v Lipman", cite: "[1970] 1 QB 152", year: 1969, court: "CA",
     area: "criminal", topic: "cl-mental-defences", sub: "md-intoxication", key: false,
     tags: ["Alcohol and drugs", "Basic intent", "LSD"],
@@ -1378,6 +1741,17 @@ window.TC_CASES.push(
     links: ["r-v-kingston-1994"]
   },
   {
+    id: "r-v-heard-2007", name: "R v Heard", cite: "[2007] EWCA Crim 125", year: 2007, court: "CA",
+    area: "criminal", topic: "cl-mental-defences", sub: "md-intoxication", key: false,
+    tags: ["Basic intent", "Sexual assault"],
+    gist: "A drunk man rubs his penis against a police officer's thigh.",
+    principle: "Sexual assault is a crime of basic intent, so voluntary intoxication is no defence.",
+    facts: "Heard was drunk and had been taken to hospital. While being restrained, he rubbed his penis against a police officer's thigh. He said he could not remember it.",
+    held: "He was guilty. Sexual assault is a basic intent offence, so his voluntary intoxication could not be relied on.",
+    significance: "Shows how the Majewski rule applies to newer offences.",
+    links: ["dpp-v-majewski-1976"]
+  },
+  {
     id: "palmer-v-r-1971", name: "Palmer v R", cite: "[1971] AC 814", year: 1971, court: "PC",
     area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: true,
     tags: ["Reasonable force", "Instinctive reaction"],
@@ -1400,6 +1774,17 @@ window.TC_CASES.push(
     links: ["beckford-v-r-1987", "palmer-v-r-1971"]
   },
   {
+    id: "r-collins-v-secretary-of-state-for-justice-2016", name: "R (Collins) v Secretary of State for Justice", cite: "[2016] EWHC 33 (Admin)", year: 2016, court: "DC",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: true,
+    tags: ["Householder cases", "Disproportionate force"],
+    gist: "A burglar is left with brain damage after a householder puts him in a headlock.",
+    principle: "In householder cases, force that is disproportionate, but not grossly disproportionate, may still be reasonable. The jury must decide whether it was reasonable in all the circumstances.",
+    facts: "A householder found an intruder in his home and held him in a headlock, leaving him with serious brain damage. No charges were brought. The intruder's family challenged the law.",
+    held: "s76(5A) Criminal Justice and Immigration Act 2008 was compatible with Article 2 ECHR. Disproportionate force is not automatically reasonable.",
+    significance: "Explains the special rule for householders, later confirmed by the Court of Appeal in R v Ray (2017).",
+    links: []
+  },
+  {
     id: "attorney-generals-reference-no-2-of-1983-1983", name: "Attorney-General's Reference (No 2 of 1983)", cite: "[1984] QB 456", year: 1983, court: "CA",
     area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: false,
     tags: ["Property", "Preparing to defend", "Riots"],
@@ -1409,6 +1794,17 @@ window.TC_CASES.push(
     held: "The Court of Appeal held that self-defence can be a defence to possessing an explosive substance where a defendant has a genuine and reasonable fear of imminent unlawful attack, and the force would be reasonable.",
     significance: "Shows that self-defence can cover preparation as well as the act of defence. It is often used with the cases on pre-emptive force.",
     links: ["beckford-v-r-1987"]
+  },
+  {
+    id: "r-v-bird-1985", name: "R v Bird", cite: "[1985] 1 WLR 816", year: 1985, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: false,
+    tags: ["No duty to retreat"],
+    gist: "A girl hits her ex-boyfriend with a glass at her party after he slaps her.",
+    principle: "There is no rule that a defendant must retreat before acting in self-defence. Whether they could have done so is one factor for the jury.",
+    facts: "At Bird's 17th birthday party, her ex-boyfriend slapped her and pushed her against a wall. She hit out with a hand holding a glass, which broke and cost him an eye.",
+    held: "Her conviction was quashed. The judge was wrong to suggest she had to show she did not want to fight.",
+    significance: "Confirms there is no duty to retreat. A failure to retreat is just evidence about whether the force was necessary.",
+    links: []
   },
   {
     id: "beckford-v-r-1987", name: "Beckford v R", cite: "[1988] AC 130", year: 1987, court: "PC",
@@ -1433,6 +1829,17 @@ window.TC_CASES.push(
     links: ["r-v-martin-anthony-2001"]
   },
   {
+    id: "r-v-owino-1996", name: "R v Owino", cite: "[1996] 2 Cr App R 128", year: 1996, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: false,
+    tags: ["Reasonable force"],
+    gist: "A man says the force he used on his wife was in self-defence.",
+    principle: "The amount of force used must be objectively reasonable in the circumstances as the defendant honestly believed them to be.",
+    facts: "Owino was charged with assaulting his wife. He said he had acted in self-defence.",
+    held: "His conviction was upheld. A defendant who uses force that is unreasonable in the circumstances as they believed them to be cannot rely on self-defence.",
+    significance: "Clarifies the two stages of the test, now in s76 Criminal Justice and Immigration Act 2008.",
+    links: ["r-v-williams-gladstone-1983"]
+  },
+  {
     id: "r-v-martin-anthony-2001", name: "R v Martin (Anthony)", cite: "[2001] EWCA Crim 2245", year: 2001, court: "CA",
     area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: false,
     tags: ["Householder", "Property", "Excessive force"],
@@ -1442,6 +1849,17 @@ window.TC_CASES.push(
     held: "The Court of Appeal rejected self-defence. The force was excessive on the facts as he believed them to be, and the burglars were running away. His paranoid personality disorder was relevant to diminished responsibility, so murder was reduced to manslaughter.",
     significance: "Prompted debate about householders and reasonable force. The law was then amended by s43 Crime and Courts Act 2013, which gives householders some leeway.",
     links: ["r-v-clegg-1994"]
+  },
+  {
+    id: "r-v-hatton-2005", name: "R v Hatton", cite: "[2005] EWCA Crim 2951", year: 2005, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-selfdefence", key: false,
+    tags: ["Intoxicated mistake"],
+    gist: "A drunk man kills another with a sledgehammer, believing he was being attacked.",
+    principle: "A defendant cannot rely on a mistaken belief in the need for self-defence if the mistake was caused by voluntary intoxication.",
+    facts: "After a day of heavy drinking, Hatton killed a man with a sledgehammer. He said he believed the man had attacked him with a stick shaped like a sword.",
+    held: "His murder conviction was upheld, following R v O'Grady. A drunken mistake could not be relied on.",
+    significance: "Now put on a statutory footing in s76(5) Criminal Justice and Immigration Act 2008.",
+    links: ["r-v-ogrady-1987"]
   },
   {
     id: "r-v-howe-1986", name: "R v Howe", cite: "[1987] AC 417", year: 1986, court: "HL",
@@ -1499,6 +1917,28 @@ window.TC_CASES.push(
     links: ["r-v-hasan-2005", "r-v-howe-1986"]
   },
   {
+    id: "r-v-willer-1986", name: "R v Willer", cite: "(1986) 83 Cr App R 225", year: 1986, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
+    tags: ["Duress of circumstances"],
+    gist: "A driver mounts the pavement to escape a gang threatening him and his passenger.",
+    principle: "Duress of circumstances can be a defence where the defendant commits a crime to escape a threat of death or serious injury from the situation.",
+    facts: "Willer was in a car when a gang of youths surrounded it and threatened violence. To escape, he drove onto the pavement and was convicted of reckless driving.",
+    held: "His conviction was quashed. The jury should have been allowed to consider duress.",
+    significance: "The first case to recognise duress of circumstances.",
+    links: ["r-v-martin-colin-1989"]
+  },
+  {
+    id: "r-v-sharp-1987", name: "R v Sharp", cite: "[1987] QB 853", year: 1987, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
+    tags: ["Voluntary association"],
+    gist: "A man joins a gang of armed robbers, then says he was forced to take part in a robbery.",
+    principle: "Duress is not available to someone who voluntarily joins a criminal gang knowing it might put pressure on them to commit crimes.",
+    facts: "Sharp joined a gang that carried out robberies with guns. He said he wanted to pull out but was threatened. A postmaster was killed during a robbery.",
+    held: "Duress was not available. He had joined the gang knowing what it was like.",
+    significance: "Developed in R v Hasan, which made the test objective.",
+    links: ["r-v-hasan-2005"]
+  },
+  {
     id: "r-v-conway-1988", name: "R v Conway", cite: "[1989] QB 290", year: 1988, court: "CA",
     area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
     tags: ["Duress of circumstances", "Motoring"],
@@ -1510,6 +1950,17 @@ window.TC_CASES.push(
     links: ["r-v-abdul-hussain-1998"]
   },
   {
+    id: "r-v-martin-colin-1989", name: "R v Martin (Colin)", cite: "[1989] 1 All ER 652", year: 1989, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
+    tags: ["Duress of circumstances"],
+    gist: "A disqualified driver drives his stepson to work because his wife threatens suicide if he does not.",
+    principle: "The defence of duress of circumstances is available if the defendant acted reasonably and proportionately to avoid a threat of death or serious injury.",
+    facts: "Martin was disqualified from driving. His stepson had overslept, and his wife, who had suicidal tendencies, threatened to kill herself if he did not drive the boy to work.",
+    held: "His conviction was quashed. Duress of circumstances should have been left to the jury, using the Graham test.",
+    significance: "Confirms the elements of duress of circumstances, applying the same two-stage Graham test as duress by threats.",
+    links: ["r-v-willer-1986"]
+  },
+  {
     id: "r-v-gotts-1991", name: "R v Gotts", cite: "[1992] 2 AC 412", year: 1991, court: "HL",
     area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
     tags: ["Children", "Attempted murder", "Family"],
@@ -1519,6 +1970,28 @@ window.TC_CASES.push(
     held: "The House of Lords upheld the conviction by a majority. The reasoning in Howe applies equally to attempted murder, because the mens rea is the same and the moral position is no different.",
     significance: "Extends the Howe rule to attempted murder. It is often criticised because the defendant was young and the threat was extreme.",
     links: ["r-v-howe-1986"]
+  },
+  {
+    id: "r-v-cole-1994", name: "R v Cole", cite: "[1994] Crim LR 582", year: 1994, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
+    tags: ["Nominated crime"],
+    gist: "A man robs building societies to repay moneylenders who had threatened him.",
+    principle: "For duress by threats, the person making the threat must have nominated the crime to be committed.",
+    facts: "Cole owed money to moneylenders, who had attacked him and threatened him and his family. He robbed two building societies to pay them.",
+    held: "Duress was not available. The moneylenders had not told him to commit robberies.",
+    significance: "Shows the link needed between the threat and the offence.",
+    links: []
+  },
+  {
+    id: "r-v-bowen-1996", name: "R v Bowen", cite: "[1996] 4 All ER 837", year: 1996, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-duress", key: false,
+    tags: ["Relevant characteristics"],
+    gist: "A man with a low IQ says he obtained goods by deception because he was threatened.",
+    principle: "Only certain characteristics, such as age, sex, pregnancy or a recognised mental illness, can be given to the reasonable person in the duress test. A low IQ alone is not enough.",
+    facts: "Bowen, who had an IQ of 68, obtained goods by deception. He said two men had threatened to petrol-bomb him and his family.",
+    held: "His conviction was upheld. Low IQ, short of mental impairment, did not make him less able to resist threats.",
+    significance: "Sets out which characteristics are relevant to the objective part of the Graham test.",
+    links: ["r-v-graham-1981"]
   },
   {
     id: "r-v-abdul-hussain-1998", name: "R v Abdul-Hussain", cite: "[1999] Crim LR 570", year: 1998, court: "CA",
@@ -1554,6 +2027,17 @@ window.TC_CASES.push(
     links: ["r-v-dudley-and-stephens-1884"]
   },
   {
+    id: "r-v-quayle-2005", name: "R v Quayle", cite: "[2005] EWCA Crim 1415", year: 2005, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-necessity", key: false,
+    tags: ["Medical cannabis"],
+    gist: "People using cannabis to relieve pain argue that it was necessary.",
+    principle: "Necessity is not available where Parliament has made a clear policy decision, and pain is not a threat of death or serious injury.",
+    facts: "Several defendants grew or possessed cannabis, saying they needed it to relieve severe pain from illness or injury.",
+    held: "The defence was not available. Parliament had decided cannabis was unlawful, and pain was not enough for duress of circumstances.",
+    significance: "Shows the courts' reluctance to allow a general necessity defence.",
+    links: ["r-v-dudley-and-stephens-1884"]
+  },
+  {
     id: "r-v-brown-1993", name: "R v Brown", cite: "[1994] 1 AC 212", year: 1993, court: "HL",
     area: "criminal", topic: "cl-general-defences", sub: "gd-consent", key: true,
     tags: ["Sadomasochism", "Dissent", "Policy"],
@@ -1563,6 +2047,17 @@ window.TC_CASES.push(
     held: "The House of Lords upheld the convictions by 3 to 2. Consent is not a defence to harm that is more than trivial in the course of such activities, since the law must protect against the risks of violence, injury and the spread of disease. Lords Mustill and Slynn dissented.",
     significance: "The leading case on the limits of consent. The European Court of Human Rights found no breach of Article 8 in Laskey v UK (1997). Often criticised for interfering with private autonomy.",
     links: ["r-v-wilson-1996", "r-v-donovan-1934"]
+  },
+  {
+    id: "r-v-barnes-2004", name: "R v Barnes", cite: "[2004] EWCA Crim 3246", year: 2004, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-consent", key: true,
+    tags: ["Sport", "Implied consent"],
+    gist: "An amateur footballer seriously injures an opponent with a late tackle.",
+    principle: "Players consent to injuries that happen within the rules and normal conduct of a sport. Criminal charges are only for conduct sufficiently grave to be criminal.",
+    facts: "In an amateur football match, Barnes made a late, high tackle that caused a serious leg injury to an opponent. He was convicted of inflicting GBH.",
+    held: "His conviction was quashed. Most sporting injuries should be dealt with by the sport's own rules. Criminal liability is for conduct well outside what players can be taken to accept.",
+    significance: "The leading case on consent in sport. Factors include the type of sport, its rules, the level it was played at and the risk involved.",
+    links: ["r-v-brown-1993"]
   },
   {
     id: "r-v-dica-2004", name: "R v Dica", cite: "[2004] QB 1257", year: 2004, court: "CA",
@@ -1585,6 +2080,28 @@ window.TC_CASES.push(
     held: "The Court of Criminal Appeal held that consent cannot be a defence where the force used is intended or likely to cause bodily harm, apart from exceptions such as properly conducted sport and surgery. The conviction was quashed because the jury had not been directed correctly.",
     significance: "The starting point of the modern law on consent. It was developed and applied in Brown (1993).",
     links: ["r-v-brown-1993"]
+  },
+  {
+    id: "r-v-jones-terence-1986", name: "R v Jones (Terence)", cite: "(1986) 83 Cr App R 375", year: 1986, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-consent", key: false,
+    tags: ["Horseplay", "Belief in consent"],
+    gist: "Schoolboys throw two other boys into the air, causing a ruptured spleen and a broken arm.",
+    principle: "Consent, or a genuine belief in consent, can be a defence to rough and undisciplined horseplay, as long as there is no intention to cause injury.",
+    facts: "A group of schoolboys tossed two other boys into the air. One suffered a ruptured spleen and the other a broken arm. The defendants said it was a game and they believed the boys consented.",
+    held: "Their convictions were quashed. The jury should have been told to consider whether they genuinely believed the victims consented, even if that belief was unreasonable.",
+    significance: "A recognised exception to the rule in R v Brown.",
+    links: ["r-v-brown-1993"]
+  },
+  {
+    id: "r-v-aitken-1992", name: "R v Aitken", cite: "[1992] 1 WLR 1006", year: 1992, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-consent", key: false,
+    tags: ["Horseplay", "Belief in consent"],
+    gist: "RAF officers set fire to a colleague's flying suit at a party, causing serious burns.",
+    principle: "A genuine belief in consent to horseplay can be a defence, even where serious injury results.",
+    facts: "At a celebration, drunken RAF officers set fire to the fire-resistant suits of some colleagues. One victim was badly burned.",
+    held: "Their convictions were quashed. The jury should have been asked whether the defendants genuinely believed the victim consented to the horseplay.",
+    significance: "Follows R v Jones (1986). Often criticised as stretching the horseplay exception.",
+    links: ["r-v-jones-terence-1986"]
   },
   {
     id: "r-v-wilson-1996", name: "R v Wilson", cite: "[1997] QB 47", year: 1996, court: "CA",
@@ -1618,5 +2135,16 @@ window.TC_CASES.push(
     held: "The Court of Appeal upheld the conviction. Consent in this context must be a genuine, informed consent to the risk of infection, and it cannot be implied from the fact that the partner took part in unprotected sex.",
     significance: "Follows Dica and states the position clearly: without knowledge of the risk, there is no defence. It is often cited on the limits of consent.",
     links: ["r-v-dica-2004"]
+  },
+  {
+    id: "r-v-bm-2018", name: "R v BM", cite: "[2018] EWCA Crim 560", year: 2018, court: "CA",
+    area: "criminal", topic: "cl-general-defences", sub: "gd-consent", key: false,
+    tags: ["Body modification", "Public policy"],
+    gist: "A body modifier removes customers' ears and a nipple, and splits a tongue, with their consent.",
+    principle: "Consent is not a defence to serious injury caused by body modification. It is not like tattooing or piercing.",
+    facts: "A tattooist and body piercer carried out \"body modification\". With his customers' consent, he removed one customer's ear, another's nipple and split a third's tongue. He was not medically qualified.",
+    held: "The Court of Appeal held that consent was not a defence. The procedures were serious injuries and did not fall within any accepted exception.",
+    significance: "A modern application of the public policy approach in R v Brown.",
+    links: ["r-v-brown-1993", "r-v-wilson-1996"]
   }
 );
