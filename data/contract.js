@@ -54,7 +54,7 @@ window.TC_CASES.push(
     principle: "Goods displayed in a shop window with a price are an invitation to treat, not an offer.",
     facts: "Bell displayed a flick knife with a price ticket in his shop window. The Restriction of Offensive Weapons Act 1959 made it an offence to offer such a knife for sale. He was prosecuted.",
     held: "The Divisional Court held he had not offered the knife for sale. In contract law a display of goods is an invitation to treat, and the customer makes the offer. The court applied the ordinary contract meaning of the words, so the conviction was quashed.",
-    significance: "Standard authority on shop displays. Also a famous example of the literal rule of statutory interpretation. Parliament later closed the gap by amending the legislation.",
+    significance: "The standard authority on shop displays, and a famous example of the literal rule. Parliament closed the gap with the Restriction of Offensive Weapons Act 1961, which added 'exposes or has for sale'.",
     links: ["pharmaceutical-society-v-boots-1953", "partridge-v-crittenden-1968"]
   },
   {
@@ -63,7 +63,7 @@ window.TC_CASES.push(
     tags: ["Invitation to treat", "Advertisement", "Protection of Birds Act 1954"],
     gist: "A man places a small advert for bramblefinch hens at 25 shillings each and is prosecuted for offering a wild bird for sale.",
     principle: "An advertisement in a newspaper or magazine is generally an invitation to treat, not an offer.",
-    facts: "Crittenden placed an advert in a magazine reading 'Quality British bramblefinch cocks, bramblefinch hens, 25s each'. He was charged under the Protection of Birds Act 1954 with offering a live wild bird for sale.",
+    facts: "Partridge placed an advert in a magazine reading 'Quality British bramblefinch cocks, bramblefinch hens, 25s each'. An RSPCA inspector, Crittenden, answered it and bought a bird. Partridge was charged under the Protection of Birds Act 1954 with offering a wild bird for sale.",
     held: "The Divisional Court quashed the conviction. The advert was an invitation to treat, not an offer for sale. If it were an offer, a seller with limited stock could be bound to more buyers than he could supply.",
     significance: "Contrasts with Carlill, where the advert was an offer because it was unilateral and showed intent to be bound. Another case where the contract meaning of 'offer' was applied to a statute.",
     links: ["carlill-v-carbolic-smoke-ball-1893", "fisher-v-bell-1960"]
@@ -118,7 +118,7 @@ window.TC_CASES.push(
     tags: ["Reward", "Motive", "Unilateral contract"],
     gist: "A woman who knows a reward has been offered gives information about a murder, partly to ease her conscience, and claims the reward.",
     principle: "A person who performs the act requested in a reward offer, knowing of the offer, can accept it whatever their motive.",
-    facts: "A reward was offered for information leading to the conviction of the person responsible for a murder. Mrs Williams, believing she was dying, gave information that implicated her husband to ease her conscience. She had seen the reward notice.",
+    facts: "A reward was offered for information leading to the conviction of whoever murdered Walter Carwardine. Mrs Williams knew of the notice. Some time later, believing she was about to die, she gave information to ease her conscience, and it led to a conviction.",
     held: "The court held she was entitled to the reward. She had performed the act requested knowing of the offer, and her motive for doing so was irrelevant.",
     significance: "Acceptance of a unilateral offer requires knowledge of the offer, but not any particular motive. Contrast with cases where the claimant did not know of the offer.",
     links: ["carlill-v-carbolic-smoke-ball-1893"]
@@ -137,12 +137,12 @@ window.TC_CASES.push(
   {
     id: "tinn-v-hoffmann-1873", name: "Tinn v Hoffmann & Co", cite: "(1873) 29 LT 271", year: 1873, court: "Hist",
     area: "contract", topic: "ct-formation", sub: "fm-acceptance", key: false,
-    tags: ["Mode of acceptance", "Prescribed method"],
-    gist: "An offer asks for a reply 'by return of post'. The buyer replies by a different but equally quick method.",
-    principle: "Unless the offeror insists on a particular method as the only way to accept, any method that is no less effective will do.",
-    facts: "Hoffmann offered to sell iron and asked for a reply by return of post. Tinn replied by a method other than return of post, which was just as quick. Hoffmann said that the acceptance was not in the form that he had required.",
-    held: "The court held a contract had been made. Where an offeror does not stipulate that only one method may be used, the offeree may accept by any other method that is as fast and effective.",
-    significance: "Compare Yates Building v Pulleyn, which says that a stipulated method need not be followed if the alternative is no less advantageous to the offeror.",
+    tags: ["Cross-offers", "Mode of acceptance", "Prescribed method"],
+    gist: "Two letters proposing the same sale of iron on the same terms cross in the post, and one side says that a contract has been made.",
+    principle: "Two identical offers that cross in the post do not make a contract, because neither is a response to the other. An offeror who asks for a reply 'by return of post' will usually accept any equally quick method.",
+    facts: "Tinn and Hoffmann were negotiating the sale of iron. Each wrote to the other proposing the same deal, and the letters crossed in the post. Tinn argued that the matching letters formed a contract. The court also discussed Hoffmann's request for a reply 'by return of post'.",
+    held: "The court held that there was no contract. Cross-offers are not acceptances, since each party is unaware of the other's offer when making its own. The judges also said, obiter, that a request for a reply by return of post could be met by a telegram or other method no slower.",
+    significance: "The authority that cross-offers do not create a contract, and an early statement that a prescribed method of acceptance is usually not exclusive. Compare Yates Building v Pulleyn (1975) on prescribed methods.",
     links: ["adams-v-lindsell-1818"]
   },
   {
@@ -305,7 +305,7 @@ window.TC_CASES.push(
     tags: ["Domestic agreement", "Presumption rebutted", "Competition"],
     gist: "A grandmother, her granddaughter and a lodger enter a newspaper competition together, sharing the cost, and the entry in the grandmother's name wins a prize.",
     principle: "Even in a family household, the presumption against legal intention is rebutted by a mutual arrangement to share costs and winnings.",
-    facts: "Mrs Pays, her granddaughter and a lodger, Simpkins, submitted a weekly fortnightly newspaper competition entry in Mrs Pays's name. They agreed to share the winnings and each contributed to the cost. They won £750 and Mrs Pays refused to share.",
+    facts: "Mrs Pays, her granddaughter and a lodger, Simpkins, entered a weekly newspaper competition together in Mrs Pays's name. They agreed to share any winnings and each paid towards the cost. An entry won £750, and Mrs Pays refused to share it.",
     held: "Sellers J held there was a binding agreement. This was a joint enterprise with shared contribution and shared prize, not a casual family arrangement, so the presumption was rebutted.",
     significance: "Shows that family-based agreements can be binding when the parties treat them as a business-like arrangement. Compare with Balfour.",
     links: ["balfour-v-balfour-1919"]
@@ -410,12 +410,12 @@ window.TC_CASES.push(
     links: ["pao-on-v-lau-yiu-long-1979", "stilk-v-myrick-1809"]
   },
   {
-    id: "collins-v-godefrey-1831", name: "Collins v Godefrey", cite: "(1831) 1 B & Ad 950", year: 1831, court: "Hist",
+    id: "collins-v-godefrey-1831", name: "Collins v Godefroy", cite: "(1831) 1 B & Ad 950", year: 1831, court: "Hist",
     area: "contract", topic: "ct-formation", sub: "fm-consideration", key: false,
     tags: ["Pre-existing duty", "Public duty", "Witness"],
     gist: "A man summoned to give evidence in a lawsuit is promised a fee by the party who needs him, and later sues when it is not paid.",
     principle: "A promise to pay someone to perform a duty imposed by law, such as attending court under a subpoena, is not supported by consideration.",
-    facts: "Collins was served with a subpoena to attend court as a witness in a case involving Godefrey. Godefrey promised to pay him for his time. Godefrey did not pay and Collins sued on the promise.",
+    facts: "Collins was served with a subpoena to give evidence in a case brought by Godefroy. Godefroy promised to pay him for his time. He did not pay, and Collins sued on the promise.",
     held: "The Court of King's Bench held that the claim failed. Collins was already under a legal duty to attend court under the subpoena, so he gave nothing in return for the promise and there was no consideration.",
     significance: "An example of the pre-existing duty rule applied to a duty imposed by law. Compare Williams v Roffey, where a promise to pay more for an existing contractual duty was enforced.",
     links: ["stilk-v-myrick-1809", "williams-v-roffey-bros-and-nicholls-contractors-ltd-1989"]
@@ -472,7 +472,7 @@ window.TC_CASES.push(
     principle: "Promissory estoppel is a shield, not a sword: it can defend against enforcement of existing rights but cannot create a new cause of action where there is no consideration.",
     facts: "On the divorce, the husband promised to pay his wife a yearly sum in maintenance. He never paid. She had not applied to the court for maintenance. She sued, relying on his promise and on promissory estoppel.",
     held: "The Court of Appeal held that she could not recover. She gave no consideration, since the husband had not requested her to refrain from applying to the court. Promissory estoppel could not be used as a cause of action, as High Trees only protects a party defending a claim.",
-    significance: "Confirms the sword and shield limit on promissory estoppel, which is still an exam staple. Lord Denning, who decided High Trees, accepted this limit here. Reform has been called for.",
+    significance: "Confirms that promissory estoppel is a shield, not a sword, which is still an exam staple. Denning LJ, who had decided High Trees, gave the leading judgment and accepted the limit. Compare Williams v Roffey on when a promise to pay more can be enforced.",
     links: ["central-london-property-trust-ltd-v-high-trees-house-ltd-1946"]
   },
   {
@@ -670,7 +670,7 @@ window.TC_CASES.push(
     principle: "Fraud requires a false statement made knowingly, without belief in its truth, or recklessly careless of whether it is true or false.",
     facts: "The directors of a tramway company said in a prospectus that it had the right to use steam power rather than horses. They honestly believed that the Board of Trade's approval was a formality. It was refused and the company failed. Peek bought shares in reliance on the prospectus.",
     held: "The House of Lords held that the directors were not liable for fraud. They had honestly believed the statement, so there was no fraud. A mere lack of reasonable grounds for the belief is not enough.",
-    significance: "The definition of fraud in deceit. It led to the Misrepresentation Act 1967, which provides remedies for negligent misrepresentation.",
+    significance: "The definition of fraud for the tort of deceit. It left people misled by careless statements without a remedy, a gap later filled by Hedley Byrne (1963) and s2(1) Misrepresentation Act 1967.",
     links: ["redgrave-v-hurd-1881"]
   },
   {
@@ -712,9 +712,9 @@ window.TC_CASES.push(
     tags: ["Economic duress", "Illegitimate pressure", "Hong Kong"],
     gist: "A party to a share deal in Hong Kong says he gave a guarantee only because the other side threatened to cancel the main agreement.",
     principle: "Economic duress requires illegitimate pressure that amounts to a coercion of the will and leaves the victim with no practical alternative.",
-    facts: "Pao On and others agreed to sell shares in a company to a company controlled by Lau Yiu Long. They were then asked to give a guarantee and the other side said it would not complete the main agreement unless this was agreed. They later argued that the guarantee was made under duress.",
-    held: "The Privy Council held that there was no duress. Lord Scarman said that pressure must amount to a coercion of the will so as to vitiate consent, and listed factors such as protesting, having an alternative, and taking independent advice. The pressure was not illegitimate here.",
-    significance: "The leading statement on economic duress as a vitiating factor. The remedy is for the contract to be voidable.",
+    facts: "Pao On agreed to sell a company to a company controlled by the Laus in exchange for shares. Pao On then refused to complete the deal unless the Laus personally guaranteed the value of those shares. To avoid delay and damage to public confidence, the Laus gave the guarantee. When the share price fell, they refused to pay, claiming duress.",
+    held: "The Privy Council held that the guarantee was binding. The Laus had faced commercial pressure, not duress: they had weighed up the risk and chosen to go ahead. Lord Scarman listed factors: whether the victim protested, had another practical option, took independent advice and acted quickly to avoid the contract.",
+    significance: "The leading statement of economic duress and its indicators, named in the OCR specification. It also shows the exception to past consideration where the act was done at the promisor's request. A contract made under duress is voidable.",
     links: []
   },
   {
