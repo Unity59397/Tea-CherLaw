@@ -190,6 +190,17 @@ window.TC_CASES.push(
     links: ["adams-v-lindsell-1818", "household-fire-v-grant-1879"]
   },
   {
+    id: "butler-machine-tool-co-ltd-v-ex-cell-o-corp-england-ltd-1979", name: "Butler Machine Tool Co Ltd v Ex-Cell-O Corp (England) Ltd", cite: "[1979] 1 WLR 401", year: 1979, court: "CA",
+    area: "contract", topic: "ct-formation", sub: "fm-acceptance", key: false,
+    tags: ["Battle of the forms", "Counter-offer"],
+    gist: "Buyer and seller each try to contract on their own standard terms, and only one set can win.",
+    principle: "In a \"battle of the forms\", a reply on different terms is a counter-offer. The contract is usually made on the terms of the last form sent and accepted, often called the \"last shot\".",
+    facts: "The sellers quoted a price for a machine on terms that included a price variation clause. The buyers ordered on their own terms, which had no such clause, and included a tear-off slip. The sellers signed and returned the slip.",
+    held: "The buyers' order was a counter-offer, which the sellers accepted by returning the signed slip. The contract was on the buyers' terms, so the sellers could not rely on the price variation clause.",
+    significance: "The leading case on the battle of the forms, applying the rule in Hyde v Wrench to modern business dealings.",
+    links: ["hyde-v-wrench-1840"]
+  },
+  {
     id: "brinkibon-v-stahag-stahl-1982", name: "Brinkibon Ltd v Stahag Stahl und Stahlwarenhandelsgesellschaft mbH", cite: "[1983] 2 AC 34", year: 1982, court: "HL",
     area: "contract", topic: "ct-formation", sub: "fm-acceptance", key: false,
     tags: ["Instantaneous communication", "Telex", "Receipt rule"],
@@ -220,6 +231,17 @@ window.TC_CASES.push(
     facts: "Payne bought goods at an auction by a bid of £40. Before the hammer fell, he withdrew the bid. The seller held him to it and he refused to pay.",
     held: "The court held Payne was not bound. His bid was an offer which could be withdrawn until it was accepted. Acceptance was complete only when the auctioneer brought down the hammer.",
     significance: "Basic rule that an offer can be revoked before acceptance. Now supported by the Sale of Goods Act 1979, section 57.",
+    links: ["dickinson-v-dodds-1876"]
+  },
+  {
+    id: "routledge-v-grant-1828", name: "Routledge v Grant", cite: "(1828) 4 Bing 653", year: 1828, court: "Hist",
+    area: "contract", topic: "ct-formation", sub: "fm-revocation", key: false,
+    tags: ["Keeping an offer open", "Withdrawal"],
+    gist: "A buyer promises to keep an offer open for six weeks but withdraws it early.",
+    principle: "An offer can be withdrawn at any time before acceptance, even if the offeror promised to keep it open, unless the offeree gave consideration for that promise.",
+    facts: "Grant offered to buy Routledge's house and said the offer would stay open for six weeks. Before the six weeks were up, and before Routledge accepted, Grant withdrew the offer.",
+    held: "Grant was entitled to withdraw. Nothing had been given in return for the promise to keep the offer open, so it was not binding.",
+    significance: "The basis of the rule that a promise to keep an offer open needs its own consideration, which is why options are paid for.",
     links: ["dickinson-v-dodds-1876"]
   },
   {
@@ -421,6 +443,17 @@ window.TC_CASES.push(
     links: ["stilk-v-myrick-1809", "williams-v-roffey-bros-and-nicholls-contractors-ltd-1989"]
   },
   {
+    id: "thomas-v-thomas-1842", name: "Thomas v Thomas", cite: "(1842) 2 QB 851", year: 1842, court: "Hist",
+    area: "contract", topic: "ct-formation", sub: "fm-consideration", key: false,
+    tags: ["Sufficiency", "Adequacy"],
+    gist: "A widow is allowed to stay in her late husband's house for £1 a year and keeping it in repair.",
+    principle: "Consideration must be sufficient (have some value in the eyes of the law) but need not be adequate (a fair price).",
+    facts: "Before he died, Mr Thomas said he wanted his widow to have the house for the rest of her life. His executors agreed she could live there if she paid £1 a year towards the ground rent and kept the house in good repair. They later tried to evict her.",
+    held: "The agreement was binding. Respecting the dead man's wishes was not consideration, but her promise to pay £1 a year and repair the house was.",
+    significance: "The classic authority that the courts will not ask whether a bargain was a good one, only whether something of value was given.",
+    links: ["chappel-and-co-ltd-v-nestle-co-ltd-1959"]
+  },
+  {
     id: "hartley-v-ponsonby-1857", name: "Hartley v Ponsonby", cite: "(1857) 7 E & B 872", year: 1857, court: "Hist",
     area: "contract", topic: "ct-formation", sub: "fm-consideration", key: false,
     tags: ["Pre-existing duty", "Seamen", "Exception to Stilk v Myrick"],
@@ -430,6 +463,39 @@ window.TC_CASES.push(
     held: "The court held that the promise was enforceable. The ship was so undermanned that the sailors were no longer bound by their original agreement to make the voyage, so sailing on was fresh consideration for the new promise.",
     significance: "A well-known exception to Stilk v Myrick: the promise to pay more succeeds if the claimant does something extra. Distinguishing the two cases turns on how serious the shortage of crew was. Williams v Roffey later widened the exceptions.",
     links: ["stilk-v-myrick-1809", "williams-v-roffey-bros-and-nicholls-contractors-ltd-1989"]
+  },
+  {
+    id: "glasbrook-bros-ltd-v-glamorgan-county-council-1925", name: "Glasbrook Bros Ltd v Glamorgan County Council", cite: "[1925] AC 270", year: 1925, court: "HL",
+    area: "contract", topic: "ct-formation", sub: "fm-consideration", key: false,
+    tags: ["Existing public duty", "Exceeding a duty"],
+    gist: "A mine owner asks for more police protection during a strike than the police think is needed, then refuses to pay.",
+    principle: "Doing more than an existing public duty requires is good consideration for a promise to pay.",
+    facts: "During a miners' strike, a colliery owner asked for police officers to be stationed on site. The police thought mobile patrols were enough, but agreed to station officers there if the owner paid. The owner later refused to pay.",
+    held: "The owner had to pay. The police had gone beyond their public duty to keep the peace, so providing the extra protection was good consideration.",
+    significance: "Contrasts with Collins v Godefroy, where simply performing a public duty was not consideration.",
+    links: ["collins-v-godefrey-1831"]
+  },
+  {
+    id: "re-mcardle-1951", name: "Re McArdle", cite: "[1951] Ch 669", year: 1951, court: "CA",
+    area: "contract", topic: "ct-formation", sub: "fm-consideration", key: false,
+    tags: ["Past consideration"],
+    gist: "Family members promise to pay for home improvements only after the work has been finished.",
+    principle: "Past consideration is no consideration: an act done before a promise is made cannot support that promise.",
+    facts: "A house was left to several family members, but the mother had a life interest in it. While she was alive, Marjorie, the wife of one of the children, paid for improvements. Afterwards, the children signed a document promising to pay her £488 for the work out of the estate.",
+    held: "The promise was not enforceable. All the work had been done before the promise was made, so it was past consideration.",
+    significance: "A clear modern example of the past consideration rule. Compare Lampleigh v Braithwaite, where an earlier request for the act made it good consideration.",
+    links: ["lampleigh-v-braithwaite-1615"]
+  },
+  {
+    id: "ward-v-byham-1956", name: "Ward v Byham", cite: "[1956] 1 WLR 496", year: 1956, court: "CA",
+    area: "contract", topic: "ct-formation", sub: "fm-consideration", key: false,
+    tags: ["Existing duty", "Child maintenance"],
+    gist: "A father promises to pay the mother of his child £1 a week if the child is well looked after and happy.",
+    principle: "Promising to do more than an existing legal duty can be good consideration. Lord Denning went further and said performing an existing duty can itself be enough.",
+    facts: "An unmarried couple separated. The father promised to pay the mother £1 a week to maintain their daughter, provided the girl was \"well looked after and happy\" and allowed to decide which parent to live with. When the mother married, he stopped paying.",
+    held: "The Court of Appeal held the promise was enforceable. The majority said that keeping the child well looked after and happy went beyond the mother's statutory duty to maintain her.",
+    significance: "Shows the courts being willing to find consideration where a promise was clearly intended to be binding, foreshadowing Williams v Roffey.",
+    links: ["williams-v-roffey-bros-and-nicholls-contractors-ltd-1989"]
   },
   {
     id: "chappel-and-co-ltd-v-nestle-co-ltd-1959", name: "Chappel & Co Ltd v Nestlé Co Ltd", cite: "[1960] AC 87", year: 1959, court: "HL",
@@ -509,6 +575,17 @@ window.TC_CASES.push(
     links: ["tweddle-v-atkinson-1861", "beswick-v-beswick-1967"]
   },
   {
+    id: "shanklin-pier-ltd-v-detel-products-ltd-1951", name: "Shanklin Pier Ltd v Detel Products Ltd", cite: "[1951] 2 KB 854", year: 1951, court: "HC",
+    area: "contract", topic: "ct-formation", sub: "fm-privity", key: false,
+    tags: ["Collateral contract", "Exception"],
+    gist: "Pier owners tell their painters to buy a certain paint after the maker promises it will last seven years.",
+    principle: "A promise given in return for the claimant arranging for a third party to enter a main contract can create a separate collateral contract.",
+    facts: "Detel assured the pier owners that its paint would last seven years. The owners told their painting contractors to buy Detel paint for the pier. The paint started peeling after about three months.",
+    held: "The pier owners could sue Detel even though they had not bought the paint themselves. There was a collateral contract: Detel's promise was given in return for the owners instructing their contractors to buy its paint.",
+    significance: "A key way round privity of contract, alongside the Contracts (Rights of Third Parties) Act 1999.",
+    links: ["dunlop-pneumatic-tyre-co-ltd-v-selfridge-and-co-ltd-1914"]
+  },
+  {
     id: "beswick-v-beswick-1967", name: "Beswick v Beswick", cite: "[1968] AC 58", year: 1967, court: "HL",
     area: "contract", topic: "ct-formation", sub: "fm-privity", key: false,
     tags: ["Privity", "Specific performance", "Family"],
@@ -520,6 +597,17 @@ window.TC_CASES.push(
     links: ["dunlop-pneumatic-tyre-co-ltd-v-selfridge-and-co-ltd-1914", "tweddle-v-atkinson-1861"]
   },
   {
+    id: "jackson-v-horizon-holidays-ltd-1975", name: "Jackson v Horizon Holidays Ltd", cite: "[1975] 1 WLR 1468", year: 1975, court: "CA",
+    area: "contract", topic: "ct-formation", sub: "fm-privity", key: false,
+    tags: ["Family holiday", "Damages for others"],
+    gist: "A father books a family holiday that turns out to be very poor and claims for his family's disappointment as well as his own.",
+    principle: "Where one person contracts for the benefit of a group, such as a family holiday, they may recover damages reflecting the loss suffered by the group.",
+    facts: "Mr Jackson booked a holiday in Ceylon for himself, his wife and their children. The hotel was far below what had been promised: the facilities were missing and the food was poor.",
+    held: "The Court of Appeal upheld an award of £1,100, which took into account the distress of the whole family and not just Mr Jackson.",
+    significance: "An attempt to soften privity. The House of Lords in Woodar v Wimpey (1980) approved the result but not Lord Denning's reasoning. Such cases are now mostly covered by the 1999 Act.",
+    links: ["jarvis-v-swans-tours-ltd-1972"]
+  },
+  {
     id: "bannerman-v-white-1861", name: "Bannerman v White", cite: "(1861) 10 CBNS 844", year: 1861, court: "Hist",
     area: "contract", topic: "ct-terms", sub: "tm-express", key: false,
     tags: ["Term or representation", "Importance", "Sale of goods"],
@@ -529,6 +617,28 @@ window.TC_CASES.push(
     held: "The Court of Common Pleas held that the statement was a term of the contract, as the buyer had made it clear it was a condition of his dealing. He could reject the hops.",
     significance: "An early example of the importance test for deciding whether a statement is a term or a representation.",
     links: ["dick-bentley-productions-ltd-v-harold-smith-motors-ltd-1965", "oscar-chess-ltd-v-williams-1957"]
+  },
+  {
+    id: "couchman-v-hill-1947", name: "Couchman v Hill", cite: "[1947] KB 554", year: 1947, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-express", key: false,
+    tags: ["Oral assurance", "Importance"],
+    gist: "A farmer buys a heifer at auction after being told it is \"unserved\", even though the catalogue says there is no warranty.",
+    principle: "An oral assurance on a point the buyer makes clear is vital can be a term, and can override written exclusions.",
+    facts: "A heifer was sold at auction. The catalogue said it was \"unserved\" but that the auctioneers gave no warranty. Before bidding, the buyer asked whether it was unserved and was told it was. It was in calf and died as a result.",
+    held: "The oral assurance was a term of the contract and overrode the written exclusion. The buyer had made clear that he would not have bought otherwise.",
+    significance: "Shows the importance the parties attach to a statement being a strong sign that it is a term. Compare Bannerman v White.",
+    links: ["bannerman-v-white-1861"]
+  },
+  {
+    id: "routledge-v-mckay-1954", name: "Routledge v McKay", cite: "[1954] 1 WLR 615", year: 1954, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-express", key: false,
+    tags: ["Representation or term", "Timing"],
+    gist: "A seller wrongly describes the age of a motorbike a week before the written contract is made.",
+    principle: "A statement made some time before the contract, and left out of a later written contract, is likely to be a mere representation rather than a term.",
+    facts: "The seller said, based on the registration document, that a motorcycle combination was a 1942 model. It was actually a 1930 model. The statement was made about a week before the sale, and the written agreement did not mention the date.",
+    held: "The statement was a representation, not a term, so there was no breach of contract. The gap in time and the written contract that left it out pointed that way.",
+    significance: "Shows how timing and the form of the final contract help decide whether a statement is a term.",
+    links: ["oscar-chess-ltd-v-williams-1957"]
   },
   {
     id: "oscar-chess-ltd-v-williams-1957", name: "Oscar Chess Ltd v Williams", cite: "[1957] 1 WLR 370", year: 1957, court: "CA",
@@ -553,6 +663,28 @@ window.TC_CASES.push(
     links: ["oscar-chess-ltd-v-williams-1957", "bannerman-v-white-1861"]
   },
   {
+    id: "marks-and-spencer-plc-v-bnp-paribas-securities-services-trust-co-jersey-ltd-2015", name: "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd", cite: "[2015] UKSC 72", year: 2015, court: "UKSC",
+    area: "contract", topic: "ct-terms", sub: "tm-implied", key: true,
+    tags: ["Implied in fact", "Business efficacy"],
+    gist: "A tenant ends its lease early and wants back the rent it had paid in advance.",
+    principle: "A term will only be implied in fact if it is necessary for business efficacy or so obvious that it goes without saying. Reasonableness alone is not enough.",
+    facts: "M&S used a break clause to end its lease early. It had already paid rent for the whole quarter. The lease did not say whether rent for the period after the break date would be refunded.",
+    held: "No term was implied. The lease worked without one, so it was not necessary to imply a refund.",
+    significance: "The leading modern statement of when terms are implied in fact, confirming the strict business efficacy and officious bystander tests.",
+    links: ["the-moorcock-1889", "shirlaw-v-southern-foundries-1926-ltd-1939"]
+  },
+  {
+    id: "hutton-v-warren-1836", name: "Hutton v Warren", cite: "(1836) 1 M & W 466", year: 1836, court: "Hist",
+    area: "contract", topic: "ct-terms", sub: "tm-implied", key: false,
+    tags: ["Custom", "Implied by custom"],
+    gist: "A tenant farmer is given notice to leave and claims payment for seed and work under local custom.",
+    principle: "A term can be implied into a contract by an established local custom, unless the express terms exclude it.",
+    facts: "A landlord gave a tenant farmer notice to leave. Under local custom, a departing tenant had to farm the land properly until he left, and was entitled to a fair allowance for the seed and labour he had used.",
+    held: "The custom was implied into the tenancy. The tenant was entitled to the allowance.",
+    significance: "The standard example of a term implied by custom.",
+    links: ["the-moorcock-1889"]
+  },
+  {
     id: "the-moorcock-1889", name: "The Moorcock", cite: "(1889) 14 PD 64", year: 1889, court: "CA",
     area: "contract", topic: "ct-terms", sub: "tm-implied", key: false,
     tags: ["Business efficacy", "Implied terms", "Thames"],
@@ -561,6 +693,17 @@ window.TC_CASES.push(
     facts: "The owners of a wharf on the Thames agreed that a ship could unload at their jetty. The ship was moored there, and when the tide went out she settled on a hard ridge on the river bed and was damaged. The contract said nothing about the condition of the river bed.",
     held: "The Court of Appeal held that there was an implied term that the owners had taken reasonable care to see that the river bed was safe. Both parties must have intended it, as otherwise the contract would be unworkable.",
     significance: "The origin of the business efficacy test for implied terms. It was restated in Marks and Spencer v BNP Paribas (2015), which emphasises necessity.",
+    links: []
+  },
+  {
+    id: "arcos-ltd-v-ea-ronaasen-and-son-1933", name: "Arcos Ltd v EA Ronaasen and Son", cite: "[1933] AC 470", year: 1933, court: "HL",
+    area: "contract", topic: "ct-terms", sub: "tm-implied", key: false,
+    tags: ["Sale by description", "Sale of goods"],
+    gist: "Timber staves are slightly thicker than the contract says, though still fit for purpose.",
+    principle: "Goods sold by description must match that description exactly. Any failure is a breach of condition, letting the buyer reject.",
+    facts: "A contract described timber staves as half an inch thick. Most were slightly thicker, but they could still be used to make barrels, which was the buyer's purpose.",
+    held: "The buyer could reject the whole delivery. The goods did not match their description, so the implied condition was broken, even though the difference made no practical difference.",
+    significance: "Shows how strictly the implied term about description works. Rejection for very minor breaches is now limited for business buyers by s15A Sale of Goods Act 1979.",
     links: []
   },
   {
@@ -573,6 +716,17 @@ window.TC_CASES.push(
     held: "The Court of Appeal held that there was an implied term that the company would not do anything to remove him as a director while the contract lasted. MacKinnon LJ explained the officious bystander test.",
     significance: "The source of the officious bystander test, alongside the business efficacy test from The Moorcock. Now treated as part of a wider test in Marks and Spencer v BNP Paribas (2015).",
     links: ["the-moorcock-1889"]
+  },
+  {
+    id: "liverpool-city-council-v-irwin-1977", name: "Liverpool City Council v Irwin", cite: "[1977] AC 239", year: 1977, court: "HL",
+    area: "contract", topic: "ct-terms", sub: "tm-implied", key: false,
+    tags: ["Implied by law", "Landlord"],
+    gist: "Tenants in a council tower block withhold rent because lifts, stairs and rubbish chutes are in a poor state.",
+    principle: "Terms can be implied by law into a type of contract where necessary. The term implied is only what is necessary, not what would be reasonable.",
+    facts: "Tenants of a high-rise council block had no written terms on who was responsible for the common parts. The lifts often failed, stair lights were broken and the rubbish chutes were blocked. The tenants stopped paying rent.",
+    held: "A term was implied that the council must take reasonable care to keep the common parts in reasonable repair. On the facts, the council was not in breach.",
+    significance: "Leading example of a term implied in law, as opposed to a term implied in fact to give effect to what the parties must have intended.",
+    links: []
   },
   {
     id: "hong-kong-fir-shipping-co-ltd-v-kawasaki-kisen-kaisha-ltd-1961", name: "Hong Kong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd", cite: "[1962] 2 QB 26", year: 1961, court: "CA",
@@ -605,6 +759,17 @@ window.TC_CASES.push(
     facts: "Madame Poussard was engaged to sing the lead in an opera for three months. She fell ill and was unable to appear in the first week. The producers had to engage a replacement and when she recovered they refused to take her back.",
     held: "The court held that the producers were entitled to treat the contract as ended. Her appearance from the opening night was essential and her failure went to the root of the contract. It was a breach of condition.",
     significance: "An early example of a condition. Compare Bettini v Gye (1876), where the missed rehearsals were only a breach of warranty.",
+    links: ["hong-kong-fir-shipping-co-ltd-v-kawasaki-kisen-kaisha-ltd-1961"]
+  },
+  {
+    id: "l-schuler-ag-v-wickman-machine-tool-sales-ltd-1974", name: "L Schuler AG v Wickman Machine Tool Sales Ltd", cite: "[1974] AC 235", year: 1974, court: "HL",
+    area: "contract", topic: "ct-terms", sub: "tm-classification", key: false,
+    tags: ["Labelling", "Condition"],
+    gist: "A contract calls a duty to make weekly sales visits a \"condition\", and one side tries to end the contract over a few missed visits.",
+    principle: "Calling a term a \"condition\" does not make it one. The court looks at what the parties intended, and avoids unreasonable results.",
+    facts: "Wickman had the sole right to sell Schuler's products. The contract said it was a \"condition\" that Wickman visit six named firms every week, about 1,400 visits in total. Wickman missed a few, and Schuler claimed the right to end the contract.",
+    held: "The House of Lords held that Schuler could not end the contract. The parties could not have meant that missing a single visit would allow this.",
+    significance: "Shows that the label used by the parties is strong evidence but not conclusive.",
     links: ["hong-kong-fir-shipping-co-ltd-v-kawasaki-kisen-kaisha-ltd-1961"]
   },
   {
@@ -641,6 +806,61 @@ window.TC_CASES.push(
     links: ["thornton-v-shoe-lane-parking-ltd-1971", "lestrange-v-f-graucob-ltd-1934"]
   },
   {
+    id: "thompson-v-london-midland-and-scottish-railway-co-1930", name: "Thompson v London, Midland and Scottish Railway Co", cite: "[1930] 1 KB 41", year: 1930, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
+    tags: ["Reference to terms", "Reasonable notice"],
+    gist: "A passenger who cannot read is injured, and her ticket refers to conditions in the railway timetable.",
+    principle: "A clause can be incorporated by reference to terms found elsewhere, provided reasonable notice was given.",
+    facts: "Mrs Thompson, who could not read, had a ticket bought for her. It said \"see back\", where it said the ticket was issued subject to conditions in the company's timetables. These excluded liability for injury. She was injured getting off the train.",
+    held: "The clause was incorporated. Reasonable notice had been given, and it made no difference that she could not read.",
+    significance: "Shows how easily clauses were once incorporated. Today the Consumer Rights Act 2015 s65 would stop a trader excluding liability for negligently caused personal injury.",
+    links: []
+  },
+  {
+    id: "chapelton-v-barry-urban-district-council-1940", name: "Chapelton v Barry Urban District Council", cite: "[1940] 1 KB 532", year: 1940, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
+    tags: ["Incorporation", "Ticket as receipt"],
+    gist: "A deckchair collapses on a beach, and the council points to small print on the hire ticket.",
+    principle: "An exclusion clause on a document that a reasonable person would see only as a receipt is not incorporated into the contract.",
+    facts: "Mr Chapelton hired two deckchairs. A sign near the chairs gave the price but said nothing about exclusions. On the back of his ticket was a clause excluding liability. The chair collapsed and he was injured.",
+    held: "The clause was not part of the contract. A reasonable person would treat the ticket as a receipt, not a document containing contract terms.",
+    significance: "Shows that the type of document matters when deciding if a clause was incorporated.",
+    links: ["parker-v-south-eastern-railway-co-1877"]
+  },
+  {
+    id: "olley-v-marlborough-court-ltd-1949", name: "Olley v Marlborough Court Ltd", cite: "[1949] 1 KB 532", year: 1949, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
+    tags: ["Incorporation", "Timing"],
+    gist: "A hotel guest's furs are stolen, and the hotel relies on a notice in the bedroom.",
+    principle: "An exclusion clause must be brought to the other party's attention before or when the contract is made. A notice seen afterwards is not part of the contract.",
+    facts: "Mrs Olley booked in at the hotel reception. A notice in her bedroom said the hotel was not responsible for lost or stolen articles. Her furs were stolen from the room after the key was taken from reception.",
+    held: "The notice was not part of the contract, because the contract was made at reception before she could see it. The hotel was liable.",
+    significance: "Classic authority that notice of an exclusion clause must come before or at the time of contracting.",
+    links: ["thornton-v-shoe-lane-parking-ltd-1971"]
+  },
+  {
+    id: "curtis-v-chemical-cleaning-and-dyeing-co-1951", name: "Curtis v Chemical Cleaning and Dyeing Co", cite: "[1951] 1 KB 805", year: 1951, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
+    tags: ["Misrepresentation of clause", "Signature"],
+    gist: "A customer signs a dry cleaner's form after being told it only covers beads and sequins.",
+    principle: "A party cannot rely on an exclusion clause whose effect it has misrepresented, even if the other party signed it.",
+    facts: "Mrs Curtis took a wedding dress to be cleaned. She was asked to sign a form and was told it only excluded liability for damage to beads and sequins. In fact it excluded liability for any damage. The dress came back stained.",
+    held: "The cleaners could not rely on the clause. Their assistant had misrepresented its effect, so it was limited to beads and sequins.",
+    significance: "An exception to the rule in L'Estrange v Graucob that a person is bound by what they sign.",
+    links: ["lestrange-v-f-graucob-ltd-1934"]
+  },
+  {
+    id: "j-spurling-ltd-v-bradshaw-1956", name: "J Spurling Ltd v Bradshaw", cite: "[1956] 1 WLR 461", year: 1956, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
+    tags: ["Course of dealing", "Red hand rule"],
+    gist: "A warehouse relies on an exclusion clause sent after the goods were deposited, as it had been in earlier dealings.",
+    principle: "An exclusion clause can be incorporated by a consistent previous course of dealing. The more unusual or harsh the clause, the clearer the notice must be.",
+    facts: "Bradshaw had dealt with the warehouse for years. He stored barrels of orange juice there, and later received a document with an exclusion clause, as in previous dealings. The barrels were found empty or damaged.",
+    held: "The clause was incorporated through the previous course of dealing, so the warehouse could rely on it.",
+    significance: "Known for Lord Denning's \"red hand\" rule: some clauses are so harsh they would need to be printed in red ink with a red hand pointing to them.",
+    links: ["interfoto-picture-library-ltd-v-stiletto-visual-programmes-ltd-1987"]
+  },
+  {
     id: "thornton-v-shoe-lane-parking-ltd-1971", name: "Thornton v Shoe Lane Parking Ltd", cite: "[1971] 2 QB 163", year: 1971, court: "CA",
     area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
     tags: ["Notice", "Exclusion clause", "Motoring", "Consumer"],
@@ -650,6 +870,17 @@ window.TC_CASES.push(
     held: "The Court of Appeal held that the clause was not part of the contract. The contract was made when the machine issued the ticket, so the terms came too late, and the injury clause was too onerous without clear notice.",
     significance: "A key case on incorporation by notice. Lord Denning said that the more unusual a term, the greater the notice needed. Personal injury clauses are now banned by UCTA s2(1).",
     links: ["parker-v-south-eastern-railway-co-1877", "interfoto-picture-library-ltd-v-stiletto-visual-programmes-ltd-1987"]
+  },
+  {
+    id: "hollier-v-rambler-motors-amc-ltd-1972", name: "Hollier v Rambler Motors (AMC) Ltd", cite: "[1972] 2 QB 71", year: 1972, court: "CA",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-cl", key: false,
+    tags: ["Course of dealing", "Contra proferentem"],
+    gist: "A customer's car is damaged by fire at a garage he had used only a few times over five years.",
+    principle: "Occasional dealings are not a regular course of dealing. Ambiguous exclusion clauses are read against the party relying on them.",
+    facts: "Mr Hollier had used the garage three or four times in five years and had sometimes signed a form excluding liability for fire damage. This time he signed nothing. His car was damaged by a fire caused by the garage's negligence.",
+    held: "The clause was not incorporated, because three or four dealings in five years was not a regular course of dealing. Even if it had been, it would not have clearly covered fire caused by negligence.",
+    significance: "Contrasts with Spurling v Bradshaw and shows the contra proferentem rule.",
+    links: []
   },
   {
     id: "interfoto-picture-library-ltd-v-stiletto-visual-programmes-ltd-1987", name: "Interfoto Picture Library Ltd v Stiletto Visual Programmes Ltd", cite: "[1989] QB 433", year: 1987, court: "CA",
@@ -663,6 +894,28 @@ window.TC_CASES.push(
     links: ["thornton-v-shoe-lane-parking-ltd-1971", "parker-v-south-eastern-railway-co-1877"]
   },
   {
+    id: "george-mitchell-chesterhall-ltd-v-finney-lock-seeds-ltd-1983", name: "George Mitchell (Chesterhall) Ltd v Finney Lock Seeds Ltd", cite: "[1983] 2 AC 803", year: 1983, court: "HL",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-stat", key: true,
+    tags: ["Reasonableness", "Limitation clause"],
+    gist: "A farmer's cabbage crop fails because the seed supplied was wrong, and the seller tries to limit its liability to the price of the seed.",
+    principle: "A limitation clause in a business contract must be reasonable. Relevant factors include bargaining power, insurance and how the clause was used in practice.",
+    facts: "Farmers bought cabbage seed for about £192. The wrong seed was supplied and was also defective, so the crop was worthless. Their loss was over £61,000. The seller's terms limited liability to the price of the seed.",
+    held: "The clause failed the statutory reasonableness test. The sellers had been negligent, could have insured against the risk, and in practice usually settled claims above the limit.",
+    significance: "Leading case on the reasonableness test, now in s11 Unfair Contract Terms Act 1977 for business contracts.",
+    links: ["photo-production-ltd-v-securicor-transport-ltd-1980"]
+  },
+  {
+    id: "smith-v-eric-s-bush-1990", name: "Smith v Eric S Bush", cite: "[1990] 1 AC 831", year: 1990, court: "HL",
+    area: "contract", topic: "ct-terms", sub: "tm-exclusion-stat", key: false,
+    tags: ["Reasonableness", "Disclaimer"],
+    gist: "A house buyer relies on a mortgage valuation that has a disclaimer, and the house turns out to be defective.",
+    principle: "A disclaimer of liability for negligence must pass the reasonableness test. It is unlikely to be reasonable against an ordinary buyer of a modest house.",
+    facts: "Mrs Smith bought a house relying on a valuation done for the mortgage lender. She paid for it, but it contained a disclaimer. The surveyor failed to spot that chimney supports had been removed, and the chimney later collapsed.",
+    held: "The surveyor owed her a duty of care, and the disclaimer was unreasonable under the Unfair Contract Terms Act 1977.",
+    significance: "Shows how the reasonableness test protects consumers. Consumer contracts are now covered by the fairness test in the Consumer Rights Act 2015.",
+    links: []
+  },
+  {
     id: "derry-v-peek-1889", name: "Derry v Peek", cite: "(1889) 14 App Cas 337", year: 1889, court: "HL",
     area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: true,
     tags: ["Fraudulent misrepresentation", "Honest belief", "Company"],
@@ -672,6 +925,28 @@ window.TC_CASES.push(
     held: "The House of Lords held that the directors were not liable for fraud. They had honestly believed the statement, so there was no fraud. A mere lack of reasonable grounds for the belief is not enough.",
     significance: "The definition of fraud for the tort of deceit. It left people misled by careless statements without a remedy, a gap later filled by Hedley Byrne (1963) and s2(1) Misrepresentation Act 1967.",
     links: ["redgrave-v-hurd-1881"]
+  },
+  {
+    id: "attwood-v-small-1838", name: "Attwood v Small", cite: "(1838) 6 Cl & F 232", year: 1838, court: "HL",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
+    tags: ["Reliance", "Inducement"],
+    gist: "Buyers of a mine have its capacity checked by their own experts before buying.",
+    principle: "A misrepresentation is only actionable if it induced the contract. A party who relies on their own checks instead cannot claim.",
+    facts: "The seller of a mine made exaggerated claims about how much it could produce. The buyers had their own experts check, and they wrongly confirmed the claims. The buyers then bought.",
+    held: "The buyers could not rescind. They had relied on their own experts, not on the seller's statements.",
+    significance: "Shows the inducement requirement. Compare Redgrave v Hurd, where a buyer who did not check could still claim.",
+    links: ["redgrave-v-hurd-1881"]
+  },
+  {
+    id: "dimmock-v-hallett-1866", name: "Dimmock v Hallett", cite: "(1866) LR 2 Ch App 21", year: 1866, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
+    tags: ["Half-truth"],
+    gist: "A seller says land is fully let without mentioning that the tenants have given notice.",
+    principle: "A half-truth, which is literally true but misleading because of what is left out, can be a misrepresentation.",
+    facts: "When selling land, the seller said it was fully let. He did not say that the tenants had given notice to leave.",
+    held: "The statement was a misrepresentation. Saying the land was fully let gave a false impression of its value, because the seller knew the tenants were about to leave.",
+    significance: "An exception to the rule that silence does not amount to a misrepresentation.",
+    links: []
   },
   {
     id: "redgrave-v-hurd-1881", name: "Redgrave v Hurd", cite: "(1881) 20 Ch D 1", year: 1881, court: "CA",
@@ -685,6 +960,17 @@ window.TC_CASES.push(
     links: ["derry-v-peek-1889"]
   },
   {
+    id: "smith-v-land-and-house-property-corp-1884", name: "Smith v Land and House Property Corp", cite: "(1884) 28 Ch D 7", year: 1884, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
+    tags: ["Opinion", "Superior knowledge"],
+    gist: "A hotel seller describes a tenant as \"most desirable\" when the tenant is behind with the rent.",
+    principle: "An opinion given by someone with better knowledge implies that they know facts that justify it, so it can be a misrepresentation.",
+    facts: "A hotel was sold with a tenant in place, described as \"a most desirable tenant\". In fact he was behind with his rent and had only paid recently under pressure.",
+    held: "This was a misrepresentation of fact. The seller knew the tenant's position and could not honestly say he was desirable.",
+    significance: "Shows the limit of the opinion rule in Bisset v Wilkinson.",
+    links: ["bisset-v-wilkinson-1927"]
+  },
+  {
     id: "edgington-v-fitzmaurice-1885", name: "Edgington v Fitzmaurice", cite: "(1885) 29 Ch D 459", year: 1885, court: "CA",
     area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
     tags: ["Statement of intention", "Fraud", "Company"],
@@ -694,6 +980,28 @@ window.TC_CASES.push(
     held: "The Court of Appeal held that the directors had made a false statement of fact. The state of a man's mind is as much a fact as the state of his digestion. Edgington could rescind and recover his money.",
     significance: "Shows that a misrepresentation can be about intention as well as past or present events.",
     links: ["derry-v-peek-1889", "esso-petroleum-co-ltd-v-mardon-1976"]
+  },
+  {
+    id: "bisset-v-wilkinson-1927", name: "Bisset v Wilkinson", cite: "[1927] AC 177", year: 1927, court: "PC",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
+    tags: ["Opinion", "Statement of fact"],
+    gist: "A seller of New Zealand farmland says it could carry 2,000 sheep, though it has never been used for sheep.",
+    principle: "A genuinely held opinion is not a statement of fact, so it cannot be a misrepresentation.",
+    facts: "The seller told the buyer that, in his judgement, the land could carry 2,000 sheep. Both knew the land had never been used as a sheep farm. It could not support that many.",
+    held: "There was no misrepresentation. It was an honest opinion, and both parties knew the seller had no special knowledge.",
+    significance: "Contrast Smith v Land and House Property, where the person giving the opinion knew far more.",
+    links: []
+  },
+  {
+    id: "with-v-oflanagan-1936", name: "With v O'Flanagan", cite: "[1936] Ch 575", year: 1936, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
+    tags: ["Change of circumstances", "Silence"],
+    gist: "A doctor's practice is said to earn £2,000 a year, but by the time of sale it has almost collapsed.",
+    principle: "A statement that was true when made becomes a misrepresentation if circumstances change before the contract and the change is not disclosed.",
+    facts: "During negotiations, a doctor said his medical practice earned £2,000 a year. That was true then. He then fell ill, and by the time of the sale the practice had almost no patients and was earning about £5 a week.",
+    held: "The buyer could rescind. Failing to tell the buyer about the change was a misrepresentation.",
+    significance: "An exception to the general rule that silence is not a misrepresentation.",
+    links: []
   },
   {
     id: "esso-petroleum-co-ltd-v-mardon-1976", name: "Esso Petroleum Co Ltd v Mardon", cite: "[1976] QB 801", year: 1976, court: "CA",
@@ -707,6 +1015,50 @@ window.TC_CASES.push(
     links: ["hedley-byrne-and-co-ltd-v-heller-and-partners-ltd-1963", "edgington-v-fitzmaurice-1885"]
   },
   {
+    id: "spice-girls-ltd-v-aprilia-world-service-bv-2002", name: "Spice Girls Ltd v Aprilia World Service BV", cite: "[2002] EWCA Civ 15", year: 2002, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep", key: false,
+    tags: ["Misrepresentation by conduct"],
+    gist: "The Spice Girls film a scooter advert, knowing one of them plans to leave the group.",
+    principle: "Conduct, and not only words, can amount to a misrepresentation.",
+    facts: "In 1998 the Spice Girls had a sponsorship deal with Aprilia. They took part in a filmed advertising shoot, knowing that Geri Halliwell meant to leave. She left within weeks, making the advertising far less useful.",
+    held: "Taking part in the shoot was a representation by conduct that no member intended to leave. It was false, so Aprilia could claim damages.",
+    significance: "A modern example that misrepresentation can be made by conduct.",
+    links: []
+  },
+  {
+    id: "royscot-trust-ltd-v-rogerson-1991", name: "Royscot Trust Ltd v Rogerson", cite: "[1991] 2 QB 297", year: 1991, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep-remedies", key: true,
+    tags: ["Negligent misrepresentation", "s2(1) Misrepresentation Act 1967"],
+    gist: "A car dealer gives a finance company false figures, and the buyer later sells the car and stops paying.",
+    principle: "Damages under s2(1) Misrepresentation Act 1967 are measured as if the misrepresentation were fraudulent, so all losses directly caused are recoverable, even unforeseeable ones.",
+    facts: "A car dealer gave a finance company false figures about a car's price and deposit to get a hire-purchase deal through. The buyer later sold the car dishonestly and stopped paying.",
+    held: "The finance company recovered its full loss. Under s2(1), the dealer was liable as if it had been fraudulent, including for the unforeseeable sale.",
+    significance: "Shows how generous s2(1) damages are. It has been criticised, but remains the law.",
+    links: ["derry-v-peek-1889"]
+  },
+  {
+    id: "leaf-v-international-galleries-1950", name: "Leaf v International Galleries", cite: "[1950] 2 KB 86", year: 1950, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep-remedies", key: false,
+    tags: ["Rescission", "Lapse of time"],
+    gist: "A buyer finds out five years later that a painting described as a Constable is not one.",
+    principle: "The right to rescind for an innocent misrepresentation can be lost through lapse of time.",
+    facts: "In 1944, Mr Leaf bought a painting of Salisbury Cathedral described as a Constable. When he tried to sell it five years later, he was told it was not.",
+    held: "He could not rescind. Too much time had passed since the purchase.",
+    significance: "Shows a bar to rescission. A claim for damages may still be possible.",
+    links: []
+  },
+  {
+    id: "long-v-lloyd-1958", name: "Long v Lloyd", cite: "[1958] 1 WLR 753", year: 1958, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-misrep-remedies", key: false,
+    tags: ["Rescission", "Affirmation"],
+    gist: "A buyer keeps using a lorry after discovering it is not as described.",
+    principle: "Rescission is lost if the innocent party affirms the contract after discovering the truth, for example by continuing to use the goods.",
+    facts: "A lorry was advertised as in \"exceptional condition\". After buying it, the buyer found faults on his first trip. The seller offered to pay half the cost of a repair. The buyer then used it again, and it broke down.",
+    held: "He could not rescind. Continuing to use the lorry after he knew of the faults was affirmation.",
+    significance: "One of the main bars to rescission. The innocent party must act quickly once they know the truth, or the court will treat them as having accepted the contract.",
+    links: []
+  },
+  {
     id: "pao-on-v-lau-yiu-long-1979", name: "Pao On v Lau Yiu Long", cite: "[1980] AC 614", year: 1979, court: "PC",
     area: "contract", topic: "ct-vitiating", sub: "vt-duress", key: true,
     tags: ["Economic duress", "Illegitimate pressure", "Hong Kong"],
@@ -715,6 +1067,28 @@ window.TC_CASES.push(
     facts: "Pao On agreed to sell a company to a company controlled by the Laus in exchange for shares. Pao On then refused to complete the deal unless the Laus personally guaranteed the value of those shares. To avoid delay and damage to public confidence, the Laus gave the guarantee. When the share price fell, they refused to pay, claiming duress.",
     held: "The Privy Council held that the guarantee was binding. The Laus had faced commercial pressure, not duress: they had weighed up the risk and chosen to go ahead. Lord Scarman listed factors: whether the victim protested, had another practical option, took independent advice and acted quickly to avoid the contract.",
     significance: "The leading statement of economic duress and its indicators, named in the OCR specification. It also shows the exception to past consideration where the act was done at the promisor's request. A contract made under duress is voidable.",
+    links: []
+  },
+  {
+    id: "pakistan-international-airline-corp-v-times-travel-uk-ltd-2021", name: "Pakistan International Airline Corp v Times Travel (UK) Ltd", cite: "[2021] UKSC 40", year: 2021, court: "UKSC",
+    area: "contract", topic: "ct-vitiating", sub: "vt-duress", key: true,
+    tags: ["Lawful act duress", "Illegitimate pressure"],
+    gist: "An airline cuts a travel agent's ticket allocation unless it gives up claims for unpaid commission.",
+    principle: "Lawful act duress is possible but very limited. A demand is not illegitimate just because a party uses its strong bargaining position, if it believes in good faith that it is entitled.",
+    facts: "PIA was the only airline flying direct from the UK to Pakistan. A travel agent relied on it for most of its business. PIA threatened to end the agency and cut the agent's ticket allocation unless it signed a new contract waiving claims for unpaid commission. The agent signed.",
+    held: "The Supreme Court held there was no duress. PIA had made a lawful threat to end the contract and had not acted in bad faith, so the pressure was not illegitimate.",
+    significance: "The leading modern case on economic and lawful act duress.",
+    links: ["universe-tankships-inc-of-monrovia-v-international-transport-workers-federation-1982"]
+  },
+  {
+    id: "north-ocean-shipping-co-ltd-v-hyundai-construction-co-ltd-the-atlantic-baron-1979", name: "North Ocean Shipping Co Ltd v Hyundai Construction Co Ltd (The Atlantic Baron)", cite: "[1979] QB 705", year: 1979, court: "HC",
+    area: "contract", topic: "ct-vitiating", sub: "vt-duress", key: false,
+    tags: ["Economic duress", "Affirmation"],
+    gist: "Shipbuilders demand a 10% price rise, and the buyers pay but wait months before complaining.",
+    principle: "A contract made under economic duress is voidable, but the right to avoid it can be lost by affirming it, including by delay.",
+    facts: "Shipbuilders demanded an extra 10% on the price of a tanker. The buyers needed the ship for a lucrative charter, so they paid under protest. They waited about eight months after delivery before claiming the money back.",
+    held: "There was economic duress, but the buyers had affirmed the contract by waiting so long. They could not recover the money.",
+    significance: "Shows that duress makes a contract voidable, not void.",
     links: []
   },
   {
@@ -729,6 +1103,39 @@ window.TC_CASES.push(
     links: ["pao-on-v-lau-yiu-long-1979"]
   },
   {
+    id: "b-and-s-contracts-and-design-ltd-v-victor-green-publications-ltd-1984", name: "B and S Contracts and Design Ltd v Victor Green Publications Ltd", cite: "[1984] ICR 419", year: 1984, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-duress", key: false,
+    tags: ["Economic duress", "Illegitimate pressure"],
+    gist: "Builders of exhibition stands demand an extra payment just before a show, saying their workers are on strike.",
+    principle: "Pressure is illegitimate if it involves threatening to break a contract when there is a reasonable alternative. Money paid under such pressure can be recovered.",
+    facts: "B&S agreed to put up stands for an exhibition. Just before it opened, B&S said that its workers were on strike and that it would only build the stands for an extra £4,500. Victor Green paid, then deducted the sum from the contract price.",
+    held: "Victor Green could keep the deduction. B&S could have met its workers' demands from the original price, so its threat was illegitimate.",
+    significance: "Shows how the courts decide whether pressure is illegitimate, focusing on whether the threatening party had a reasonable alternative to breaking the contract.",
+    links: []
+  },
+  {
+    id: "atlas-express-ltd-v-kafco-importers-and-distributors-ltd-1989", name: "Atlas Express Ltd v Kafco (Importers and Distributors) Ltd", cite: "[1989] QB 833", year: 1989, court: "HC",
+    area: "contract", topic: "ct-vitiating", sub: "vt-duress", key: false,
+    tags: ["Economic duress", "No practical choice"],
+    gist: "A carrier tells a small company it will stop delivering unless it is paid more, knowing the company depends on a big contract.",
+    principle: "A threat to break a contract can be economic duress where it leaves the victim with no practical choice but to agree.",
+    facts: "Kafco had a contract to supply basketware to Woolworths. Atlas agreed to carry it, then said it would not make any more deliveries unless Kafco paid a minimum charge per load. Kafco could not find another carrier in time and agreed under protest.",
+    held: "The new agreement was not binding. Kafco had agreed under economic duress, and had also received no fresh consideration.",
+    significance: "A clear example of economic duress, and a modern contrast with Williams v Roffey, where a promise of extra pay was enforced because there was no duress.",
+    links: ["pao-on-v-lau-yiu-long-1979"]
+  },
+  {
+    id: "ctn-cash-and-carry-ltd-v-gallaher-ltd-1994", name: "CTN Cash and Carry Ltd v Gallaher Ltd", cite: "[1994] 4 All ER 714", year: 1994, court: "CA",
+    area: "contract", topic: "ct-vitiating", sub: "vt-duress", key: false,
+    tags: ["Lawful act duress", "Good faith"],
+    gist: "A supplier threatens to withdraw credit unless a customer pays for goods that the supplier wrongly believes are owed.",
+    principle: "A threat to do something lawful, made in good faith, will rarely be duress, even in a commercial setting.",
+    facts: "Goods worth about £17,000 were stolen before delivery to CTN. Gallaher wrongly but honestly believed CTN bore the risk and invoiced them. Gallaher threatened to withdraw CTN's credit facilities unless it paid. CTN paid.",
+    held: "There was no duress. Gallaher was entitled to withdraw credit, and it had made the demand in good faith.",
+    significance: "Shows the limits of lawful act duress, later confirmed in Times Travel.",
+    links: []
+  },
+  {
     id: "cutter-v-powell-1795", name: "Cutter v Powell", cite: "(1795) 6 TR 320", year: 1795, court: "Hist",
     area: "contract", topic: "ct-discharge", sub: "dc-performance", key: false,
     tags: ["Entire obligations", "Part performance", "Shipping"],
@@ -740,6 +1147,50 @@ window.TC_CASES.push(
     links: ["hochster-v-de-la-tour-1853"]
   },
   {
+    id: "planche-v-colburn-1831", name: "Planche v Colburn", cite: "(1831) 8 Bing 14", year: 1831, court: "Hist",
+    area: "contract", topic: "ct-discharge", sub: "dc-performance", key: false,
+    tags: ["Prevention of performance", "Quantum meruit"],
+    gist: "A publisher abandons a book series after the author has started work on his volume.",
+    principle: "Where one party prevents the other from completing performance, the other can claim a reasonable sum for the work done, called a quantum meruit.",
+    facts: "The author agreed to write a book for a series called \"The Juvenile Library\", for £100. He did research and some writing, but the publisher abandoned the series before he finished.",
+    held: "The author could recover £50 on a quantum meruit for the work he had done, even though he had not finished the book.",
+    significance: "An exception to the entire performance rule in Cutter v Powell: a party prevented from performing can be paid a reasonable sum.",
+    links: []
+  },
+  {
+    id: "sumpter-v-hedges-1898", name: "Sumpter v Hedges", cite: "[1898] 1 QB 673", year: 1898, court: "CA",
+    area: "contract", topic: "ct-discharge", sub: "dc-performance", key: false,
+    tags: ["Entire contract", "Partial performance"],
+    gist: "A builder abandons work half done, and the landowner finishes the buildings himself.",
+    principle: "Where work is abandoned, payment is only due for partial performance if the other party freely chooses to accept it.",
+    facts: "A builder agreed to build two houses and stables for £565. He did about £333 of work and then stopped because he ran out of money. The landowner finished the buildings, using materials the builder had left behind.",
+    held: "The builder could recover for the materials used but not for the work. The landowner had no real choice about accepting the partly built buildings on his land.",
+    significance: "Shows the strictness of the entire performance rule and the limits of the \"acceptance of partial performance\" exception.",
+    links: ["cutter-v-powell-1795"]
+  },
+  {
+    id: "hoenig-v-isaacs-1952", name: "Hoenig v Isaacs", cite: "[1952] 2 All ER 176", year: 1952, court: "CA",
+    area: "contract", topic: "ct-discharge", sub: "dc-performance", key: false,
+    tags: ["Substantial performance"],
+    gist: "A decorator completes a flat, but the furniture has defects that cost about £55 to put right.",
+    principle: "Where a contract has been substantially performed, the claimant can recover the price, minus the cost of putting the defects right.",
+    facts: "A decorator agreed to decorate and furnish a flat for £750. The work was finished, but some of the furniture was defective. It cost about £55 to remedy.",
+    held: "The contract had been substantially performed. The decorator was entitled to the price minus the cost of remedying the defects.",
+    significance: "The main authority on substantial performance. Compare Bolton v Mahadeva.",
+    links: []
+  },
+  {
+    id: "bolton-v-mahadeva-1972", name: "Bolton v Mahadeva", cite: "[1972] 1 WLR 1009", year: 1972, court: "CA",
+    area: "contract", topic: "ct-discharge", sub: "dc-performance", key: false,
+    tags: ["Substantial performance"],
+    gist: "A central heating system fitted for £560 gives off fumes and does not heat the house properly.",
+    principle: "There is no substantial performance where the defects are serious in relation to the whole contract. Then nothing is payable.",
+    facts: "A contractor installed central heating for £560. It did not heat the house properly and gave off fumes. Putting it right would cost about £174.",
+    held: "The contract had not been substantially performed, so the contractor could recover nothing.",
+    significance: "Contrasts with Hoenig v Isaacs. Both the nature of the defects and the cost of fixing them matter.",
+    links: ["hoenig-v-isaacs-1952"]
+  },
+  {
     id: "taylor-v-caldwell-1863", name: "Taylor v Caldwell", cite: "(1863) 3 B & S 826", year: 1863, court: "Hist",
     area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: true,
     tags: ["Frustration", "Destruction of subject matter", "Music hall"],
@@ -748,6 +1199,28 @@ window.TC_CASES.push(
     facts: "Caldwell agreed to let Taylor use a music hall for four concerts. Shortly before the first concert, the hall was destroyed by fire, without fault on either side. Taylor sued for the expense of advertising and preparing.",
     held: "The court held that both parties were excused from the contract. Blackburn J implied a condition that the contract would be discharged if the hall ceased to exist.",
     significance: "The origin of the doctrine of frustration, which softened the rule of absolute contractual liability. It is now supplemented by the Law Reform (Frustrated Contracts) Act 1943.",
+    links: ["krell-v-henry-1903"]
+  },
+  {
+    id: "jackson-v-union-marine-insurance-co-ltd-1874", name: "Jackson v Union Marine Insurance Co Ltd", cite: "(1874) LR 10 CP 125", year: 1874, court: "Hist",
+    area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: false,
+    tags: ["Delay", "Frustration"],
+    gist: "A ship chartered for a voyage runs aground and will not be repaired for months.",
+    principle: "Delay that is so long that it would make the contract something radically different can frustrate it.",
+    facts: "A ship was chartered to sail to Newport to load cargo for San Francisco. It ran aground on the way and could not be repaired for about eight months. The charterers hired another ship.",
+    held: "The contract was frustrated. A voyage after that delay would have been a different adventure from the one agreed.",
+    significance: "Shows that frustration can be caused by delay, not just destruction.",
+    links: ["taylor-v-caldwell-1863"]
+  },
+  {
+    id: "herne-bay-steam-boat-co-v-hutton-1903", name: "Herne Bay Steam Boat Co v Hutton", cite: "[1903] 2 KB 683", year: 1903, court: "CA",
+    area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: false,
+    tags: ["Not frustrated", "Purpose"],
+    gist: "A boat is hired to view a naval review that is cancelled, but the fleet is still there to see.",
+    principle: "A contract is not frustrated if its main purpose can still be achieved, even if part of it fails.",
+    facts: "A boat was hired for two days to see the naval review for the coronation of Edward VII and to cruise round the fleet. The review was cancelled because the King was ill, but the fleet stayed at anchor.",
+    held: "The contract was not frustrated. The fleet could still be toured, so the purpose had not entirely failed.",
+    significance: "Contrasts with Krell v Henry, where the whole point of the contract had gone.",
     links: ["krell-v-henry-1903"]
   },
   {
@@ -762,6 +1235,17 @@ window.TC_CASES.push(
     links: ["taylor-v-caldwell-1863"]
   },
   {
+    id: "maritime-national-fish-ltd-v-ocean-trawlers-ltd-1935", name: "Maritime National Fish Ltd v Ocean Trawlers Ltd", cite: "[1935] AC 524", year: 1935, court: "PC",
+    area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: false,
+    tags: ["Self-induced frustration"],
+    gist: "A fishing company is given fewer licences than boats, and chooses not to use one for a chartered trawler.",
+    principle: "A party cannot rely on frustration if it was caused by its own choice.",
+    facts: "Maritime chartered a trawler that could only be used with an otter trawl, which needed a licence. It applied for five licences, for the chartered trawler and four of its own. It was given three, and chose to use them all for its own boats.",
+    held: "The contract was not frustrated. The problem was caused by Maritime's own choice.",
+    significance: "The standard authority on self-induced frustration: frustration must happen without the fault or choice of either party.",
+    links: []
+  },
+  {
     id: "davis-contractors-ltd-v-fareham-urban-district-council-1956", name: "Davis Contractors Ltd v Fareham Urban District Council", cite: "[1956] AC 696", year: 1956, court: "HL",
     area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: false,
     tags: ["Frustration", "Increased cost", "Construction"],
@@ -771,6 +1255,28 @@ window.TC_CASES.push(
     held: "The House of Lords held that there was no frustration. The delay and extra cost were not a change so fundamental that the work was different from the contract. The fixed price applied.",
     significance: "Shows that a contract is not frustrated by increased cost or hardship. It gives the radical change test.",
     links: ["taylor-v-caldwell-1863", "krell-v-henry-1903"]
+  },
+  {
+    id: "tsakiroglou-and-co-ltd-v-noblee-thorl-gmbh-1962", name: "Tsakiroglou and Co Ltd v Noblee Thorl GmbH", cite: "[1962] AC 93", year: 1962, court: "HL",
+    area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: false,
+    tags: ["Not frustrated", "Increased cost"],
+    gist: "The Suez Canal closes, so a shipment of nuts must go round the Cape of Good Hope.",
+    principle: "A contract is not frustrated just because performing it becomes more expensive or difficult.",
+    facts: "Sellers agreed to ship groundnuts from Sudan to Hamburg. The contract did not say which route. The Suez Canal was closed, so the only way was around the Cape of Good Hope, which was much longer and more expensive.",
+    held: "The contract was not frustrated. It could still be performed by the longer route.",
+    significance: "Confirms that extra cost or difficulty is not enough, as in Davis Contractors.",
+    links: ["davis-contractors-ltd-v-fareham-urban-district-council-1956"]
+  },
+  {
+    id: "condor-v-the-baron-knights-ltd-1966", name: "Condor v The Baron Knights Ltd", cite: "[1966] 1 WLR 87", year: 1966, court: "HC",
+    area: "contract", topic: "ct-discharge", sub: "dc-frustration", key: false,
+    tags: ["Illness", "Personal services"],
+    gist: "A band's drummer is told by his doctor he can only play a few nights a week.",
+    principle: "A contract for personal services can be frustrated if illness makes the person unable to perform as the contract requires.",
+    facts: "A 16-year-old drummer had a contract with a band requiring him to play up to seven nights a week. After he became ill, his doctor said he should only play four nights a week.",
+    held: "The contract was frustrated, because he could no longer perform it in a commercially sensible way.",
+    significance: "An example of frustration by illness. Compare Poussard v Spiers.",
+    links: ["poussard-v-spiers-and-pond-1876"]
   },
   {
     id: "hochster-v-de-la-tour-1853", name: "Hochster v De La Tour", cite: "(1853) 2 E&B 678", year: 1853, court: "Hist",
@@ -784,6 +1290,39 @@ window.TC_CASES.push(
     links: ["poussard-v-spiers-and-pond-1876"]
   },
   {
+    id: "avery-v-bowden-1855", name: "Avery v Bowden", cite: "(1855) 5 E & B 714", year: 1855, court: "Hist",
+    area: "contract", topic: "ct-discharge", sub: "dc-breach", key: false,
+    tags: ["Anticipatory breach", "Affirmation"],
+    gist: "A ship's owner waits for an anticipatory breach to become a real one, but war breaks out first.",
+    principle: "An innocent party who chooses to keep the contract alive after an anticipatory breach also keeps the risk that something may happen to discharge it.",
+    facts: "A charterer agreed to load cargo in Odessa, and later told the shipowner he had no cargo. The shipowner kept the ship waiting rather than treating the contract as ended. The Crimean War then broke out, which frustrated the contract.",
+    held: "The shipowner could not sue for breach. By keeping the contract alive, he lost his claim when it was frustrated.",
+    significance: "Shows the risk of affirming the contract after an anticipatory breach. Compare Hochster v De La Tour.",
+    links: ["hochster-v-de-la-tour-1853"]
+  },
+  {
+    id: "white-and-carter-councils-ltd-v-mcgregor-1962", name: "White and Carter (Councils) Ltd v McGregor", cite: "[1962] AC 413", year: 1962, court: "HL",
+    area: "contract", topic: "ct-discharge", sub: "dc-breach", key: false,
+    tags: ["Anticipatory breach", "Affirmation"],
+    gist: "A garage cancels an advertising contract the same day, but the advertisers carry on and display the adverts anyway.",
+    principle: "An innocent party may usually affirm the contract, perform its side and claim the full price, if it can do so without the other side's cooperation.",
+    facts: "A garage owner's manager agreed to advertise the garage on litter bins for three years. The owner cancelled the same day. White and Carter ignored the cancellation, displayed the adverts and claimed the full price.",
+    held: "The House of Lords, by a majority, allowed the claim for the full price.",
+    significance: "Controversial. Later cases say the innocent party may not do this where it has no legitimate interest in performing.",
+    links: ["hochster-v-de-la-tour-1853"]
+  },
+  {
+    id: "robinson-v-harman-1848", name: "Robinson v Harman", cite: "(1848) 1 Exch 850", year: 1848, court: "Hist",
+    area: "contract", topic: "ct-remedies", sub: "cr-damages", key: true,
+    tags: ["Expectation loss"],
+    gist: "A landlord who could not grant a valid lease is sued by the would-be tenant.",
+    principle: "Damages for breach of contract aim to put the claimant in the position they would have been in if the contract had been performed.",
+    facts: "Harman agreed to grant Robinson a 21-year lease, knowing he did not have the power to do so. Robinson sued when it turned out to be invalid.",
+    held: "Robinson was entitled to damages to put him in the position he would have been in if the lease had been valid.",
+    significance: "The classic statement of the expectation principle, still quoted today as the starting point for contract damages.",
+    links: []
+  },
+  {
     id: "hadley-v-baxendale-1854", name: "Hadley v Baxendale", cite: "(1854) 9 Exch 341", year: 1854, court: "Hist",
     area: "contract", topic: "ct-remedies", sub: "cr-damages", key: true,
     tags: ["Remoteness", "Foreseeability", "Lost profits"],
@@ -792,6 +1331,72 @@ window.TC_CASES.push(
     facts: "The shaft of Hadley's mill broke. He sent it with a carrier, Baxendale, to be used as a pattern for a new one. Baxendale delayed the delivery and the mill stood idle for longer. Hadley sued for lost profits. Baxendale did not know the mill had no spare shaft.",
     held: "The court held that Baxendale was not liable for the lost profits. He had not been told that the mill would stop without the shaft, so the loss was not within the reasonable contemplation of the parties.",
     significance: "The leading authority on remoteness of damage in contract, with its two limbs. It was refined in Victoria Laundry v Newman and The Heron II.",
+    links: []
+  },
+  {
+    id: "victoria-laundry-windsor-ltd-v-newman-industries-ltd-1949", name: "Victoria Laundry (Windsor) Ltd v Newman Industries Ltd", cite: "[1949] 2 KB 528", year: 1949, court: "CA",
+    area: "contract", topic: "ct-remedies", sub: "cr-damages", key: false,
+    tags: ["Remoteness", "Lost profits"],
+    gist: "A boiler is delivered five months late, and a laundry claims for ordinary and exceptional lost profits.",
+    principle: "Loss is recoverable if it was reasonably foreseeable as liable to result from the breach, based on what the defendant knew or should have known.",
+    facts: "Newman agreed to deliver a large boiler to a laundry, knowing the laundry wanted it for immediate use. The boiler was damaged and delivered five months late. The laundry lost normal profits and some very lucrative dyeing contracts.",
+    held: "The laundry could recover the normal profits it lost, but not the profits from the special dyeing contracts, which Newman did not know about.",
+    significance: "Restated the two limbs of Hadley v Baxendale in terms of what was reasonably foreseeable.",
+    links: ["hadley-v-baxendale-1854"]
+  },
+  {
+    id: "koufos-v-c-czarnikow-ltd-the-heron-ii-1969", name: "Koufos v C Czarnikow Ltd (The Heron II)", cite: "[1969] 1 AC 350", year: 1969, court: "HL",
+    area: "contract", topic: "ct-remedies", sub: "cr-damages", key: false,
+    tags: ["Remoteness", "Not unlikely"],
+    gist: "A ship carrying sugar arrives late, and the market price of sugar has fallen.",
+    principle: "In contract, a loss is recoverable if it was \"not unlikely\" to result from the breach. This is a stricter test than foreseeability in tort.",
+    facts: "A shipowner agreed to carry sugar to Basrah. He deviated from the route, so the ship arrived nine days late. By then the market price of sugar had fallen, and the owners lost money on its sale.",
+    held: "The loss was recoverable. It was not unlikely that the market price would change, and the shipowner should have realised that.",
+    significance: "Shows that the contract remoteness test is narrower than the tort test in The Wagon Mound.",
+    links: ["hadley-v-baxendale-1854"]
+  },
+  {
+    id: "anglia-television-ltd-v-reed-1972", name: "Anglia Television Ltd v Reed", cite: "[1972] 1 QB 60", year: 1972, court: "CA",
+    area: "contract", topic: "ct-remedies", sub: "cr-damages", key: false,
+    tags: ["Reliance loss"],
+    gist: "An actor pulls out of a TV film, which then has to be abandoned.",
+    principle: "A claimant can choose to claim wasted expenditure (reliance loss) instead of lost profits, including expenditure before the contract was made.",
+    facts: "Anglia TV hired the American actor Robert Reed to star in a film. He pulled out at the last moment, and Anglia had to abandon it. It could not prove what profit it would have made.",
+    held: "Anglia recovered all its wasted expenditure, including money spent before the contract was made, as Reed must have known it would be wasted.",
+    significance: "The key example of reliance loss. It is useful where profits are too uncertain to prove, and can include costs incurred before the contract.",
+    links: []
+  },
+  {
+    id: "h-parsons-livestock-ltd-v-uttley-ingham-and-co-ltd-1978", name: "H Parsons (Livestock) Ltd v Uttley Ingham and Co Ltd", cite: "[1978] QB 791", year: 1978, court: "CA",
+    area: "contract", topic: "ct-remedies", sub: "cr-damages", key: false,
+    tags: ["Remoteness", "Type of loss"],
+    gist: "A badly installed food hopper leads to mouldy pig nuts, and many pigs die from a rare disease.",
+    principle: "If the type of loss was within the parties' contemplation, the claimant can recover even if the extent of the loss was not.",
+    facts: "A pig farmer bought a food hopper. The ventilator was left sealed when it was fitted, so the pig food went mouldy. Many pigs developed a rare intestinal disease and 254 died.",
+    held: "The loss was recoverable. Illness to the pigs was within the contemplation of the parties, even if the seriousness of the illness was not.",
+    significance: "Shows the difference between type and extent of loss when deciding remoteness.",
+    links: []
+  },
+  {
+    id: "transfield-shipping-inc-v-mercator-shipping-inc-the-achilleas-2008", name: "Transfield Shipping Inc v Mercator Shipping Inc (The Achilleas)", cite: "[2008] UKHL 48", year: 2008, court: "HL",
+    area: "contract", topic: "ct-remedies", sub: "cr-damages", key: false,
+    tags: ["Remoteness", "Assumption of responsibility"],
+    gist: "A ship is returned nine days late, and the owners lose a valuable new booking.",
+    principle: "A party is only liable for losses that it can be taken to have assumed responsibility for, judged against market understanding.",
+    facts: "Charterers returned a ship nine days late. Because of the delay, the shipowners had to agree a lower rate for the next charter, losing about $1.3 million over its whole length.",
+    held: "The owners could only recover the difference between the market rate and the charter rate for the nine days of delay. The charterers had not assumed responsibility for the loss on the next charter.",
+    significance: "Adds an assumption of responsibility element to the remoteness test in some cases.",
+    links: ["hadley-v-baxendale-1854"]
+  },
+  {
+    id: "british-westinghouse-electric-and-manufacturing-co-ltd-v-underground-electric-railways-co-of-london-ltd-1912", name: "British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd", cite: "[1912] AC 673", year: 1912, court: "HL",
+    area: "contract", topic: "ct-remedies", sub: "cr-loss", key: false,
+    tags: ["Mitigation"],
+    gist: "A railway company replaces faulty turbines with better ones that save it money.",
+    principle: "A claimant must take reasonable steps to mitigate their loss. Any benefit gained from mitigation is taken into account.",
+    facts: "Westinghouse supplied turbines that did not meet the contract. The railway company replaced them with more efficient turbines from another supplier, which saved it more than the cost of replacing them.",
+    held: "The railway company could not recover the cost of the replacements, because the benefits outweighed it.",
+    significance: "The leading authority on the duty to mitigate.",
     links: []
   },
   {
@@ -817,6 +1422,17 @@ window.TC_CASES.push(
     links: []
   },
   {
+    id: "farley-v-skinner-2001", name: "Farley v Skinner", cite: "[2001] UKHL 49", year: 2001, court: "HL",
+    area: "contract", topic: "ct-remedies", sub: "cr-loss", key: false,
+    tags: ["Mental distress", "Non-pecuniary loss"],
+    gist: "A house buyer asks a surveyor to check for aircraft noise, and the surveyor gets it wrong.",
+    principle: "Damages for distress or loss of enjoyment can be recovered where a major or important object of the contract was to provide pleasure, relaxation or peace of mind.",
+    facts: "Mr Farley was buying a country house for his retirement. He specifically asked his surveyor whether it would be affected by aircraft noise. The surveyor said it was unlikely. In fact it was near a navigation beacon and badly affected.",
+    held: "He recovered £10,000 for the loss of enjoyment of the house. Peace and quiet was an important object of the contract.",
+    significance: "Extends Jarvis v Swans Tours beyond holidays. The pleasure or peace of mind need only be an important object of the contract, not its only object.",
+    links: ["jarvis-v-swans-tours-ltd-1972"]
+  },
+  {
     id: "cavendish-square-holding-bv-v-makdessi-2015", name: "Cavendish Square Holding BV v Makdessi", cite: "[2015] UKSC 67", year: 2015, court: "UKSC",
     area: "contract", topic: "ct-remedies", sub: "cr-penalty", key: true,
     tags: ["Penalty clause", "Legitimate interest", "Business"],
@@ -826,5 +1442,60 @@ window.TC_CASES.push(
     held: "The Supreme Court held that the clauses were enforceable. They protected Cavendish's legitimate interest in the goodwill it bought and were not out of proportion. The old test of a genuine pre-estimate of loss was replaced.",
     significance: "The leading modern case on penalty clauses. It replaced the genuine pre-estimate test from Dunlop v New Garage.",
     links: ["hadley-v-baxendale-1854"]
+  },
+  {
+    id: "dunlop-pneumatic-tyre-co-ltd-v-new-garage-and-motor-co-ltd-1915", name: "Dunlop Pneumatic Tyre Co Ltd v New Garage and Motor Co Ltd", cite: "[1915] AC 79", year: 1915, court: "HL",
+    area: "contract", topic: "ct-remedies", sub: "cr-penalty", key: false,
+    tags: ["Liquidated damages", "Penalty"],
+    gist: "A tyre seller agrees to pay £5 for every tyre it sells below the list price.",
+    principle: "A clause fixing a sum payable on breach is enforceable if it is a genuine pre-estimate of loss, but not if it is a penalty meant to deter breach.",
+    facts: "New Garage agreed with Dunlop not to sell tyres below list price, and to pay £5 for each tyre sold in breach. It sold some below the list price.",
+    held: "The £5 was liquidated damages and could be recovered. It was a genuine attempt to estimate loss that would be hard to calculate exactly.",
+    significance: "Lord Dunedin's tests were the main law for 100 years, until Cavendish v Makdessi replaced them with the \"legitimate interest\" test.",
+    links: ["cavendish-square-holding-bv-v-makdessi-2015"]
+  },
+  {
+    id: "lumley-v-wagner-1852", name: "Lumley v Wagner", cite: "(1852) 1 De GM & G 604", year: 1852, court: "Hist",
+    area: "contract", topic: "ct-remedies", sub: "cr-equitable", key: false,
+    tags: ["Injunction", "Negative stipulation"],
+    gist: "An opera singer agrees to sing only at one theatre, then agrees to sing at a rival.",
+    principle: "Where a contract contains a promise not to do something, the court may grant an injunction to enforce it, even if it would not order performance.",
+    facts: "Johanna Wagner agreed to sing at Lumley's theatre for three months and not to sing anywhere else during that time. She then agreed to sing at a rival theatre for more money.",
+    held: "An injunction was granted to stop her singing for the rival. The court would not force her to sing for Lumley.",
+    significance: "The origin of using injunctions to enforce negative promises in personal service contracts.",
+    links: []
+  },
+  {
+    id: "ryan-v-mutual-tontine-westminster-chambers-association-1893", name: "Ryan v Mutual Tontine Westminster Chambers Association", cite: "[1893] 1 Ch 116", year: 1893, court: "CA",
+    area: "contract", topic: "ct-remedies", sub: "cr-equitable", key: false,
+    tags: ["Specific performance refused", "Constant supervision"],
+    gist: "A tenant of a block of flats wants the landlord ordered to provide a full-time porter.",
+    principle: "Specific performance will not usually be ordered where the court would have to supervise performance over a long period.",
+    facts: "A lease promised that the landlord would employ a resident porter who would be constantly in attendance. The porter appointed often went off to work elsewhere.",
+    held: "Specific performance was refused, because the court could not supervise the performance. Damages were an adequate remedy.",
+    significance: "A standard bar to specific performance, later considered in Co-operative Insurance v Argyll Stores (1998).",
+    links: []
+  },
+  {
+    id: "warner-bros-pictures-inc-v-nelson-1937", name: "Warner Bros Pictures Inc v Nelson", cite: "[1937] 1 KB 209", year: 1937, court: "HC",
+    area: "contract", topic: "ct-remedies", sub: "cr-equitable", key: false,
+    tags: ["Injunction", "Personal services"],
+    gist: "Film star Bette Davis tries to work for another studio during her exclusive contract.",
+    principle: "An injunction to enforce a negative promise in a service contract may be granted if it does not in practice force the person to work.",
+    facts: "Bette Davis agreed to work only for Warner Bros and not to act for anyone else. She came to England to make films for another company.",
+    held: "An injunction was granted, limited to stopping her acting in films for others. She could still earn a living in other ways, so she was not forced to work for Warner Bros.",
+    significance: "Shows how courts enforce negative promises in service contracts. Contrast Page One Records v Britton, where an injunction was refused.",
+    links: ["lumley-v-wagner-1852"]
+  },
+  {
+    id: "page-one-records-ltd-v-britton-1968", name: "Page One Records Ltd v Britton", cite: "[1968] 1 WLR 157", year: 1968, court: "HC",
+    area: "contract", topic: "ct-remedies", sub: "cr-equitable", key: false,
+    tags: ["Injunction refused", "Personal services"],
+    gist: "A band's manager seeks an injunction stopping the band from using any other manager.",
+    principle: "An injunction will be refused if, in practice, it would force someone to carry on a personal services contract.",
+    facts: "The band The Troggs agreed to have Page One as their manager. They later wanted to replace it.",
+    held: "The injunction was refused. The band could not work without a manager, so an injunction would in practice force them to keep Page One.",
+    significance: "Shows the limit of the approach in Warner Bros v Nelson.",
+    links: ["warner-bros-pictures-inc-v-nelson-1937"]
   }
 );
