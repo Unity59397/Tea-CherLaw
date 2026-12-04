@@ -4,7 +4,7 @@ OCR A Level Law (H418) case revision site. A No-Tea Studio project. Built with *
 so search engines (and people without JavaScript) get real text, then the browser takes over ("hydration").
 
 ## How it works, in short
-- `data/*.js` hold the 392 cases (format in `SCHEMA.md`). `npm run data` turns them into JSON the app imports (`src/generated/`, never edit).
+- `data/*.js` hold the cases, one file per area (`legal-system.js`, `criminal.js`, `law-making.js`, `tort.js`, `nature-of-law.js`, `human-rights.js`, `contract.js`), ordered by sub-topic (format in `SCHEMA.md`). `npm run data` turns them into JSON the app imports (`src/generated/`, never edit).
 - Each page is a React component in `src/pages/`. `src/App.tsx` lists the routes (`/`, `/library`, `/revise`, `/saved`, `/shared`, `/privacy`,
   `/account`, `/teach`, `/class`, `/join`, `/cases/`, `/cases/<id>`).
 - `npm run build` renders every page to HTML on the server (`scripts/prerender.mjs`, 400+ files), including a real page for each case, a sitemap and `robots.txt`.
@@ -42,7 +42,7 @@ Everything in `dist/`, `dist-ssr/` and `src/generated/` is generated: never edit
     npm run check       # validate + build + check-site (titles, descriptions, canonicals, links, sitemap)
 
 - **New page:** add `src/pages/Yourpage.tsx` (draw a Shell until its data is ready), add a route in `src/App.tsx`, its search text in `src/lib/seo.ts`, and a link in `src/components/Layout.tsx`.
-- **New cases:** put them in a NEW file in `data/` (for example `data/tort-add-c.js`), copy the layout of an existing one, then run `npm run check`.
+- **New cases:** add them to the file for their area in `data/` (for example `data/tort.js`), next to the other cases on the same sub-topic, copying the layout of an existing case. Then run `npm run check`. Never rename an existing `id`, because share codes depend on it.
 - **Featured case timing on the home page:** `FEATURE_SECS` in `src/pages/Home.tsx`.
 - **Flashcards:** the card shows *What happened* in bold, larger type and *The rule* in plain type (`.fc-story` and `.fc-rule` in `src/styles/60-flashcard-feed.css` and `30-home.css`).
 

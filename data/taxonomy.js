@@ -1,5 +1,6 @@
 /* Tea-cher taxonomy: area > topic > sub-topic. Structure follows the OCR A Level Law (H418) specification.
-   Every case in data/*.js must use ids from this file. Sub-topic ids are globally unique. */
+   Every case in data/*.js must use ids from this file. Sub-topic ids are globally unique.
+   beyond: true marks a sub-topic that some courses teach but the OCR H418 specification (v1.4) does not name. The site labels it "Beyond the spec". */
 window.TC_TAXONOMY = [
   {
     id: 'legal-system', label: 'The Legal System', papers: ['Paper 1'],
@@ -158,8 +159,8 @@ window.TC_TAXONOMY = [
         { id: 'hrf-s6', label: 'HRA s6: public authorities' },
         { id: 'hrf-echr', label: 'ECtHR principles (margin of appreciation, proportionality)' } ] },
       { id: 'hr-art2-3', label: 'Articles 2 & 3: Life and Ill-treatment', subs: [
-        { id: 'a2-life', label: 'Article 2: right to life' },
-        { id: 'a3-inhuman', label: 'Article 3: torture and inhuman treatment' } ] },
+        { id: 'a2-life', label: 'Article 2: right to life', beyond: true },
+        { id: 'a3-inhuman', label: 'Article 3: torture and inhuman treatment', beyond: true } ] },
       { id: 'hr-art5', label: 'Article 5: Liberty & Security', subs: [
         { id: 'a5-detention', label: 'Detention and deprivation of liberty' },
         { id: 'a5-arrest', label: 'Lawful arrest and reasons' } ] },
@@ -215,7 +216,7 @@ window.TC_TAXONOMY = [
         { id: 'vt-misrep', label: 'Misrepresentation' },
         { id: 'vt-misrep-remedies', label: 'Misrepresentation: remedies and bars' },
         { id: 'vt-duress', label: 'Economic duress' },
-        { id: 'vt-undue', label: 'Undue influence' } ] },
+        { id: 'vt-undue', label: 'Undue influence', beyond: true } ] },
       { id: 'ct-discharge', label: 'Discharge', subs: [
         { id: 'dc-performance', label: 'Performance' },
         { id: 'dc-frustration', label: 'Frustration' },

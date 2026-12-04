@@ -58,11 +58,11 @@ window.TC_CASES.push(
 4. Say plainly when a case has been overruled, reversed, distinguished, limited or replaced by statute, and name what replaced it.
 5. British English. Plain, direct language that a 17-year-old can follow. No emoji. No filler such as "it is worth noting".
 6. State what the law is, not marketing. Avoid the em-dash as a stylistic aside.
-7. Stay inside the OCR H418 specification content (see the topic list in `data/taxonomy.js`). Do not add topics the spec does not cover.
+7. Stay inside the OCR H418 specification content (see the topic list in `data/taxonomy.js`). Do not add topics the spec does not cover. A few sub-topics that teachers commonly use but the spec does not name are marked `beyond: true` in the taxonomy; the site labels them "Beyond spec".
 8. A case belongs to exactly one fork/area. Do not write cases that another area has been assigned (see your brief). Use `links` to point at them instead.
 9. Do not copy text from textbooks or websites. Write your own wording.
 10. Keep to the word limits. Short and correct beats long and risky.
 
 ## Validation
 
-`node tools/validate.js data/<your-file>.js` checks the schema (taxonomy ids, word counts, required fields, duplicate ids). Fix every ERROR. Fix WARNINGs about word counts where practical. Unknown `links` are warnings only until all files exist.
+`node tools/validate.js data/<your-file>.js` checks the schema (taxonomy ids, word counts, required fields, duplicate ids). Fix every ERROR. Fix WARNINGs about word counts where practical. `npm run validate` runs it on every file with `--strict-links`, so unknown `links` are errors.

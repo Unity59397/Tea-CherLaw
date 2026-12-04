@@ -99,3 +99,5 @@
   .feat .fc-story { font-size: 1.0625rem; line-height: 1.4; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
   .feat .fc-rule { font-size: .9375rem; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 }
+/* seven areas sit better as 4 + 3 than 5 + 2 on wide screens */
+@media (min-width: 1000px) { .areas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
