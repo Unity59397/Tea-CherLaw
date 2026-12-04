@@ -6,10 +6,10 @@ window.TC_CASES.push(
     id: "halsey-v-milton-keynes-general-nhs-trust-2004", name: "Halsey v Milton Keynes General NHS Trust", cite: "[2004] EWCA Civ 576", year: 2004, court: "CA",
     area: "legal-system", topic: "ls-civil", sub: "ls-adr", key: true,
     tags: ["ADR", "Costs", "Mediation"],
-    gist: "A family loses a claim after a hospital refuses mediation, and the winners are denied some costs because they did not try to settle.",
+    gist: "A widow loses a negligence claim against a hospital that had refused her offers to mediate, and she argues that the hospital should not get its costs.",
     principle: "Courts cannot force parties into mediation, but an unreasonable refusal to try ADR can be penalised in costs.",
-    facts: "The claimant lost a clinical negligence claim after the hospital refused mediation. The question was whether the winning party should still get its costs given its refusal.",
-    held: "The Court of Appeal said compelling ADR could breach Article 6. A party who unreasonably refuses ADR can lose costs, and Dyson LJ set out factors such as the nature of the dispute, merits, other settlement attempts, cost and delay.",
+    facts: "Mrs Halsey's husband died in hospital and she sued the trust for clinical negligence. Before trial she offered mediation several times, and the trust refused because it believed the claim was weak. The trust won, and the question was whether its refusal to mediate should cost it its legal costs.",
+    held: "The Court of Appeal said that forcing unwilling parties into ADR might breach Article 6. A party who unreasonably refuses ADR can be penalised in costs, but the trust had not acted unreasonably because it had good reason to think it would win. Dyson LJ set out factors including the nature of the dispute, the merits, other settlement attempts, cost and delay.",
     significance: "The key case on ADR and costs. The principle that courts cannot order ADR was later qualified in Churchill v Merthyr Tydfil CBC (2023).",
     links: ["churchill-v-merthyr-tydfil-cbc-2023"]
   },
@@ -38,12 +38,12 @@ window.TC_CASES.push(
   {
     id: "churchill-v-merthyr-tydfil-cbc-2023", name: "Churchill v Merthyr Tydfil CBC", cite: "[2023] EWCA Civ 1416", year: 2023, court: "CA",
     area: "legal-system", topic: "ls-civil", sub: "ls-adr", key: false,
-    tags: ["ADR", "Overruled", "Post-Halsey"],
+    tags: ["ADR", "Court-ordered ADR", "Japanese knotweed"],
     gist: "A neighbour sues a council over Japanese knotweed and the council refuses to join any form of ADR before trial.",
     principle: "The court can stay proceedings or order the parties to engage in non-court-based dispute resolution if proportionate.",
     facts: "Mr Churchill claimed in nuisance over Japanese knotweed spreading from council land. The council argued he should first use its complaints procedure. The question was whether a court could order or require ADR.",
     held: "The Court of Appeal held that Halsey did not bind it on this point. A court may order or stay the case for ADR, so long as that does not impair the right of access to the court and is proportionate.",
-    significance: "A major shift away from Halsey. Cited in evaluations of ADR and in the Civil Procedure Rules amendments that followed.",
+    significance: "A major shift away from Halsey, whose comments on compulsion were obiter. The Civil Procedure Rules were changed in October 2024 to say that courts may order parties to use ADR. Useful when evaluating ADR and whether it should be compulsory.",
     links: ["halsey-v-milton-keynes-general-nhs-trust-2004"]
   },
   {
@@ -52,9 +52,9 @@ window.TC_CASES.push(
     tags: ["Civil Procedure Rules", "Relief from sanctions", "Jackson reforms", "Compliance"],
     gist: "A claimant's solicitors miss a court deadline by a short but real margin, and the claimant asks the court to excuse the failure so the claim can carry on.",
     principle: "Court rules and deadlines must be complied with, and relief from a sanction for a breach will rarely be granted.",
-    facts: "In a claim against a newspaper publisher, the claimant's solicitors missed a court deadline. The defendant said the breach triggered a sanction. The claimant applied for relief from the sanction.",
-    held: "The Court of Appeal held that the rules must be enforced firmly after the Jackson civil costs reforms. Relief from sanctions should be given only in rare circumstances, and a short delay did not justify excusing the breach. The Court's approach made it much harder for parties to escape sanctions for non-compliance.",
-    significance: "Key case on CPR 3.9 and the enforcement of case management. It was criticised for making justice harsh, and it was modified by Denton v TH White (2014), which introduced a more flexible three-stage test. Students should use Mitchell and Denton together when discussing access to justice and efficiency.",
+    facts: "Andrew Mitchell MP sued the publisher of The Sun for libel over the 'Plebgate' story. His solicitors filed his costs budget late, so under the rules his recoverable costs were limited to court fees. He applied for relief from that sanction.",
+    held: "The Court of Appeal refused relief. After the Jackson reforms, rules and court orders must be enforced firmly. Relief should usually be given only for a trivial breach or a good reason, and neither applied.",
+    significance: "The key case on strict enforcement under CPR 3.9. It was criticised as harsh and led to satellite disputes, and was explained and softened by Denton v TH White (2014). Use the two cases together when weighing efficiency against access to justice.",
     links: ["denton-v-th-white-2014"]
   },
   {
@@ -64,8 +64,8 @@ window.TC_CASES.push(
     gist: "Three separate civil cases are heard together, in each of which a party missed a court deadline and asked the court to excuse the breach and let the case continue.",
     principle: "Courts should decide applications for relief from sanctions using a three-stage test: assess the seriousness of the breach, consider why it happened, then weigh all the circumstances.",
     facts: "Three appeals were heard together, and in each a party had failed to comply with a rule, order or deadline. Each asked for relief from the sanction. The Court of Appeal had to decide how to apply the approach in Mitchell v News Group Newspapers (2013) to these cases, and whether the courts had been too strict.",
-    held: "The Court of Appeal held that the court should first assess how serious and significant the failure was, then consider why it happened, and then weigh all the circumstances. These include the need to enforce compliance with rules and the need for litigation to be efficient and proportionate. The Court modified the approach in Mitchell and allowed the appeals.",
-    significance: "Central to CPR 3.9 and to the balance between efficient justice and access to justice. It is used in essays on whether the civil courts are too strict or too lenient. It refined rather than overruled Mitchell, so students should explain the change in approach rather than say the earlier case was overruled.",
+    held: "The Court of Appeal set out three stages: first, how serious or significant the breach was; second, why it happened; third, all the circumstances, including the need for efficient litigation and for compliance with rules. It said Mitchell had been misunderstood and applied too harshly.",
+    significance: "Central to CPR 3.9 and to the balance between efficient justice and access to justice. It refined Mitchell rather than overruling it. Used in essays on whether the civil courts are too strict.",
     links: ["mitchell-v-news-group-newspapers-ltd-2013"]
   },
   {
@@ -86,8 +86,8 @@ window.TC_CASES.push(
     gist: "A senior civil servant leaks government papers about a warship sunk during a war, and is charged under official secrets law, with a jury deciding the case.",
     principle: "A jury can acquit a defendant even where the judge's directions point towards guilt, so the jury acts as a check on the state.",
     facts: "Clive Ponting, a senior civil servant at the Ministry of Defence, leaked documents to an MP about the sinking of the Argentine cruiser General Belgrano during the Falklands War. The documents suggested that ministers had misled Parliament. He was charged under section 2 of the Official Secrets Act 1911.",
-    held: "The trial judge told the jury that the public interest was not a defence to the charge and that they had to convict if the disclosure was proven. The jury acquitted Ponting. The verdict is an example of a jury reaching its own view of justice, despite the judge's directions.",
-    significance: "Used in essays on the role of juries as a check on government and on the limits of judicial direction. The Official Secrets Act 1989 replaced section 2 of the 1911 Act, partly because the old law was criticised as too broad. Students should check the exact directions given before citing them in detail.",
+    held: "McCowan J directed the jury that 'the interests of the State' meant the policies of the government of the day, which left Ponting with almost no defence. The jury acquitted him anyway.",
+    significance: "The classic example of jury equity: a jury acquitting according to conscience against the direction of the law. Used in essays on juries as a check on the state. The Official Secrets Act 1989 later replaced s2 of the 1911 Act.",
     links: ["r-v-gough-1993"]
   },
   {
@@ -98,7 +98,7 @@ window.TC_CASES.push(
     principle: "Section 8 of the Contempt of Court Act 1981 and the common law forbid the courts from investigating the deliberations of a jury, and this does not breach Article 6.",
     facts: "In Mirza's case a juror wrote to the judge after the trial to say that the jury had been prejudiced against the defendant, a Pakistani man. In Connor and Rollock, there were also complaints about how the jury had behaved in the jury room.",
     held: "By a majority the House of Lords held that the courts could not look into jury deliberations. The secrecy rule protected the jury system, and other safeguards, such as the judge's directions, meant that the trial was fair under Article 6.",
-    significance: "The key case on jury secrecy. It was compared in R v Young (1995) and Attorney General v Dallas (2012) on the problems of juror misconduct.",
+    significance: "The key case on jury secrecy. Contrast R v Young (1995), where misconduct outside the jury room could be investigated. Since 2015, s20D Juries Act 1974 sets out the rule on disclosing deliberations.",
     links: ["r-v-young-1995", "attorney-general-v-dallas-2012"]
   },
   {
@@ -116,7 +116,7 @@ window.TC_CASES.push(
     id: "r-v-gough-1993", name: "R v Gough", cite: "[1993] AC 646", year: 1993, court: "HL",
     area: "legal-system", topic: "ls-criminal", sub: "ls-juries", key: false,
     tags: ["Bias", "Juror", "Real danger"],
-    gist: "After a trial, it emerges that one of the jurors lived near the defendant's brother, and the defendant says that this makes the verdict unsafe.",
+    gist: "After a trial, it emerges that one of the jurors lived next door to the defendant's brother, and the defendant says the verdict is unsafe.",
     principle: "The court looks at the circumstances for itself, and asks whether there was a real danger of bias. Later cases changed this to a real possibility.",
     facts: "Gough was convicted of conspiracy to rob. Afterwards it emerged that one of the jurors lived near the defendant's brother. Gough said that the juror might have been biased and that his conviction should be quashed.",
     held: "The House of Lords held that there was no real danger of bias on the facts. It said that the same test applied to all decision-makers, and that the court should decide for itself on the evidence, without reference to what the public might suspect.",
@@ -153,7 +153,7 @@ window.TC_CASES.push(
     principle: "A trial can take place without a jury under s44 Criminal Justice Act 2003 where there is a real and present danger of jury tampering that cannot be dealt with by other measures.",
     facts: "The defendants faced a serious criminal trial. The prosecution applied under s44 of the Criminal Justice Act 2003 for a trial without a jury because of the risk of jury tampering, and the judge made the order.",
     held: "The Court of Appeal upheld the order. There was a real and present danger of jury tampering, and the protective measures that could be used with a jury, such as jury protection, would not be enough to prevent it. A judge-only trial was necessary in the interests of justice.",
-    significance: "A rare departure from trial by jury and a key example of the exceptions to it. It shows that the right to a jury trial for serious offences is not absolute. Useful when evaluating the role of the jury.",
+    significance: "The first serious criminal trial in England without a jury for around 400 years, arising from the Heathrow warehouse robbery. It shows that jury trial is not an absolute right. Useful when evaluating juries and jury nobbling.",
     links: ["r-v-mirza-2004"]
   },
   {
@@ -204,7 +204,7 @@ window.TC_CASES.push(
     id: "porter-v-magill-2001", name: "Porter v Magill", cite: "[2001] UKHL 67", year: 2001, court: "HL",
     area: "legal-system", topic: "ls-personnel", sub: "ls-independence", key: true,
     tags: ["Bias", "Fair-minded observer", "Public authority"],
-    gist: "Westminster councillors say that the district auditor who found them guilty of misconduct in a \"homes for votes\" scandal was biased against them.",
+    gist: "Westminster councillors held responsible for a 'homes for votes' policy say the auditor who judged them was biased.",
     principle: "The test for apparent bias is whether a fair-minded and informed observer, having considered the facts, would conclude that there is a real possibility that the tribunal was biased.",
     facts: "The district auditor, Mr Magill, found Dame Shirley Porter and other Westminster councillors guilty of wilful misconduct for a policy of selling council homes in marginal wards to win votes. They argued that he was biased because he had made a statement before his final decision.",
     held: "The House of Lords held that he was not biased. A fair-minded and informed observer would not have thought there was a real possibility of bias, and the earlier statement did not show a closed mind.",
@@ -223,14 +223,14 @@ window.TC_CASES.push(
     links: ["ex-p-pinochet-ugarte-no-2-1999", "porter-v-magill-2001", "r-v-gough-1993"]
   },
   {
-    id: "mcgonnell-v-united-kingdom-2000", name: "McGonnell v United Kingdom", cite: "", year: 2000, court: "ECtHR",
+    id: "mcgonnell-v-united-kingdom-2000", name: "McGonnell v United Kingdom", cite: "(2000) 30 EHRR 289", year: 2000, court: "ECtHR",
     area: "legal-system", topic: "ls-personnel", sub: "ls-independence", key: false,
     tags: ["Impartiality", "Article 6", "Bias", "Dual roles"],
     gist: "A planning appeal is heard by a judge who also presided over the island's legislature, which had approved the planning plan at the centre of the dispute.",
     principle: "A judge who has a close connection with the body whose decision is being reviewed may lack the impartiality required by Article 6, so that the right to a fair hearing is breached.",
     facts: "Mr McGonnell wanted to build on land in Guernsey. The planning decision had to follow a development plan approved by the States of Guernsey, the island's legislature. The Bailiff, who presided over the States and also sat as a judge in the Royal Court, took part in hearing the appeal against the planning decision.",
     held: "The European Court of Human Rights held that Article 6(1) was breached. The Bailiff's dual role meant that the court hearing the appeal was not independent and impartial, given his involvement in the States, which had approved the plan. The Court was concerned with the appearance as well as the reality of bias.",
-    significance: "Illustrates the requirement of judicial independence and impartiality and the difference between actual and apparent bias. Compare the domestic tests in Locabail (UK) Ltd v Bayfield Properties (2000) and Porter v Magill (2001), and the House of Lords' approach in Pinochet (No 2) where a judge's connection with a party led to the decision being set aside.",
+    significance: "Shows that Article 6 is concerned with the appearance of independence as well as actual bias, and supports the separation of powers. It was part of the background to the Constitutional Reform Act 2005, which separated the judiciary from the legislature in the UK.",
     links: ["locabail-uk-ltd-v-bayfield-properties-ltd-2000", "porter-v-magill-2001", "ex-p-pinochet-ugarte-no-2-1999"]
   },
   {
@@ -258,7 +258,7 @@ window.TC_CASES.push(
   {
     id: "hall-v-simons-2000", name: "Hall v Simons", cite: "[2002] 1 AC 615", year: 2000, court: "HL",
     area: "legal-system", topic: "ls-personnel", sub: "ls-profession", key: false,
-    tags: ["Barristers", "Advocates' immunity", "Overruled"],
+    tags: ["Barristers", "Advocates' immunity", "Practice Statement 1966", "Departing from precedent"],
     gist: "Clients sue their solicitors for negligence over conduct of litigation and argue that lawyers should not enjoy immunity.",
     principle: "Advocates no longer have immunity from negligence claims for conduct of a case in court.",
     facts: "Three sets of claimants alleged their solicitors had negligently handled earlier proceedings. The solicitors relied on advocates' immunity from Rondel v Worsley.",

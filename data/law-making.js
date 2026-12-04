@@ -17,11 +17,11 @@ window.TC_CASES.push(
     id: "thoburn-v-sunderland-city-council-2002", name: "Thoburn v Sunderland City Council", cite: "[2003] QB 151", year: 2002, court: "DC",
     area: "law-making", topic: "lm-parliament", sub: "lmp-sovereignty", key: true,
     tags: ["Constitutional statutes", "Implied repeal", "Parliamentary sovereignty"],
-    gist: "A trader is prosecuted for selling goods by imperial measures, and argues that a later statute could not have impliedly repealed an earlier constitutional statute.",
+    gist: "A greengrocer convicted of selling bananas by the pound argues that the metric rules he broke were invalid because a later Act had impliedly repealed the law they were made under.",
     principle: "Some statutes are constitutional and can be repealed only by express words, not by a later statute that is merely inconsistent with them.",
-    facts: "Thoburn, a greengrocer in Sunderland, was prosecuted for selling goods by imperial measures rather than metric units. He argued that the European Communities Act 1972, which had a role in the metrication rules, had not been impliedly repealed by the later measures and that he was entitled to rely on it.",
-    held: "The Divisional Court, led by Laws LJ, said that some statutes, such as the European Communities Act 1972, are constitutional statutes. They are protected against implied repeal, so a later Act would need express words or clear intention to change them. The argument that the later measures impliedly repealed the 1972 Act failed.",
-    significance: "Introduced the idea of constitutional statutes, which is relevant to the traditional doctrine of parliamentary sovereignty and the question of whether Parliament can bind its successors. It is used heavily in essays on Brexit, and is discussed in the Miller cases. Critics say it creates a hierarchy of statutes that the doctrine of sovereignty does not allow.",
+    facts: "Steve Thoburn, one of the 'metric martyrs', sold fruit by imperial weights. The metric rules he broke were made under s2(2) European Communities Act 1972. He argued that the Weights and Measures Act 1985, which still allowed imperial measures, had impliedly repealed the 1972 Act to that extent, so the metric rules were invalid.",
+    held: "The Divisional Court dismissed his appeal. Laws LJ said there is a class of 'constitutional statutes', such as Magna Carta, the Human Rights Act 1998 and the European Communities Act 1972, which cannot be impliedly repealed. Only express words or unavoidably clear words in a later Act can repeal them.",
+    significance: "Introduced the idea of constitutional statutes, which qualifies the traditional rule that a later Act always impliedly repeals an earlier one. Critics say it creates a hierarchy of statutes that Dicey's theory of sovereignty does not allow. It was discussed in the Miller litigation.",
     links: ["r-miller-v-secretary-of-state-for-exiting-the-eu-2017", "r-miller-v-the-prime-minister-cherry-v-advocate-general-for-scotland-2019", "r-jackson-v-attorney-general-2005", "pickin-v-british-railways-board-1974"]
   },
   {
@@ -69,13 +69,13 @@ window.TC_CASES.push(
     links: ["r-miller-v-secretary-of-state-for-exiting-the-eu-2017", "r-evans-v-attorney-general-2015"]
   },
   {
-    id: "agricultural-horticultural-and-forestry-industry-training-board-v-aylesbury-mushrooms-ltd-1972", name: "Agricultural, Horticultural and Forestry Industry Training Board v Aylesbury Mushrooms Ltd", cite: "[1972] 1 WLR 190", year: 1972, court: "DC",
+    id: "agricultural-horticultural-and-forestry-industry-training-board-v-aylesbury-mushrooms-ltd-1972", name: "Agricultural, Horticultural and Forestry Industry Training Board v Aylesbury Mushrooms Ltd", cite: "[1972] 1 WLR 190", year: 1972, court: "HC",
     area: "law-making", topic: "lm-delegated", sub: "dl-procedural", key: true,
     tags: ["Consultation", "Procedural ultra vires"],
     gist: "A mushroom grower is told to pay a training levy under a ministerial order, and says the minister did not consult its trade association before making it.",
     principle: "If the enabling Act requires consultation, failure to consult the organisations it names makes the delegated legislation invalid for procedural ultra vires.",
-    facts: "The Industrial Training Act 1964 required the minister to consult organisations that represented substantial numbers of those affected before making an order. The Mushroom Growers' Association was not consulted before an order covering mushroom farms was made.",
-    held: "The Divisional Court held that the consultation requirement was mandatory, not just advisory. The order was invalid as it applied to the mushroom growers, who could not be made to pay the levy.",
+    facts: "The Industrial Training Act 1964 required the minister to consult organisations representing substantial numbers of employers before making an order. The minister wrote to the Mushroom Growers' Association, but the letter never arrived, so the Association was never actually consulted.",
+    held: "Donaldson J in the High Court held that consultation was mandatory and had not taken place. The order was valid for those who had been consulted, but invalid as it applied to mushroom growers, who could not be made to pay the levy.",
     significance: "The standard example of procedural ultra vires. It shows that the courts check that the procedure in the parent Act was followed.",
     links: ["r-v-secretary-of-state-for-social-security-ex-p-jcwi-1996"]
   },
@@ -251,7 +251,7 @@ window.TC_CASES.push(
     gist: "After a man dies, his same-sex partner is told he has no right to take over the tenancy because he was not living “as his wife or husband”.",
     principle: "Section 3 of the Human Rights Act 1998 requires courts to read legislation in a way that is compatible with Convention rights where possible, even if that means departing from the ordinary meaning.",
     facts: "Mr Godin-Mendoza lived with his partner, Mr Wallwyn-James, in a flat for many years. After his partner's death the landlord sought to end the tenancy, because the Rent Act 1977 allowed a survivor to take over if living with the tenant “as his or her wife or husband”.",
-    held: "The House of Lords held that the words could be read to include same-sex partners, so that the Act was compatible with Article 14 with Article 8. Section 3 is a strong tool, but it cannot be used to go against a fundamental feature of the Act.",
+    held: "The House of Lords held that the words could be read as 'as if they were his or her wife or husband', so they covered same-sex partners and were compatible with Article 14 taken with Article 8. Section 3 is a strong power, but it cannot be used to go against the grain or a fundamental feature of the Act.",
     significance: "The leading authority on s3 HRA. It is cited when discussing how the Act affects interpretation and the role of the judges.",
     links: ["r-v-a-no-2-2001"]
   },
@@ -274,7 +274,7 @@ window.TC_CASES.push(
     principle: "Section 3 HRA can require a court to read words into a statute to protect the right to a fair trial.",
     facts: "Section 41 of the Youth Justice and Criminal Evidence Act 1999 restricted evidence about a complainant's past sexual behaviour. A defendant said it prevented him from putting forward a relevant defence, so it breached the right to a fair trial under Article 6.",
     held: "The House of Lords held that, using s3, the restrictions should be read subject to an implied provision allowing evidence needed for a fair trial. A declaration of incompatibility was therefore not needed.",
-    significance: "An early example of a very wide use of s3, which was later more restrained in Ghaidan v Godin-Mendoza.",
+    significance: "An early and very bold use of s3, close to rewriting the statute. Ghaidan v Godin-Mendoza later confirmed that s3 is strong but set its limit: it cannot be used against the grain of an Act. Useful when discussing whether s3 gives judges too much power.",
     links: ["ghaidan-v-godin-mendoza-2004"]
   },
   {
@@ -292,9 +292,9 @@ window.TC_CASES.push(
     id: "london-street-tramways-co-ltd-v-london-county-council-1898", name: "London Street Tramways Co Ltd v London County Council", cite: "[1898] AC 375", year: 1898, court: "HL",
     area: "law-making", topic: "lm-precedent", sub: "jp-hierarchy", key: false,
     tags: ["Binding precedent", "Superseded by Practice Statement", "Practice Statement 1966"],
-    gist: "A tramway company asks the House of Lords to depart from one of its own earlier decisions, and Lord Halsbury says that it cannot.",
-    principle: "A decision of the House of Lords on a point of law bound the House itself in later cases, and a mistake had to be put right by Parliament.",
-    facts: "The company, in a dispute with the council, asked the House of Lords to depart from one of its own earlier decisions, saying that the earlier ruling was wrong. The question was whether the House could revisit its own decisions.",
+    gist: "A tramway company argues that an earlier House of Lords decision against it was wrong and asks the House to reconsider it.",
+    principle: "The House of Lords was bound by its own earlier decisions, so a mistaken decision could only be put right by Parliament.",
+    facts: "The company was in a dispute with the council and asked the House of Lords to depart from one of the House's own earlier decisions, arguing that it was wrong. The question was whether the House could ever revisit its own decisions.",
     held: "The House of Lords held that it was bound by its previous decisions. Lord Halsbury said that this brought certainty, and that any inconvenience from a wrong decision was less than the uncertainty if cases could be reopened.",
     significance: "Set the rule that the House of Lords was bound by its own decisions until the Practice Statement of 1966. The Supreme Court now follows the Practice Statement.",
     links: ["young-v-bristol-aeroplane-co-ltd-1944", "r-v-r-1991"]
@@ -329,7 +329,7 @@ window.TC_CASES.push(
     principle: "The House of Lords held that there was no attempt to handle stolen goods if the goods were not in fact stolen. This was later overruled.",
     facts: "Mrs Ryan bought a video recorder, believing it to be stolen. It turned out that it was not stolen. She admitted this to the police and was charged with attempting to handle stolen goods.",
     held: "The House of Lords quashed her conviction. It held that she could not be guilty of attempt where it was impossible to commit the full offence.",
-    significance: "Overruled by R v Shivpuri (1986) less than eighteen months later, using the 1966 Practice Statement. A well-known example of the House of Lords overruling its own decision.",
+    significance: "Overruled by R v Shivpuri (1986) only a year later, using the 1966 Practice Statement. A well-known example of the House of Lords correcting its own recent mistake.",
     links: ["r-v-shivpuri-1986"]
   },
   {
@@ -417,7 +417,7 @@ window.TC_CASES.push(
     principle: "A directive can be relied on against a body that is an emanation of the state, meaning a body under state control with special powers beyond the normal rules between individuals.",
     facts: "Ms Foster worked for British Gas, which had a retirement age of 60 for women and 65 for men. She was required to retire at 60 and argued that this was sex discrimination contrary to the EU Equal Treatment Directive, which the UK had not properly implemented. The question was whether British Gas was an emanation of the state, so that the directive could be enforced against it.",
     held: "The Court of Justice held that a directive can have direct effect against a body that is an emanation of the state, whatever its legal form, if it provides a public service under state control and has special powers beyond those of ordinary private employers. It was for the national court to decide whether British Gas had those features.",
-    significance: "Key case on vertical direct effect and the meaning of emanation of the state. Because directives cannot be enforced horizontally against private employers, the narrow definition encouraged the creation of state liability in Francovich v Italy (1991). Students should be able to explain why the distinction matters for equality claims.",
+    significance: "Gives the test for an 'emanation of the state', so it decides who can be sued on an unimplemented directive. Because directives cannot be enforced against private employers, workers in the private sector need indirect effect (Marleasing) or state liability (Francovich).",
     links: ["francovich-and-bonifaci-v-italy-1991", "marshall-v-southampton-and-south-west-hampshire-area-health-authority-1986", "van-gend-en-loos-v-nederlandse-administratie-der-belastingen-1963"]
   },
   {
@@ -428,7 +428,7 @@ window.TC_CASES.push(
     principle: "A national court must interpret domestic law, so far as possible, in line with the wording and purpose of a directive, even where the dispute is between private parties.",
     facts: "Marleasing and La Comercial were both Spanish companies in a dispute over the validity of La Comercial's formation. The Spanish Civil Code allowed a company to be declared void on grounds not listed in the EU First Company Law Directive. The national court asked whether it had to interpret the Civil Code in line with the directive.",
     held: "The Court of Justice held that the national court must interpret domestic law as far as possible in the light of the directive, even in a dispute between private parties. The national court could not use the Civil Code to add a ground of nullity that the directive did not allow.",
-    significance: "Establishes the duty of consistent (indirect) interpretation, which applies horizontally between private parties, unlike direct effect of directives, which is limited to vertical claims against the state. The duty has limits: it cannot be used to impose criminal liability or contradict clear domestic wording. Its status in English law after Brexit has changed because of the EU (Withdrawal) Act 2018 and later reforms.",
+    significance: "Establishes indirect effect: the duty of consistent interpretation, which works even between private parties, unlike the direct effect of directives. It cannot be used to impose criminal liability or to contradict clear national wording.",
     links: ["pickstone-v-freemans-plc-1988", "marshall-v-southampton-and-south-west-hampshire-area-health-authority-1986", "van-gend-en-loos-v-nederlandse-administratie-der-belastingen-1963"]
   },
   {

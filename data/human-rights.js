@@ -10,8 +10,8 @@ window.TC_CASES.push(
     principle: "A court can declare primary legislation incompatible with Convention rights, and indefinite detention of only foreign suspects was disproportionate and discriminatory.",
     facts: "Section 23 of the Anti-terrorism, Crime and Security Act 2001 allowed the detention without trial of foreign nationals suspected of terrorism who could not be deported. The government derogated from Article 5. Nine detainees challenged the law.",
     held: "The House of Lords held by 8 to 1 that the derogation was not justified and that s23 was incompatible with Articles 5 and 14. It was disproportionate and discriminated on the grounds of nationality. It made a declaration of incompatibility under s4 HRA.",
-    significance: "A key example of s4 declarations. Parliament responded by replacing the provisions with control orders, which shows how the HRA works in a system of parliamentary sovereignty.",
-    links: []
+    significance: "A key example of a s4 declaration. Parliament was not forced to act but chose to, replacing indefinite detention with control orders in the Prevention of Terrorism Act 2005. This shows how the HRA protects rights while keeping parliamentary sovereignty.",
+    links: ["ghaidan-v-godin-mendoza-2004"]
   },
   {
     id: "aston-cantlow-parochial-church-council-v-wallbank-2003", name: "Aston Cantlow and Wilmcote with Billesley Parochial Church Council v Wallbank", cite: "[2003] UKHL 37", year: 2003, court: "HL",
@@ -72,7 +72,7 @@ window.TC_CASES.push(
     id: "redmond-bate-v-dpp-1999", name: "Redmond-Bate v DPP", cite: "(1999) 163 JP 789", year: 1999, court: "DC",
     area: "human-rights", topic: "hr-art10-11", sub: "a10-expression", key: true,
     tags: ["Free speech", "Police", "Street preaching"],
-    gist: "Three women preach from the steps of a cathedral, and a hostile crowd gathers, and the police arrest one of them to avoid a disturbance.",
+    gist: "Three women preach from the steps of a cathedral. A hostile crowd gathers, and a police officer arrests one of the women to prevent trouble.",
     principle: "Free speech includes the irritating, the contentious and the offensive, and police cannot arrest a speaker because of a threat of violence from others unless the speaker is provoking it.",
     facts: "Three Christian women preached on the steps of Wakefield Cathedral. A crowd of about 100 gathered, some of them hostile. A police officer feared that violence would occur and asked them to stop. One refused and was arrested for obstructing a police officer.",
     held: "The Divisional Court quashed the conviction. Sedley LJ said that free speech includes not only the inoffensive but the irritating, contentious, eccentric and heretical. The women were not provoking violence, so the police should have dealt with the hostile crowd.",
@@ -87,7 +87,7 @@ window.TC_CASES.push(
     principle: "Where protesters rely on Articles 10 and 11, a court must decide whether a conviction for obstructing the highway would be a proportionate interference with those rights.",
     facts: "In 2017 Ziegler and others blocked the road to the DSEI arms fair in London by lying on the road and using lock-on devices. They were charged with wilfully obstructing the highway. A district judge acquitted them, but the Divisional Court overturned this.",
     held: "The Supreme Court restored the acquittals. The “lawful excuse” in the Highways Act 1980 must be read in light of Articles 10 and 11, so a court has to make a fact-sensitive proportionality assessment. The district judge was entitled to find that convicting them would be disproportionate.",
-    significance: "A leading modern case on protest and the highways. The court said that deliberate disruption does not remove protection but is relevant to weight.",
+    significance: "A leading modern protest case: deliberate disruption does not remove Article 10 and 11 protection but affects the weight it gets. Its reach was limited by Attorney General's Reference (No 1 of 2022), which held that proportionality is not an issue for criminal damage that is more than minor.",
     links: ["redmond-bate-v-dpp-1999"]
   },
   {
@@ -98,7 +98,7 @@ window.TC_CASES.push(
     principle: "A breach of the peace occurs when harm is actually done or is likely to be done to a person or their property, or a person is put in fear of being harmed.",
     facts: "Howell was drunk and was swearing and shouting in the street at around 2 am, in front of a crowd of about 30 or 40 young people. Police told him to be quiet. When he did not, they arrested him for breach of the peace and he assaulted an officer.",
     held: "The Court of Appeal held that the arrest was lawful. A breach of the peace is committed where harm is done or is likely to be done to a person or in their presence to property, or where a person is in fear of harm. A constable can arrest anyone who commits one, or who is about to.",
-    significance: "The standard definition of breach of the peace. It has been used often and was reviewed in the case of Austin and in Redmond-Bate.",
+    significance: "Still the standard definition of breach of the peace, applied in later protest cases such as Redmond-Bate v DPP. Breach of the peace is not a crime in itself, but police can arrest to stop one.",
     links: ["redmond-bate-v-dpp-1999"]
   },
   {
@@ -109,7 +109,7 @@ window.TC_CASES.push(
     principle: "The word \"insulting\" in the Public Order Act has its ordinary meaning, and whether behaviour is insulting is a question of fact.",
     facts: "In 1970 Brutus ran onto court 2 at Wimbledon during a match with South African players and blew a whistle and threw leaflets. He was charged with using insulting behaviour under s5 Public Order Act 1936. The magistrates dismissed the case.",
     held: "The House of Lords held that the behaviour was not insulting. The word has its ordinary meaning and does not need to be given a special legal definition. Conduct can be annoying without being insulting.",
-    significance: "A key authority on the meaning of insulting in public order law, and on the freedom to protest. The Public Order Act 1986 replaced s5 of the 1936 Act, and 'insulting' remains in the modern offences.",
+    significance: "A key authority on the ordinary meaning of words and on the freedom to protest. The Public Order Act 1986 replaced the 1936 Act. 'Insulting' still appears in ss4 and 4A of the 1986 Act, but was removed from s5 in 2013.",
     links: ["r-v-howell-1981", "redmond-bate-v-dpp-1999"]
   },
   {
@@ -120,7 +120,7 @@ window.TC_CASES.push(
     principle: "Stop and search powers without reasonable suspicion, with insufficient safeguards, are not \"in accordance with the law\" and breach Article 8.",
     facts: "Gillan, a student, and Quinton, a journalist, were stopped near the ExCeL centre in London, where an arms fair was held. Police used s44 of the Terrorism Act 2000, which allowed searches without reasonable suspicion in designated areas. They said this breached their rights.",
     held: "The European Court of Human Rights held that there was a breach of Article 8. The power was too wide and was not subject to enough legal safeguards against abuse, and so was arbitrary.",
-    significance: "Led to the repeal of s44 and its replacement with a narrower power. It is a major case on stop and search and privacy.",
+    significance: "Led to the repeal of s44 by the Protection of Freedoms Act 2012, which replaced it with a narrower power (s47A). A major case on stop and search and privacy; compare the ordinary PACE power, which needs reasonable suspicion.",
     links: ["malone-v-united-kingdom-1984"]
   },
   {
@@ -130,7 +130,7 @@ window.TC_CASES.push(
     gist: "Police arrest a man on suspicion of stealing, but they choose to say that it is under a Liverpool Act, because it lets them arrest without a warrant.",
     principle: "A person arrested must be told in simple language why he is being arrested, unless it is obvious or he makes that impossible by his conduct.",
     facts: "Leachinsky was arrested by police in Liverpool who suspected that he had stolen goods, but who arrested him under a local Act that allowed arrest without warrant for unlawful possession. He was not told of the real reason. The charge failed, and he sued for false imprisonment.",
-    held: "The House of Lords held that the arrest was unlawful. A person has a right to know why he is being arrested, so that he can know what to answer and ask for release. Lord Simonds set out the principles.",
+    held: "The House of Lords held that the arrest was unlawful. A person is entitled to know why he is being arrested, so that he can answer the allegation and seek release. Viscount Simon set out the principles.",
     significance: "The origin of the rule that reasons must be given for an arrest. This is now in s28 PACE 1984.",
     links: ["r-v-samuel-1988"]
   },
@@ -204,9 +204,9 @@ window.TC_CASES.push(
     id: "sim-v-stretch-1936", name: "Sim v Stretch", cite: "(1936) 52 TLR 669", year: 1936, court: "HL",
     area: "human-rights", topic: "hr-defamation", sub: "de-meaning", key: true,
     tags: ["Defamatory meaning", "Right-thinking members of society"],
-    gist: "An employer sends a telegram to a former employer about a maid who had moved, and the former employer says it suggests he is short of money.",
+    gist: "A maid goes back to her old employer, who sends her new employer a telegram asking him to return her things and 'the money you borrowed'.",
     principle: "A statement is defamatory if it tends to lower the claimant in the estimation of right-thinking members of society generally.",
-    facts: "Mr Sim's maid left to work for Mr Stretch. Stretch sent Sim a telegram about her belongings and money that Sim had borrowed. Sim said that it implied he was a person who borrowed money from a servant, and sued for libel.",
+    facts: "Edith, a housemaid, left Mr Stretch to work for Mr Sim, then returned to Stretch. Stretch sent Sim a telegram saying Edith had come back and asking him to send on her possessions, the money he had borrowed and her wages. Sim sued for libel, saying it suggested he had borrowed from his maid and could not pay his servants.",
     held: "The House of Lords held that the words were not defamatory. Lord Atkin gave the test of whether the words would tend to lower the claimant in the estimation of right-thinking members of society generally. An ordinary person would not think less of Sim.",
     significance: "The standard test of what is defamatory, which is also used in cases such as Berkoff v Burchill. It is an objective test based on the ordinary reasonable reader.",
     links: ["lachaux-v-independent-print-ltd-2019"]
@@ -229,7 +229,7 @@ window.TC_CASES.push(
     gist: "A journalist describes an actor as \"hideously ugly\" in a newspaper article, and he sues for libel.",
     principle: "Words that expose a person to ridicule can be defamatory, even if they do not damage his moral character or reputation for honesty.",
     facts: "Julie Burchill wrote in the Sunday Times that the actor and director Steven Berkoff was \"hideously ugly\" and mocked his appearance. Berkoff sued for libel. The defendants argued that it could not be defamatory.",
-    held: "By a majority the Court of Appeal held that the words were capable of being defamatory. They could expose him to ridicule and could damage his reputation as an actor. The case was sent to a jury.",
+    held: "By a majority, the Court of Appeal held that the words were capable of being defamatory, so the claim could go to trial. Calling an actor hideously ugly could expose him to ridicule and damage his career.",
     significance: "Shows that ridicule can be enough for defamation, extending the test in Sim v Stretch.",
     links: ["sim-v-stretch-1936"]
   },
@@ -269,10 +269,10 @@ window.TC_CASES.push(
   {
     id: "dpp-v-jones-1999", name: "DPP v Jones", cite: "[1999] 2 AC 240", year: 1999, court: "HL",
     area: "human-rights", topic: "hr-trespass", sub: "tl-trespass", key: false,
-    tags: ["Peaceful assembly", "Highway", "Protest"],
+    tags: ["Peaceful assembly", "Highway", "Protest", "Public Order Act 1986"],
     gist: "Protesters gather on the roadside verge near Stonehenge despite a police ban on assemblies, and are charged with trespassory assembly.",
     principle: "The public's right to use the highway includes a right to assemble peacefully on it, if the assembly is reasonable and does not unreasonably obstruct.",
-    facts: "The police banned assemblies of more than 20 people near Stonehenge. Jones and about 20 others stood on a roadside verge of the A344 in a peaceful protest, and were convicted of taking part in a trespassory assembly.",
+    facts: "Police used s14A Public Order Act 1986 to ban assemblies of 20 or more people near Stonehenge. Jones and about 20 others held a peaceful protest on a roadside verge of the A344, and were convicted of taking part in a trespassory assembly.",
     held: "By a majority, the House of Lords quashed the convictions. The highway can be used for any reasonable purpose that is not an obstruction, so the protest was not a trespass.",
     significance: "A leading case on how far the law protects peaceful protest on public land, and on the link between trespass and the right of assembly.",
     links: ["redmond-bate-v-dpp-1999", "bernstein-v-skyviews-and-general-ltd-1977"]

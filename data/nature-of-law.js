@@ -9,7 +9,7 @@ window.TC_CASES.push(
     gist: "Government messengers break into a writer's house and seize his papers under a warrant issued by a Secretary of State, without any statute allowing it.",
     principle: "The state and its officials can act only if the law allows them, and a government official has no power unless it can be found in statute or common law.",
     facts: "John Entick, a writer who criticised the government, had his home entered by the King's messengers, led by Nathan Carrington. They broke open locks and took away his papers for several hours, acting under a warrant from the Secretary of State.",
-    held: "Lord Camden CJ held that the search was a trespass and was unlawful. The Secretary of State had no legal power to issue a general warrant, and a government cannot justify an act by saying it was done for state necessity. If it was law, it would be found in the books.",
+    held: "Lord Camden CJ held that the entry and search were a trespass. No statute or common law rule gave the Secretary of State power to issue such a warrant, and 'state necessity' was no defence. If the power existed, it would be found in the law books, and it was not.",
     significance: "A foundation of the rule of law and the limits of executive power. It is used to show that those in power must act according to the law.",
     links: []
   },
@@ -21,7 +21,7 @@ window.TC_CASES.push(
     principle: "Where a statute lets a minister act on his own belief, the courts will not look behind that belief to test whether there were reasonable grounds for it.",
     facts: "Regulation 18B of the Defence (General) Regulations 1939 allowed the Home Secretary to detain a person where he had reasonable cause to believe that the person was of hostile origin or associations. Liversidge was detained under it and claimed that the Home Secretary had no reasonable cause for his belief.",
     held: "By a majority, the House of Lords held that the Home Secretary's belief was a matter for him, so the courts could not inquire into whether there were reasonable grounds for it. Lord Atkin dissented. He argued that reasonable cause is an objective test which the courts must be able to review, and that the regulation should be read in favour of liberty.",
-    significance: "Often cited as a warning against judicial deference in wartime and as a key illustration of the rule of law through Lord Atkin's dissent. The majority's deferential approach was heavily criticised and has been largely abandoned in later cases such as Ridge v Baldwin (1964) and Anisminic v Foreign Compensation Commission (1969).",
+    significance: "Remembered mainly for Lord Atkin's dissent, a classic statement of the rule of law. Later judges accepted the majority was wrong: Lord Diplock said so in IRC v Rossminster (1980). Useful in essays on judicial deference to the executive in times of crisis.",
     links: ["anisminic-v-foreign-compensation-commission-1969", "entick-v-carrington-1765"]
   },
   {
@@ -32,7 +32,7 @@ window.TC_CASES.push(
     principle: "A clause saying a decision cannot be questioned in court does not protect a decision that is a nullity, such as one reached after an error of law going to jurisdiction.",
     facts: "Anisminic, a British company, had lost property in Egypt and applied to the Foreign Compensation Commission for compensation. The Commission rejected the claim after reading the relevant rules in a way the courts later held to be wrong. A statute said that the Commission's determinations could not be questioned in any court.",
     held: "The House of Lords held that the Commission had made an error of law which went to its jurisdiction, so its determination was a nullity. The ouster clause did not protect a nullity, so the courts could review the Commission's decision.",
-    significance: "Key authority on judicial review and ouster clauses, and an example of the courts limiting Parliament's attempts to exclude review, which raises the tension between parliamentary sovereignty and the rule of law. The reasoning on jurisdictional and non-jurisdictional errors has been narrowed in later cases, including Page v Hull University Court (1993).",
+    significance: "The leading case on ouster clauses. It shows the courts protecting the rule of law by keeping judicial review alive even against clear statutory wording. Later cases went further: R v Hull University Visitor, ex p Page (1993) treats almost every error of law as making a decision void.",
     links: ["liversidge-v-anderson-1941", "entick-v-carrington-1765"]
   },
   {
@@ -65,18 +65,18 @@ window.TC_CASES.push(
     principle: "The courts have a residual power to protect the moral fabric of society by punishing conduct that is corrupting public morals, even where Parliament has not made it an offence.",
     facts: "Shaw published the Ladies' Directory, which gave details of prostitutes and the services they offered. He was convicted of living on the earnings of prostitution, publishing an obscene article, and conspiracy to corrupt public morals.",
     held: "The House of Lords upheld the conviction for conspiracy to corrupt public morals. Viscount Simonds said that the courts are the custodians of public morals and have a residual power to create new offences. Lord Reid dissented.",
-    significance: "A key case in the Hart-Devlin debate on whether the law should enforce morality. Lord Devlin supported this approach and H L A Hart criticised it.",
-    links: ["r-v-brown-1993"]
+    significance: "A key case in the Hart-Devlin debate. It reflects Lord Devlin's view that the law may enforce shared morality, and Hart criticised it. It is also criticised for judges creating an offence, which is now seen as Parliament's job (see Knuller).",
+    links: ["knuller-publishing-printing-and-promotions-ltd-v-dpp-1972", "dudgeon-v-united-kingdom-1981", "r-v-brown-1993"]
   },
   {
-    id: "dudgeon-v-united-kingdom-1981", name: "Dudgeon v United Kingdom", cite: "", year: 1981, court: "ECtHR",
+    id: "dudgeon-v-united-kingdom-1981", name: "Dudgeon v United Kingdom", cite: "(1981) 4 EHRR 149", year: 1981, court: "ECtHR",
     area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: true,
     tags: ["Homosexuality", "Article 8", "Northern Ireland", "Morality"],
     gist: "A gay man in Northern Ireland complains that the criminal law makes consensual sexual activity between men a crime, and takes his case to Strasbourg.",
     principle: "Criminal laws that punish consensual adult sexual conduct in private interfere with the right to respect for private life under Article 8, and must be necessary in a democratic society.",
     facts: "Jeffrey Dudgeon lived in Northern Ireland, where consensual homosexual acts between men were criminal offences. He had not been prosecuted, but he said the laws affected his private life and that he lived in fear of prosecution. He complained to the European Commission of Human Rights, and the case went to the European Court of Human Rights.",
     held: "The Court held, by a majority, that the criminal laws breached Article 8. Protecting morals was a legitimate aim, but the blanket ban was not necessary in a democratic society. The Court found the interference disproportionate, so the UK had violated Mr Dudgeon's right to respect for his private life.",
-    significance: "Shows the European Court rejecting a purely moral justification for criminal law, which is central to the Hart-Devlin debate. It contrasts with the English courts' approach in Shaw v DPP (1961) and Knuller (1972). The UK later reformed the law in Northern Ireland.",
+    significance: "Shows the European Court rejecting a purely moral justification for a criminal law, which is central to the Hart-Devlin debate. Contrast the English courts' approach in Shaw v DPP and Knuller. Northern Ireland changed its law in 1982 as a result.",
     links: ["shaw-v-dpp-1961", "knuller-publishing-printing-and-promotions-ltd-v-dpp-1972", "r-v-brown-1993"]
   },
   {
@@ -84,10 +84,10 @@ window.TC_CASES.push(
     area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: false,
     tags: ["Public morals", "Public decency", "Hart-Devlin debate"],
     gist: "A magazine publishes adverts by men looking for same-sex partners, and the publishers are charged with corrupting public morals.",
-    principle: "Conspiracy to corrupt public morals and to outrage public decency are offences at common law, but the courts should be cautious about creating new offences.",
+    principle: "Conspiracy to corrupt public morals exists at common law, but the courts will not create new offences; that is a job for Parliament.",
     facts: "The International Times published contact ads from homosexual men looking for partners. This was after the 1967 Act had decriminalised some private homosexual acts. The publishers were convicted of conspiracy to corrupt public morals and of conspiracy to outrage public decency.",
-    held: "The House of Lords upheld the convictions, and treated Shaw v DPP as binding, although some judges doubted it. They said that the courts should not extend the offences beyond what had been decided, and that new crimes were for Parliament.",
-    significance: "Shows the debate over whether the law should enforce morality, following Shaw. It also confirmed that outraging public decency is a common law offence.",
+    held: "The House of Lords upheld the conviction for conspiracy to corrupt public morals, following Shaw v DPP although some judges doubted it. A majority accepted that conspiracy to outrage public decency was also an offence, but quashed that conviction because the jury had been misdirected. The Lords said the courts no longer had power to create new crimes.",
+    significance: "Shows the courts still enforcing morality after Shaw, but also stepping back from judge-made crimes. Useful in essays on the Hart-Devlin debate and on the separation of powers.",
     links: ["shaw-v-dpp-1961", "r-v-brown-1993"]
   },
   {
