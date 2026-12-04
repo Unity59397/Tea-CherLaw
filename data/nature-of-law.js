@@ -58,6 +58,28 @@ window.TC_CASES.push(
     links: ["entick-v-carrington-1765"]
   },
   {
+    id: "r-privacy-international-v-investigatory-powers-tribunal-2019", name: "R (Privacy International) v Investigatory Powers Tribunal", cite: "[2019] UKSC 22", year: 2019, court: "UKSC",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: true,
+    tags: ["Ouster clause", "Judicial review"],
+    gist: "An Act appears to stop the courts reviewing decisions of a tribunal that oversees the security services.",
+    principle: "Courts will read ouster clauses narrowly and require very clear words before accepting that Parliament has removed judicial review.",
+    facts: "The Regulation of Investigatory Powers Act 2000 said that decisions of the Investigatory Powers Tribunal \"shall not be subject to appeal or be liable to be questioned in any court\".",
+    held: "By 4 to 3, the Supreme Court held that the clause did not stop judicial review for errors of law.",
+    significance: "Follows Anisminic and shows how courts protect the rule of law.",
+    links: ["anisminic-v-foreign-compensation-commission-1969"]
+  },
+  {
+    id: "ridge-v-baldwin-1963", name: "Ridge v Baldwin", cite: "[1964] AC 40", year: 1963, court: "HL",
+    area: "nature-of-law", topic: "nl-rule-of-law", sub: "rol-core", key: false,
+    tags: ["Natural justice", "Right to be heard"],
+    gist: "A chief constable is dismissed without being told the charges or given a hearing.",
+    principle: "A public body making a decision that affects a person's rights must follow natural justice, including giving them a fair hearing.",
+    facts: "Ridge was Chief Constable of Brighton. He was acquitted of conspiracy, but the judge criticised him. The police authority dismissed him without telling him the charges or giving him a hearing.",
+    held: "The dismissal was void because he was not given a chance to be heard.",
+    significance: "A key case on procedural fairness, linked to Dicey's idea of the rule of law.",
+    links: ["council-of-civil-service-unions-v-minister-for-the-civil-service-1984"]
+  },
+  {
     id: "shaw-v-dpp-1961", name: "Shaw v DPP", cite: "[1962] AC 220", year: 1961, court: "HL",
     area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: true,
     tags: ["Public morals", "Hart-Devlin debate", "Dissent"],
@@ -91,6 +113,17 @@ window.TC_CASES.push(
     links: ["shaw-v-dpp-1961", "r-v-brown-1993"]
   },
   {
+    id: "r-v-gibson-1990", name: "R v Gibson", cite: "[1990] 2 QB 619", year: 1990, court: "CA",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-hart-devlin", key: false,
+    tags: ["Outraging public decency", "Art"],
+    gist: "An artist displays earrings made from freeze-dried human foetuses.",
+    principle: "The offence of outraging public decency can be committed by displaying objects that would shock and disgust the public.",
+    facts: "Gibson was an artist. A gallery displayed his work \"Human Earrings\", made from freeze-dried human foetuses.",
+    held: "Gibson and the gallery owner were guilty of outraging public decency. The offence did not need proof that anyone was corrupted.",
+    significance: "Often used to discuss the Hart–Devlin debate on law enforcing morality.",
+    links: ["shaw-v-dpp-1961", "knuller-publishing-printing-and-promotions-ltd-v-dpp-1972"]
+  },
+  {
     id: "gillick-v-west-norfolk-and-wisbech-aha-1985", name: "Gillick v West Norfolk and Wisbech AHA", cite: "[1986] AC 112", year: 1985, court: "HL",
     area: "nature-of-law", topic: "nl-morality", sub: "mo-autonomy", key: true,
     tags: ["Children", "Consent", "Gillick competence", "Parental rights"],
@@ -100,6 +133,28 @@ window.TC_CASES.push(
     held: "The Court of Appeal ruled in her favour, but the House of Lords, by a majority, held that doctors could give contraceptive advice and treatment to a child under 16 without parental consent, provided the child had sufficient understanding and the doctor acted in her best interests. Parental rights decline as the child gains maturity.",
     significance: "The source of the Gillick competence test, which is still applied to children's consent to medical treatment. It is used in essays on autonomy against protection, and on the moral and legal limits of parental authority. It is a case about medical treatment and does not give an age of consent for other purposes.",
     links: ["r-v-brown-1993", "airedale-nhs-trust-v-bland-1993"]
+  },
+  {
+    id: "st-georges-healthcare-nhs-trust-v-s-1998", name: "St George's Healthcare NHS Trust v S", cite: "[1999] Fam 26", year: 1998, court: "CA",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-autonomy", key: false,
+    tags: ["Refusing treatment", "Pregnancy"],
+    gist: "A pregnant woman is forced to have a caesarean against her wishes.",
+    principle: "A pregnant woman with capacity can refuse treatment, even if it risks her life and her baby's life.",
+    facts: "S was 36 weeks pregnant and had pre-eclampsia. She refused treatment, and was detained under the Mental Health Act. A court allowed a caesarean without her consent.",
+    held: "Her detention and the operation were unlawful. Her right to refuse treatment was not lost because she was pregnant.",
+    significance: "Shows autonomy outweighing other moral concerns, even the life of an unborn child.",
+    links: ["ms-b-v-an-nhs-hospital-trust-2002"]
+  },
+  {
+    id: "ms-b-v-an-nhs-hospital-trust-2002", name: "Ms B v An NHS Hospital Trust", cite: "[2002] EWHC 429 (Fam)", year: 2002, court: "HC",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-autonomy", key: false,
+    tags: ["Refusing treatment", "Capacity"],
+    gist: "A paralysed woman asks for her ventilator to be switched off.",
+    principle: "A competent adult has an absolute right to refuse medical treatment, even if this will lead to death.",
+    facts: "Ms B was paralysed from the neck down and dependent on a ventilator. She asked for it to be switched off. Doctors were unwilling.",
+    held: "She had capacity, so her wishes had to be respected. Treating her against them was unlawful.",
+    significance: "Shows the law protecting autonomy. Contrast the ban on assisted suicide in Pretty and Nicklinson.",
+    links: ["airedale-nhs-trust-v-bland-1993"]
   },
   {
     id: "airedale-nhs-trust-v-bland-1993", name: "Airedale NHS Trust v Bland", cite: "[1993] AC 789", year: 1993, court: "HL",
@@ -144,5 +199,27 @@ window.TC_CASES.push(
     held: "By a majority the Supreme Court refused to make a declaration of incompatibility, as Parliament was considering the issue and it was a matter for it. Some judges said that the court might do so in the future if Parliament did not act.",
     significance: "A leading case on the respective roles of the courts and Parliament in controversial moral questions. It followed Pretty and Purdy.",
     links: ["r-purdy-v-dpp-2009", "r-pretty-v-dpp-2001"]
+  },
+  {
+    id: "pretty-v-united-kingdom-2002", name: "Pretty v United Kingdom", cite: "(2002) 35 EHRR 1", year: 2002, court: "ECtHR",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-life-death", key: false,
+    tags: ["Assisted dying", "Article 8"],
+    gist: "A terminally ill woman wants a promise that her husband will not be prosecuted if he helps her die.",
+    principle: "Article 2 does not include a right to die. Article 8 is engaged, but the ban on assisted suicide was justified.",
+    facts: "Diane Pretty had motor neurone disease. She wanted her husband to help her end her life, without being prosecuted under the Suicide Act 1961. Her claim failed in the House of Lords.",
+    held: "There was no breach of the Convention. The ban on assisted suicide was justified to protect vulnerable people.",
+    significance: "Shows the moral debate on the right to die.",
+    links: ["r-pretty-v-dpp-2001"]
+  },
+  {
+    id: "r-conway-v-secretary-of-state-for-justice-2018", name: "R (Conway) v Secretary of State for Justice", cite: "[2018] EWCA Civ 1431", year: 2018, court: "CA",
+    area: "nature-of-law", topic: "nl-morality", sub: "mo-life-death", key: false,
+    tags: ["Assisted dying", "Parliament"],
+    gist: "A man with motor neurone disease challenges the ban on assisted suicide.",
+    principle: "Courts will respect Parliament's judgement on assisted dying, as it involves difficult moral and social questions.",
+    facts: "Noel Conway had motor neurone disease. He argued that s2 Suicide Act 1961 was incompatible with Article 8, and proposed a scheme with safeguards.",
+    held: "The ban was a necessary and proportionate interference with Article 8. Parliament had recently debated the issue. The Supreme Court refused permission to appeal.",
+    significance: "Follows Nicklinson. Parliament has since debated the Terminally Ill Adults (End of Life) Bill.",
+    links: ["r-nicklinson-v-ministry-of-justice-2014"]
   }
 );

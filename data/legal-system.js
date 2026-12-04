@@ -25,6 +25,17 @@ window.TC_CASES.push(
     links: ["halsey-v-milton-keynes-general-nhs-trust-2004", "pgf-ii-sa-v-omfs-company-1-ltd-2013", "churchill-v-merthyr-tydfil-cbc-2023"]
   },
   {
+    id: "burchell-v-bullard-2005", name: "Burchell v Bullard", cite: "[2005] EWCA Civ 358", year: 2005, court: "CA",
+    area: "legal-system", topic: "ls-civil", sub: "ls-adr", key: false,
+    tags: ["Refusal to mediate", "Costs"],
+    gist: "A builder and a homeowner spend huge sums on lawyers over a small building dispute.",
+    principle: "A party who unreasonably refuses to use ADR may be penalised in costs, even if they win.",
+    facts: "Burchell, a builder, offered to mediate a dispute over building work. Bullard refused. The costs of the case grew far larger than the amount in dispute.",
+    held: "The court did not penalise Bullard, because the refusal was before Halsey made the law clear. But it warned that refusing could lead to costs penalties.",
+    significance: "Shows the courts moving towards Churchill v Merthyr Tydfil.",
+    links: ["halsey-v-milton-keynes-general-nhs-trust-2004", "churchill-v-merthyr-tydfil-cbc-2023"]
+  },
+  {
     id: "pgf-ii-sa-v-omfs-company-1-ltd-2013", name: "PGF II SA v OMFS Company 1 Ltd", cite: "[2013] EWCA Civ 1288", year: 2013, court: "CA",
     area: "legal-system", topic: "ls-civil", sub: "ls-adr", key: false,
     tags: ["ADR", "Costs", "Mediation"],
@@ -102,6 +113,17 @@ window.TC_CASES.push(
     links: ["r-v-young-1995", "attorney-general-v-dallas-2012"]
   },
   {
+    id: "r-v-mckenna-1960", name: "R v McKenna", cite: "[1960] 1 QB 411", year: 1960, court: "CA",
+    area: "legal-system", topic: "ls-criminal", sub: "ls-juries", key: false,
+    tags: ["Pressure on jury"],
+    gist: "A judge tells a jury they will be kept overnight unless they reach a verdict in ten minutes.",
+    principle: "A judge must not put pressure on a jury to reach a verdict.",
+    facts: "After over two hours of deliberation, the trial judge told the jury that unless they reached a verdict within ten minutes, they would be kept overnight. They returned guilty verdicts six minutes later.",
+    held: "The convictions were quashed. The jury had been put under unfair pressure.",
+    significance: "Protects the jury's independence: verdicts must be reached freely, without pressure from the judge.",
+    links: ["bushells-case-1670"]
+  },
+  {
     id: "r-v-ford-1989", name: "R v Ford", cite: "[1989] QB 868", year: 1989, court: "CA",
     area: "legal-system", topic: "ls-criminal", sub: "ls-juries", key: false,
     tags: ["Jury selection", "Race", "Random selection"],
@@ -144,6 +166,28 @@ window.TC_CASES.push(
     held: "The European Court of Human Rights held that there was a breach of Article 6(1). The judge should have discharged the jury. Assurances from the jurors could not remove the objective doubt about whether the jury was impartial.",
     significance: "Links the jury to human rights law and the right to a fair trial. It was an important background to Mirza, where the House of Lords refused to allow evidence of what happened in the jury room, partly because of s8 of the Contempt of Court Act 1981.",
     links: ["r-v-mirza-2004", "r-v-ford-1989"]
+  },
+  {
+    id: "r-v-karakaya-2005", name: "R v Karakaya", cite: "[2005] EWCA Crim 346", year: 2005, court: "CA",
+    area: "legal-system", topic: "ls-criminal", sub: "ls-juries", key: false,
+    tags: ["Internet research"],
+    gist: "A juror searches online about rape trials and brings printouts into the jury room.",
+    principle: "Jurors must decide the case only on the evidence given in court. Outside research can make a conviction unsafe.",
+    facts: "In a rape trial, a juror did internet research and brought printouts into the jury room. They were found after the verdict.",
+    held: "The conviction was quashed and a retrial ordered, because the jury had seen material that was not evidence in the case.",
+    significance: "Juror research is now a crime under the Criminal Justice and Courts Act 2015.",
+    links: ["attorney-general-v-fraill-and-sewart-2011"]
+  },
+  {
+    id: "r-v-abdroikov-2007", name: "R v Abdroikov", cite: "[2007] UKHL 37", year: 2007, court: "HL",
+    area: "legal-system", topic: "ls-criminal", sub: "ls-juries", key: false,
+    tags: ["Bias", "Police and CPS jurors"],
+    gist: "Police officers and a CPS lawyer sit on juries after a change in the law.",
+    principle: "Allowing police officers and prosecutors to serve on juries can create an appearance of bias, depending on the facts.",
+    facts: "After the Criminal Justice Act 2003 let police officers and CPS lawyers sit on juries, three defendants were convicted by juries including such people.",
+    held: "In two of the cases, the convictions were quashed for apparent bias: a police officer whose evidence was disputed, and a CPS lawyer.",
+    significance: "Shows a weakness in jury selection after the 2003 reforms.",
+    links: ["porter-v-magill-2001"]
   },
   {
     id: "r-v-twomey-2009", name: "R v Twomey", cite: "[2009] EWCA Crim 1035", year: 2009, court: "CA",
@@ -212,6 +256,17 @@ window.TC_CASES.push(
     links: ["ex-p-pinochet-ugarte-no-2-1999", "r-v-gough-1993"]
   },
   {
+    id: "r-v-sussex-justices-ex-parte-mccarthy-1923", name: "R v Sussex Justices, ex parte McCarthy", cite: "[1924] 1 KB 256", year: 1923, court: "DC",
+    area: "legal-system", topic: "ls-personnel", sub: "ls-independence", key: false,
+    tags: ["Justice seen to be done"],
+    gist: "A magistrates' clerk who works for a firm acting against the defendant goes out with the magistrates.",
+    principle: "\"Justice should not only be done, but should manifestly and undoubtedly be seen to be done.\"",
+    facts: "McCarthy was convicted of dangerous driving. The clerk to the justices worked for the solicitors acting against McCarthy in a related civil claim, and went with the magistrates when they retired.",
+    held: "The conviction was quashed. It did not matter that the clerk had not actually influenced the decision.",
+    significance: "Lord Hewart's statement is the most quoted line on judicial independence.",
+    links: ["porter-v-magill-2001"]
+  },
+  {
     id: "locabail-uk-ltd-v-bayfield-properties-ltd-2000", name: "Locabail (UK) Ltd v Bayfield Properties Ltd", cite: "[2000] QB 451", year: 1999, court: "CA",
     area: "legal-system", topic: "ls-personnel", sub: "ls-independence", key: false,
     tags: ["Judicial bias", "Apparent bias", "Real possibility test"],
@@ -232,6 +287,17 @@ window.TC_CASES.push(
     held: "The European Court of Human Rights held that Article 6(1) was breached. The Bailiff's dual role meant that the court hearing the appeal was not independent and impartial, given his involvement in the States, which had approved the plan. The Court was concerned with the appearance as well as the reality of bias.",
     significance: "Shows that Article 6 is concerned with the appearance of independence as well as actual bias, and supports the separation of powers. It was part of the background to the Constitutional Reform Act 2005, which separated the judiciary from the legislature in the UK.",
     links: ["locabail-uk-ltd-v-bayfield-properties-ltd-2000", "porter-v-magill-2001", "ex-p-pinochet-ugarte-no-2-1999"]
+  },
+  {
+    id: "re-medicaments-and-related-classes-of-goods-no-2-2000", name: "Re Medicaments and Related Classes of Goods (No 2)", cite: "[2001] 1 WLR 700", year: 2000, court: "CA",
+    area: "legal-system", topic: "ls-personnel", sub: "ls-independence", key: false,
+    tags: ["Apparent bias", "Fair-minded observer"],
+    gist: "A member of a court panel applies for a job with a firm whose staff were giving evidence.",
+    principle: "The test for apparent bias is whether a fair-minded and informed observer would conclude there was a real possibility of bias.",
+    facts: "During a trial in the Restrictive Practices Court, a lay member of the panel applied for a job with a firm of economists. A director of that firm was an expert witness in the case.",
+    held: "There was a real possibility of bias, so the panel had to stand down.",
+    significance: "Shaped the modern test, approved in Porter v Magill.",
+    links: ["porter-v-magill-2001"]
   },
   {
     id: "r-evans-v-attorney-general-2015", name: "R (Evans) v Attorney General", cite: "[2015] UKSC 21", year: 2015, court: "UKSC",

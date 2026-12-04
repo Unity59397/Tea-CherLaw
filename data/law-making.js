@@ -80,6 +80,17 @@ window.TC_CASES.push(
     links: ["r-v-secretary-of-state-for-social-security-ex-p-jcwi-1996"]
   },
   {
+    id: "r-v-secretary-of-state-for-education-and-employment-ex-p-national-union-of-teachers-2000", name: "R v Secretary of State for Education and Employment, ex p National Union of Teachers", cite: "", year: 2000, court: "HC",
+    area: "law-making", topic: "lm-delegated", sub: "dl-procedural", key: false,
+    tags: ["Procedural ultra vires", "Consultation"],
+    gist: "Teachers are given only four days to respond to a consultation on new pay rules.",
+    principle: "Where consultation is required before making delegated legislation, it must be real and meaningful.",
+    facts: "The Secretary of State made new rules on teachers' pay and promotion. The NUT was given only four days to respond to the consultation.",
+    held: "The rules were procedurally ultra vires and quashed, as four days was not enough time.",
+    significance: "A modern example of procedural ultra vires, like the Aylesbury Mushrooms case.",
+    links: ["agricultural-horticultural-and-forestry-industry-training-board-v-aylesbury-mushrooms-ltd-1972"]
+  },
+  {
     id: "padfield-v-minister-of-agriculture-fisheries-and-food-1968", name: "Padfield v Minister of Agriculture, Fisheries and Food", cite: "[1968] AC 997", year: 1968, court: "HL",
     area: "law-making", topic: "lm-delegated", sub: "dl-substantive", key: true,
     tags: ["Ministerial discretion", "Improper purpose", "Abuse of power"],
@@ -89,6 +100,39 @@ window.TC_CASES.push(
     held: "The House of Lords held that the Minister's discretion was not unlimited. He had to consider the purpose of the Act, and a refusal to refer a complaint in a way that defeated that purpose could be reviewed by the courts. The Minister's decision could therefore be challenged, and he had to reconsider the complaint.",
     significance: "Key authority that discretion given by statute, including powers to make delegated legislation, can be reviewed for abuse of power and acting against the statute's purpose. It is often used for substantive ultra vires and improper purpose. It also shows that a refusal to act can be reviewed, not just a positive decision.",
     links: ["associated-provincial-picture-houses-ltd-v-wednesbury-corporation-1947"]
+  },
+  {
+    id: "strickland-v-hayes-1896", name: "Strickland v Hayes", cite: "[1896] 1 QB 290", year: 1896, court: "DC",
+    area: "law-making", topic: "lm-delegated", sub: "dl-substantive", key: false,
+    tags: ["Bylaw", "Unreasonable"],
+    gist: "A bylaw bans obscene language anywhere, including in private.",
+    principle: "Delegated legislation can be ruled unreasonable, and so ultra vires, if it goes further than needed.",
+    facts: "A county council bylaw banned singing or reciting obscene songs or language \"in any street or public place, or on land adjacent thereto\". It covered private places too.",
+    held: "The bylaw was unreasonable and void, because it covered acts done in private.",
+    significance: "A classic example of the courts controlling bylaws. Compare Kruse v Johnson.",
+    links: ["kruse-v-johnson-1898"]
+  },
+  {
+    id: "customs-and-excise-commissioners-v-cure-and-deeley-ltd-1961", name: "Customs and Excise Commissioners v Cure and Deeley Ltd", cite: "[1962] 1 QB 340", year: 1961, court: "HC",
+    area: "law-making", topic: "lm-delegated", sub: "dl-substantive", key: false,
+    tags: ["Ultra vires", "Taxation"],
+    gist: "Regulations let customs officials decide how much tax is due, whatever the facts.",
+    principle: "Delegated legislation is ultra vires if it gives powers that the parent Act did not allow.",
+    facts: "The Finance Act 1940 let the Commissioners make regulations for any matter needed to give effect to the Act. They made a regulation letting them decide the amount of purchase tax due if a return was not made.",
+    held: "The regulation was ultra vires. It let the Commissioners decide tax due regardless of the facts and excluded the courts.",
+    significance: "A classic example of substantive ultra vires, where the minister claimed powers to decide tax due that the parent Act never gave.",
+    links: []
+  },
+  {
+    id: "bromley-london-borough-council-v-greater-london-council-1981", name: "Bromley London Borough Council v Greater London Council", cite: "[1983] 1 AC 768", year: 1981, court: "HL",
+    area: "law-making", topic: "lm-delegated", sub: "dl-substantive", key: false,
+    tags: ["Ultra vires", "Fares Fair"],
+    gist: "The GLC cuts London Transport fares by 25%, paid for by raising rates.",
+    principle: "A public body that uses its powers for a purpose not authorised by the Act acts ultra vires.",
+    facts: "The Greater London Council introduced its \"Fares Fair\" policy, cutting fares and paying for it by charging extra rates to London boroughs. Bromley challenged it.",
+    held: "The policy was ultra vires. The Act required the GLC to run transport economically, and the policy was a breach of its duty to ratepayers.",
+    significance: "A high-profile example of substantive ultra vires, showing that courts can strike down a popular political policy if it goes beyond the powers given.",
+    links: ["padfield-v-minister-of-agriculture-fisheries-and-food-1968"]
   },
   {
     id: "r-v-secretary-of-state-for-social-security-ex-p-jcwi-1996", name: "R v Secretary of State for Social Security, ex p Joint Council for the Welfare of Immigrants", cite: "[1997] 1 WLR 275", year: 1996, court: "CA",
@@ -135,6 +179,17 @@ window.TC_CASES.push(
     links: ["fisher-v-bell-1960", "london-and-north-eastern-railway-co-v-berriman-1946"]
   },
   {
+    id: "r-v-harris-1836", name: "R v Harris", cite: "(1836) 7 C & P 446", year: 1836, court: "Hist",
+    area: "law-making", topic: "lm-interpretation", sub: "si-literal", key: false,
+    tags: ["Literal rule", "Wounding"],
+    gist: "A man bites off the end of another man's nose.",
+    principle: "Using the literal rule and the language rules, words are given their plain meaning in context.",
+    facts: "An Act made it an offence to \"stab, cut or wound\". Harris bit off the end of the victim's nose.",
+    held: "He was not guilty. \"Stab\" and \"cut\" suggested the use of an instrument, so \"wound\" was read in the same way.",
+    significance: "Often used to show the literal rule and the noscitur a sociis rule together.",
+    links: ["whiteley-v-chappell-1868"]
+  },
+  {
     id: "london-and-north-eastern-railway-co-v-berriman-1946", name: "London and North Eastern Railway Co v Berriman", cite: "[1946] AC 278", year: 1946, court: "HL",
     area: "law-making", topic: "lm-interpretation", sub: "si-literal", key: false,
     tags: ["Literal rule", "Employment", "Railways"],
@@ -179,6 +234,17 @@ window.TC_CASES.push(
     links: ["adler-v-george-1964"]
   },
   {
+    id: "r-v-registrar-general-ex-parte-smith-1990", name: "R v Registrar General, ex parte Smith", cite: "[1991] 2 QB 393", year: 1990, court: "CA",
+    area: "law-making", topic: "lm-interpretation", sub: "si-golden", key: false,
+    tags: ["Golden rule", "Public policy"],
+    gist: "A man who has killed twice and is a danger to others asks for his birth certificate.",
+    principle: "Under the wide application of the golden rule, words can be read to avoid a result contrary to public policy.",
+    facts: "The Adoption Act 1976 gave adopted people an absolute right to their birth certificate. Smith had been adopted. He had killed twice and was in a secure hospital. It was feared he might harm his birth mother.",
+    held: "The Registrar General was right to refuse. Parliament could not have intended the Act to help a person who might commit a serious crime.",
+    significance: "An example of the wide approach to the golden rule, like Re Sigsworth.",
+    links: ["re-sigsworth-1935"]
+  },
+  {
     id: "heydons-case-1584", name: "Heydon's Case", cite: "(1584) 3 Co Rep 7a", year: 1584, court: "Hist",
     area: "law-making", topic: "lm-interpretation", sub: "si-mischief", key: true,
     tags: ["Mischief rule", "Four questions"],
@@ -199,6 +265,39 @@ window.TC_CASES.push(
     held: "The Divisional Court upheld the convictions. The aim of the Act was to clean up the streets for the public, so the mischief was soliciting that affected people in the street, whether the women were inside or not.",
     significance: "The standard modern example of the mischief rule. A literal approach would have meant an acquittal.",
     links: ["heydons-case-1584"]
+  },
+  {
+    id: "corkery-v-carpenter-1950", name: "Corkery v Carpenter", cite: "[1951] 1 KB 102", year: 1950, court: "DC",
+    area: "law-making", topic: "lm-interpretation", sub: "si-mischief", key: false,
+    tags: ["Mischief rule", "Carriage"],
+    gist: "A drunk man rides a bicycle on the road.",
+    principle: "Under the mischief rule, the court looks at the problem the Act was designed to deal with, and can read words widely to cover it.",
+    facts: "Corkery was drunk in charge of a bicycle. He was charged under an 1872 Act with being drunk in charge of a \"carriage\" on a highway.",
+    held: "A bicycle was a \"carriage\". The Act aimed to stop drunken people using any form of transport on the road.",
+    significance: "A clear example of the mischief rule: the court looked at what the 1872 Act was meant to prevent, not just its words.",
+    links: ["heydons-case-1584"]
+  },
+  {
+    id: "elliott-v-grey-1959", name: "Elliott v Grey", cite: "[1960] 1 QB 367", year: 1959, court: "DC",
+    area: "law-making", topic: "lm-interpretation", sub: "si-mischief", key: false,
+    tags: ["Mischief rule", "Use of a vehicle"],
+    gist: "A broken-down car with no battery is parked on a road without insurance.",
+    principle: "The mischief rule can give a word a wider meaning so that the Act achieves its aim.",
+    facts: "Elliott's car was parked on a road. It had no battery and its wheels were jacked up, so it could not be driven. He had no insurance. The Act made it an offence to \"use\" an uninsured car on a road.",
+    held: "He was guilty. The car was a hazard to other road users, which was the mischief the Act was meant to deal with.",
+    significance: "Shows the mischief rule giving a wider meaning than the literal rule.",
+    links: ["heydons-case-1584"]
+  },
+  {
+    id: "dpp-v-bull-1994", name: "DPP v Bull", cite: "[1995] QB 88", year: 1994, court: "DC",
+    area: "law-making", topic: "lm-interpretation", sub: "si-mischief", key: false,
+    tags: ["Mischief rule", "Reports as aids"],
+    gist: "A man working as a prostitute is charged with an offence aimed at \"common prostitutes\".",
+    principle: "The court can look at an official report to find out what mischief an Act was meant to deal with.",
+    facts: "Bull, a male prostitute, was charged under the Street Offences Act 1959 with loitering for prostitution as a \"common prostitute\".",
+    held: "The court looked at the Wolfenden Report, which led to the Act, and found that the Act was aimed at women. Bull was not guilty.",
+    significance: "Shows extrinsic aids being used with the mischief rule.",
+    links: ["heydons-case-1584", "pepper-v-hart-1992"]
   },
   {
     id: "r-quintavalle-v-secretary-of-state-for-health-2003", name: "R (Quintavalle) v Secretary of State for Health", cite: "[2003] UKHL 13", year: 2003, court: "HL",
@@ -223,6 +322,39 @@ window.TC_CASES.push(
     links: ["r-quintavalle-v-secretary-of-state-for-health-2003", "heydons-case-1584"]
   },
   {
+    id: "inco-europe-ltd-v-first-choice-distribution-2000", name: "Inco Europe Ltd v First Choice Distribution", cite: "[2000] 1 WLR 586", year: 2000, court: "HL",
+    area: "law-making", topic: "lm-interpretation", sub: "si-purposive", key: false,
+    tags: ["Purposive approach", "Drafting error"],
+    gist: "An Act appears to remove a right of appeal by mistake.",
+    principle: "Courts can read in words to correct an obvious drafting error, if they are sure what Parliament intended and what it would have written.",
+    facts: "The Arbitration Act 1996 changed the rules on appeals. Read literally, a provision seemed to take away a right of appeal to the Court of Appeal that Parliament had not meant to remove.",
+    held: "The House of Lords read the section to give effect to what Parliament clearly intended.",
+    significance: "Shows the limits of the purposive approach: courts can correct obvious errors but not rewrite policy.",
+    links: []
+  },
+  {
+    id: "r-v-inhabitants-of-sedgley-1831", name: "R v Inhabitants of Sedgley", cite: "(1831) 2 B & Ad 65", year: 1831, court: "Hist",
+    area: "law-making", topic: "lm-interpretation", sub: "si-language", key: false,
+    tags: ["Expressio unius"],
+    gist: "A tax on \"lands, houses and coalmines\" is applied to a limestone mine.",
+    principle: "Under expressio unius est exclusio alterius, naming one thing implies the exclusion of others of the same kind.",
+    facts: "An Act imposed a tax on \"lands, houses and coalmines\". It was argued that it should apply to other kinds of mine.",
+    held: "Mentioning coalmines excluded other mines, so the tax did not apply to them.",
+    significance: "A standard example of expressio unius, often taught with the other rules of language.",
+    links: ["powell-v-kempton-park-racecourse-co-1899"]
+  },
+  {
+    id: "tempest-v-kilner-1846", name: "Tempest v Kilner", cite: "(1846) 3 CB 249", year: 1846, court: "Hist",
+    area: "law-making", topic: "lm-interpretation", sub: "si-language", key: false,
+    tags: ["Ejusdem generis"],
+    gist: "A law requiring written contracts for \"goods, wares and merchandise\" is applied to shares.",
+    principle: "Under the ejusdem generis rule, general words after a list of specific words are limited to things of the same kind.",
+    facts: "The Statute of Frauds 1677 required a written contract for the sale of \"goods, wares and merchandise\" over £10. The question was whether this covered a sale of stocks and shares.",
+    held: "It did not. Stocks and shares were not of the same kind as goods, wares and merchandise.",
+    significance: "A standard example of the ejusdem generis rule.",
+    links: ["powell-v-kempton-park-racecourse-co-1899"]
+  },
+  {
     id: "powell-v-kempton-park-racecourse-co-1899", name: "Powell v Kempton Park Racecourse Co", cite: "[1899] AC 143", year: 1899, court: "HL",
     area: "law-making", topic: "lm-interpretation", sub: "si-language", key: false,
     tags: ["Ejusdem generis", "Gambling"],
@@ -232,6 +364,17 @@ window.TC_CASES.push(
     held: "The House of Lords held that “other place” had to be read with the specific words before it. All of them are indoor places, so an open-air enclosure was not covered.",
     significance: "The leading case on the ejusdem generis rule, one of the three language rules (with noscitur a sociis and expressio unius).",
     links: []
+  },
+  {
+    id: "inland-revenue-commissioners-v-frere-1964", name: "Inland Revenue Commissioners v Frere", cite: "[1965] AC 402", year: 1964, court: "HL",
+    area: "law-making", topic: "lm-interpretation", sub: "si-language", key: false,
+    tags: ["Noscitur a sociis"],
+    gist: "A tax law lists \"interest, annuities or other annual interest\".",
+    principle: "Under noscitur a sociis, a word is known by the company it keeps, so it is read in the light of the words around it.",
+    facts: "The Act referred to \"interest, annuities or other annual interest\". The question was whether \"interest\" covered all interest or only annual interest.",
+    held: "\"Interest\" meant only annual interest, read in the light of the words around it.",
+    significance: "A standard example of noscitur a sociis, often taught alongside R v Harris.",
+    links: ["powell-v-kempton-park-racecourse-co-1899"]
   },
   {
     id: "pepper-v-hart-1992", name: "Pepper v Hart", cite: "[1993] AC 593", year: 1992, court: "HL",
@@ -300,6 +443,17 @@ window.TC_CASES.push(
     links: ["young-v-bristol-aeroplane-co-ltd-1944", "r-v-r-1991"]
   },
   {
+    id: "gallie-v-lee-1969", name: "Gallie v Lee", cite: "[1969] 2 Ch 17", year: 1969, court: "CA",
+    area: "law-making", topic: "lm-precedent", sub: "jp-hierarchy", key: false,
+    tags: ["Court of Appeal", "Own decisions"],
+    gist: "Lord Denning argues the Court of Appeal should be able to depart from its own past decisions.",
+    principle: "The Court of Appeal (Civil Division) is bound by its own past decisions, apart from the exceptions in Young v Bristol Aeroplane.",
+    facts: "This case on mistake in signing a document (non est factum) gave Lord Denning a chance to argue that the Court of Appeal should be free to depart from its own decisions.",
+    held: "The other judges disagreed with Lord Denning and held that the court was bound by its own decisions.",
+    significance: "Shows the limits on the Court of Appeal. Lord Denning tried again in Davis v Johnson.",
+    links: ["young-v-bristol-aeroplane-co-ltd-1944", "davis-v-johnson-1978"]
+  },
+  {
     id: "broome-v-cassell-and-co-ltd-1972", name: "Broome v Cassell & Co Ltd", cite: "[1972] AC 1027", year: 1972, court: "HL",
     area: "law-making", topic: "lm-precedent", sub: "jp-hierarchy", key: false,
     tags: ["Exemplary damages", "Binding precedent", "Defamation"],
@@ -311,6 +465,39 @@ window.TC_CASES.push(
     links: ["young-v-bristol-aeroplane-co-ltd-1944"]
   },
   {
+    id: "miliangos-v-george-frank-textiles-ltd-1975", name: "Miliangos v George Frank (Textiles) Ltd", cite: "[1976] AC 443", year: 1975, court: "HL",
+    area: "law-making", topic: "lm-precedent", sub: "jp-hierarchy", key: false,
+    tags: ["Court of Appeal bound", "Foreign currency"],
+    gist: "The Court of Appeal refuses to follow an old House of Lords rule on foreign currency judgments.",
+    principle: "The Court of Appeal is bound by decisions of the House of Lords (now the Supreme Court), even if it thinks they are outdated.",
+    facts: "The House of Lords had held in Re United Railways of Havana (1961) that English courts could only give judgment in sterling. The Court of Appeal, led by Lord Denning, refused to follow it as times had changed.",
+    held: "The House of Lords said the Court of Appeal was wrong not to follow it. It then used the 1966 Practice Statement itself to depart from Havana.",
+    significance: "Confirms the hierarchy and shows only the top court can depart from its own decisions.",
+    links: ["broome-v-cassell-and-co-ltd-1972"]
+  },
+  {
+    id: "r-v-james-and-karimi-2006", name: "R v James and Karimi", cite: "[2006] EWCA Crim 14", year: 2006, court: "CA",
+    area: "law-making", topic: "lm-precedent", sub: "jp-hierarchy", key: false,
+    tags: ["Privy Council", "Provocation"],
+    gist: "The Court of Appeal follows a Privy Council decision instead of a House of Lords one.",
+    principle: "In exceptional circumstances, the Court of Appeal can follow a Privy Council decision rather than an earlier House of Lords decision.",
+    facts: "In R v Smith (Morgan) (2000), the House of Lords had set out the test for provocation. In AG for Jersey v Holley (2005), a nine-judge Privy Council said Smith was wrong.",
+    held: "The Court of Appeal followed Holley, because the Privy Council board was in effect a sitting of the House of Lords and had clearly meant to change English law.",
+    significance: "An exception to the normal rule that the House of Lords binds the Court of Appeal.",
+    links: ["willers-v-joyce-2016"]
+  },
+  {
+    id: "willers-v-joyce-2016", name: "Willers v Joyce", cite: "[2016] UKSC 44", year: 2016, court: "UKSC",
+    area: "law-making", topic: "lm-precedent", sub: "jp-hierarchy", key: false,
+    tags: ["Privy Council", "Binding precedent"],
+    gist: "The Supreme Court explains when lower courts can follow the Privy Council instead of the Supreme Court.",
+    principle: "Privy Council decisions are not normally binding on English courts. But if the Privy Council says that its decision states English law, lower courts can follow it instead of an earlier Supreme Court or House of Lords decision.",
+    facts: "The case concerned malicious prosecution in civil cases. The Supreme Court was asked how Privy Council decisions fit into the hierarchy.",
+    held: "The Supreme Court held that the Privy Council can direct that its decision states English law, and courts can follow it, even against House of Lords authority.",
+    significance: "Confirms the approach taken in R v James and Karimi.",
+    links: ["r-v-james-and-karimi-2006"]
+  },
+  {
     id: "r-v-r-1991", name: "R v R", cite: "[1992] 1 AC 599", year: 1991, court: "HL",
     area: "law-making", topic: "lm-precedent", sub: "jp-overruling", key: true,
     tags: ["Marital rape", "Declaratory theory", "Family"],
@@ -320,6 +507,17 @@ window.TC_CASES.push(
     held: "The House of Lords upheld the conviction. The exemption was a common law fiction that no longer reflected the position of a wife in modern society, and the courts could remove it.",
     significance: "Shows judges developing the common law to match social change. The European Court of Human Rights held in SW v UK (1995) that the change was foreseeable.",
     links: []
+  },
+  {
+    id: "r-v-jogee-2016", name: "R v Jogee", cite: "[2016] UKSC 8", year: 2016, court: "UKSC",
+    area: "law-making", topic: "lm-precedent", sub: "jp-overruling", key: true,
+    tags: ["Joint enterprise", "Wrong turn"],
+    gist: "A man is convicted of murder because he foresaw his friend might stab someone.",
+    principle: "The Supreme Court can correct a wrong turn in the law. Foresight that another might commit a crime is evidence of intention to assist or encourage, not a substitute for it.",
+    facts: "Jogee encouraged his friend, Hirsi, who stabbed and killed a man. Jogee was convicted of murder on the basis that he foresaw that Hirsi might use the knife with intent to cause serious harm, as the law had required since Chan Wing-Siu (1985).",
+    held: "The Supreme Court held that the law had taken a wrong turn in 1985. An accessory must intend to assist or encourage the crime. Jogee's conviction was quashed and a retrial ordered.",
+    significance: "A major example of the Supreme Court overruling its own line of cases, including House of Lords authority in R v Powell and English (1999).",
+    links: ["r-v-r-1991"]
   },
   {
     id: "anderton-v-ryan-1985", name: "Anderton v Ryan", cite: "[1985] AC 560", year: 1985, court: "HL",
@@ -342,6 +540,39 @@ window.TC_CASES.push(
     held: "The House of Lords agreed with the result on the interpretation of the Act but said the Court of Appeal was wrong to depart from its earlier decisions. It was bound by Young v Bristol Aeroplane.",
     significance: "Reaffirms that the Court of Appeal's own precedent rule is fixed. Lord Denning's attempt to relax it was firmly rejected.",
     links: ["young-v-bristol-aeroplane-co-ltd-1944"]
+  },
+  {
+    id: "conway-v-rimmer-1968", name: "Conway v Rimmer", cite: "[1968] AC 910", year: 1968, court: "HL",
+    area: "law-making", topic: "lm-precedent", sub: "jp-departing", key: false,
+    tags: ["Practice Statement 1966", "Crown privilege"],
+    gist: "A former probationary police officer wants to see reports about him that the Home Office says must stay secret.",
+    principle: "Under the 1966 Practice Statement, the House of Lords could depart from its own previous decisions when it appeared right to do so.",
+    facts: "Conway was a probationary police constable who was charged with theft, acquitted and then dismissed. He sued for malicious prosecution and wanted reports about him disclosed. The Home Secretary claimed Crown privilege, relying on Duncan v Cammell Laird (1942).",
+    held: "The House of Lords departed from Duncan v Cammell Laird. The court, not the minister, has the final say on whether documents should be withheld.",
+    significance: "One of the first significant uses of the 1966 Practice Statement.",
+    links: ["london-street-tramways-co-ltd-v-london-county-council-1898"]
+  },
+  {
+    id: "r-v-gould-1968", name: "R v Gould", cite: "[1968] 2 QB 65", year: 1968, court: "CA",
+    area: "law-making", topic: "lm-precedent", sub: "jp-departing", key: false,
+    tags: ["Criminal Division", "Liberty"],
+    gist: "A man convicted of bigamy says he honestly believed he was divorced.",
+    principle: "The Court of Appeal (Criminal Division) can depart from its own previous decisions more readily where the liberty of the defendant is at stake.",
+    facts: "Gould remarried believing, on reasonable grounds, that his first marriage had been dissolved. It had not. An earlier Court of Appeal decision said that this belief was no defence.",
+    held: "The Court of Appeal refused to follow its earlier decision and quashed the conviction.",
+    significance: "Shows the extra flexibility of the Criminal Division, alongside the Young v Bristol Aeroplane exceptions.",
+    links: ["young-v-bristol-aeroplane-co-ltd-1944"]
+  },
+  {
+    id: "austin-v-southwark-london-borough-council-2010", name: "Austin v Southwark London Borough Council", cite: "[2010] UKSC 28", year: 2010, court: "UKSC",
+    area: "law-making", topic: "lm-precedent", sub: "jp-departing", key: false,
+    tags: ["Practice Statement", "Certainty"],
+    gist: "A tenant asks the Supreme Court to depart from an earlier House of Lords decision on \"tolerated trespassers\".",
+    principle: "The Supreme Court can depart from House of Lords decisions using the 1966 Practice Statement, but will be cautious where certainty matters, such as property rights.",
+    facts: "Mr Austin was a \"tolerated trespasser\" in his council flat after a possession order. The court was asked to depart from an earlier House of Lords decision on this.",
+    held: "The Supreme Court confirmed it had the same power as the House of Lords to depart from previous decisions, but declined to do so here.",
+    significance: "Confirms that the 1966 Practice Statement applies to the Supreme Court.",
+    links: ["conway-v-rimmer-1968"]
   },
   {
     id: "costa-v-enel-1964", name: "Costa v ENEL", cite: "Case 6/64, [1964] ECR 585", year: 1964, court: "CJEU",
@@ -430,6 +661,28 @@ window.TC_CASES.push(
     held: "The Court of Justice held that the national court must interpret domestic law as far as possible in the light of the directive, even in a dispute between private parties. The national court could not use the Civil Code to add a ground of nullity that the directive did not allow.",
     significance: "Establishes indirect effect: the duty of consistent interpretation, which works even between private parties, unlike the direct effect of directives. It cannot be used to impose criminal liability or to contradict clear national wording.",
     links: ["pickstone-v-freemans-plc-1988", "marshall-v-southampton-and-south-west-hampshire-area-health-authority-1986", "van-gend-en-loos-v-nederlandse-administratie-der-belastingen-1963"]
+  },
+  {
+    id: "defrenne-v-sabena-no-2-1976", name: "Defrenne v Sabena (No 2)", cite: "Case 43/75 [1976] ECR 455", year: 1976, court: "CJEU",
+    area: "law-making", topic: "lm-eu", sub: "eu-effect", key: false,
+    tags: ["Horizontal direct effect", "Equal pay"],
+    gist: "A flight attendant is paid less than male stewards doing the same work.",
+    principle: "Treaty articles that are clear, precise and unconditional can have horizontal direct effect, so they can be enforced against private bodies.",
+    facts: "Gabrielle Defrenne was a flight attendant for Sabena, a Belgian airline. She was paid less than male stewards doing the same work.",
+    held: "Article 119 (now Article 157 TFEU) on equal pay had direct effect and could be relied on against private employers.",
+    significance: "Key case on horizontal direct effect of Treaty articles. Contrast Marshall on directives.",
+    links: ["marshall-v-southampton-and-south-west-hampshire-area-health-authority-1986"]
+  },
+  {
+    id: "duke-v-gec-reliance-ltd-1988", name: "Duke v GEC Reliance Ltd", cite: "[1988] AC 618", year: 1988, court: "HL",
+    area: "law-making", topic: "lm-eu", sub: "eu-effect", key: false,
+    tags: ["Indirect effect", "Limits"],
+    gist: "A woman made to retire earlier than men tries to rely on an EU directive against a private employer.",
+    principle: "UK courts would not distort a UK Act to make it match a directive passed after the Act, where it was not meant to implement it.",
+    facts: "Mrs Duke was made to retire at 60, while men retired at 65. She argued the Sex Discrimination Act 1975 should be read to follow the Equal Treatment Directive of 1976.",
+    held: "The House of Lords refused. The 1975 Act was not passed to implement the Directive, so it could not be read that way.",
+    significance: "Shows the limits of indirect effect before Marleasing, which later asked national courts to go further.",
+    links: ["marleasing-sa-v-la-comercial-internacional-de-alimentacion-sa-1990"]
   },
   {
     id: "francovich-and-bonifaci-v-italy-1991", name: "Francovich and Bonifaci v Italy", cite: "Joined Cases C-6/90 and C-9/90, [1991] ECR I-5357", year: 1991, court: "CJEU",
